@@ -128,7 +128,7 @@ h1,h2{line-height:1.2;margin:0;text-wrap:balance}
 .prog{height:12px;border:2px solid var(--line);border-radius:99px;overflow:hidden;background:var(--card)}.prog i{display:block;height:100%;background:#18B5A4;transition:width .3s}
 .tag{display:inline-block;border:2px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700;background:#FF8A7A;color:#1F2547;margin-bottom:10px}
 .qcard{padding:14px;margin-bottom:14px;display:flex;flex-direction:column;gap:8px}
-.psg{background:#FFFBEA;border:2px solid #FFE08A;border-radius:14px;padding:12px 14px;margin:4px 0 10px;font-size:15px;line-height:1.65;color:var(--ink,#222)}.psg h4{margin:0 0 6px;font-size:16px;color:#B26A00}.psg p{margin:0 0 7px}.psg p:last-child{margin-bottom:0}
+.psg{background:light-dark(#FFFBEA,#2E2A1C);border:2px solid light-dark(#FFE08A,#6B5A24);border-radius:14px;padding:12px 14px;margin:4px 0 10px;font-size:16px;line-height:1.7;color:light-dark(#1F2547,#F3F1E8)}.psg h4{margin:0 0 6px;font-size:17px;color:light-dark(#9A5600,#FFC766)}.psg p{margin:0 0 7px}.psg p:last-child{margin-bottom:0}
 .ctx{font-size:13px;font-weight:700;color:var(--mute);font-style:italic}
 .lvl{display:inline-block;font-size:12px;font-weight:800;padding:2px 10px;border-radius:999px;margin-bottom:6px}.lvl1{background:#DFF5E1;color:#1E7B34}.lvl2{background:#FFF1C9;color:#8A5A00}.lvl3{background:#FFE0E0;color:#B42318}.pic{margin:8px 0 10px}.pic svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:14px;box-shadow:0 2px 0 rgba(0,0,0,.08)}
 .say{display:flex;gap:8px;align-items:flex-start}.say.r{flex-direction:row-reverse}
@@ -291,6 +291,7 @@ function lineHTML(t,who){
  if(m){const name=m[1];if(!(name in who))who[name]=Object.keys(who).length%2;return `<div class="say ${who[name]?'r':''}"><span class="who" aria-hidden="true">${esc(name.charAt(0))}</span><span class="bub"><b>${esc(name)}:</b> ${body}</span></div>`}
  const isAsk=/\?$/.test(t)&&!/^"/.test(t);return `<div class="plain ${isAsk?'ask':''}">${body}</div>`}
 function showQ(){
+ stopSpeak();
  const it=Q.items[Q.i],q=it.q,who={};Q.picked=null;
  $('qNum').textContent='ข้อ '+(Q.i+1)+' / '+Q.items.length;$('qScore').textContent='ถูก '+Q.score;
  $('qBar').style.width=(Q.i/Q.items.length*100)+'%';$('qTag').textContent=it.set.th;
@@ -325,7 +326,25 @@ function finish(){
  const nx=idx>=0&&idx+1<sets.length?sets[idx+1]:null;Q.nextSet=nx;
  $('rNext').textContent=nx?'ทำชุดถัดไป: '+nx.th:'สุ่มคละอีก 10 ข้อ';$('rAgain').classList.toggle('hide',m.type!=='set');
 }
-function speak(){try{const q=Q.items[Q.i].q;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(q.lines.join('. ').replace(/_{4,}/g,'blank'));u.lang='en-US';u.rate=.85;speechSynthesis.speak(u)}catch(e){$('speakBtn').textContent='เครื่องนี้อ่านออกเสียงไม่ได้'}}
+let VOICES=[];const hasTTS=()=>typeof window.speechSynthesis!=='undefined'&&typeof window.SpeechSynthesisUtterance!=='undefined';
+function loadVoices(){try{VOICES=speechSynthesis.getVoices()||[]}catch(e){}}
+if(hasTTS()){loadVoices();try{speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){}}
+let speaking=false;
+function stopSpeak(){speaking=false;try{if(hasTTS())speechSynthesis.cancel()}catch(e){}const b=$('speakBtn');if(b)b.textContent='ฟังเสียง'}
+function speak(){
+ if(speaking){stopSpeak();return}
+ if(!hasTTS()){$('speakBtn').textContent='เปิดใน Chrome หรือ Safari เพื่อฟังเสียง';return}
+ const q=Q.items[Q.i].q,parts=[];
+ if(q.passage){if(q.passage.title)parts.push(q.passage.title+'.');for(const p of q.passage.text.split('\n'))if(p.trim())parts.push(p)}
+ for(const l of q.lines)parts.push(l.replace(/_{4,}/g,' blank '));
+ q.options.forEach((o,k)=>parts.push('Number '+(k+1)+'. '+o));
+ const chunks=[];for(const p of parts)chunks.push(...p.match(/[^.!?]+[.!?]*["”]?\s*/g)||[p]);
+ const v=VOICES.find(x=>/^en[-_]US/i.test(x.lang))||VOICES.find(x=>/^en/i.test(x.lang));
+ try{speechSynthesis.cancel();speaking=true;$('speakBtn').textContent='หยุดเสียง';
+  chunks.filter(c=>c.trim()).forEach((c,i,a)=>{const u=new SpeechSynthesisUtterance(c.trim());u.lang='en-US';if(v)u.voice=v;u.rate=.85;
+   if(i===a.length-1){u.onend=()=>{speaking=false;$('speakBtn').textContent='ฟังเสียง'}}
+   u.onerror=()=>{speaking=false;$('speakBtn').textContent='ฟังเสียง'};speechSynthesis.speak(u)})
+ }catch(e){speaking=false;$('speakBtn').textContent='เปิดใน Chrome หรือ Safari เพื่อฟังเสียง'}}
 
 document.addEventListener('click',e=>{
  const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);return}
@@ -336,7 +355,7 @@ document.addEventListener('click',e=>{
 });
 function syncF(){document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter))}
 $('nextBtn').onclick=next;$('speakBtn').onclick=speak;
-$('quitBtn').onclick=()=>{try{speechSynthesis.cancel()}catch(e){}go(Q.meta.type==='set'||Q.meta.type==='mix'?'sits':'home')};
+$('quitBtn').onclick=()=>{stopSpeak();go(Q.meta.type==='set'||Q.meta.type==='mix'?'sits':'home')};
 $('mixBtn').onclick=()=>startMix(10,'mix');$('dailyBtn').onclick=()=>startMix(5,'daily');
 $('rAgain').onclick=()=>startSet(Q.meta.set.id);
 $('rNext').onclick=()=>Q.nextSet?startSet(Q.nextSet.id):startMix(10,'mix');
