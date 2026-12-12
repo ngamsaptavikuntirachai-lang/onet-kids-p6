@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O-NET Kids ป.6 – ระดับพื้นฐาน</title>
+<meta name="claude:search" content="A colourful, kid-friendly practice app for the Grade 6 O-NET English exam. Students pick a big topic card, then a real-life situation, answer 10 multiple-choice questions and get instant Thai explanations, stars and a score summary. Looks like a playful mobile game with chunky outlined cards. Also called an exam drill, quiz app or test prep.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: playful and encouraging, like a sticker-book game for 11-year-olds
+   IDEA: a collector's album of real-life situations; each finished one earns stars
+   PICTURE: chunky outlined cards in bright flat colours, speech-bubble dialogues
+   COLOUR and TYPE: cream paper, navy ink, sunny yellow, sky blue, teal, coral, violet; Mali throughout
+   LAYOUT: phone-first single column up to 520px, bottom tab bar, one screen per step */
+:root{color-scheme:light dark;--bg:light-dark(#FFF8E8,#15172A);--card:light-dark(#FFFFFF,#22253D);--ink:light-dark(#1F2547,#F3F1E8);--line:light-dark(#1F2547,#0B0C18);--mute:light-dark(#555B7A,#B9BCD6);--soft:light-dark(#EAF2FF,#1C2036);--yel:#FFC83D;--blue:#2563EB;--teal:#0B7F74;--coral:#D93D2F;--vio:#6D4AFF;--ok:light-dark(#C9F5E3,#144A3F);--bad:light-dark(#FFE1DC,#5A2420)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Mali',system-ui,sans-serif;overflow-x:clip}
+button,a{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.wrap{max-width:520px;margin:0 auto;padding:16px 16px 104px;min-height:100vh}
+.card{background:var(--card);border:3px solid var(--line);border-radius:22px;box-shadow:0 5px 0 var(--line)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border:3px solid var(--line);border-radius:16px;font-weight:700;font-size:16px;background:var(--yel);color:#1F2547;box-shadow:0 4px 0 var(--line);text-decoration:none}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+.btn.ghost{background:var(--card);color:var(--ink);box-shadow:none;border-width:2px}
+.muted{color:var(--mute);font-size:14px}
+h1,h2{line-height:1.2;margin:0;text-wrap:balance}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+
+<style>
+.top{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.ava{width:48px;height:48px;border-radius:50%;background:var(--yel);color:#1F2547;border:3px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:20px;flex:none}
+.hello{flex:1}.hello h1{font-size:20px}
+.namebtn{background:none;border:0;padding:0;font-size:14px;color:var(--mute);text-align:left;text-decoration:underline dotted}
+.star{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:2px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700}
+</style>
+<header class="top" id="topbar">
+  <div class="ava" id="ava" aria-hidden="true">ฟ</div>
+  <div class="hello"><button class="namebtn" id="nameBtn" type="button">สวัสดีจ้า น้อง…</button><h1>พร้อมลุย O-NET แล้ว!</h1><div style="font-size:13px;font-weight:600;color:var(--mute)">ระดับพื้นฐาน</div></div>
+  <div class="star" aria-label="ดาวที่สะสม"><svg width="18" height="18" viewBox="0 0 24 24" fill="#FFC83D" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 6.5 7 .9-5.1 4.8 1.3 7L12 17.8 5.8 21.2l1.3-7L2 9.4l7-.9z"/></svg><span id="starCount">0</span></div>
+</header>
+
+<style>
+.hero{background:var(--vio);color:#fff;padding:18px;display:flex;gap:12px;align-items:center;margin-bottom:18px}
+.hero .chip{display:inline-block;background:var(--yel);color:#1F2547;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+.hero h2{font-size:22px;margin:6px 0 2px}
+.sec{font-size:18px;font-weight:700;margin:4px 0 10px}
+.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.part{border:3px solid var(--line);border-radius:22px;padding:14px;color:#fff;text-align:left;box-shadow:0 5px 0 var(--line);display:flex;flex-direction:column;gap:4px}
+.bar{height:8px;border-radius:99px;background:rgba(0,0,0,.25);overflow:hidden}.bar i{display:block;height:100%;background:var(--yel);border-radius:99px}
+.daily{display:flex;align-items:center;gap:12px;background:var(--yel);color:#1F2547;padding:12px 14px;margin-bottom:18px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tile{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:13px;font-weight:600;text-align:center}
+.soon{font-size:11px;color:var(--mute);font-weight:500}
+</style>
+<section id="v-home">
+  <div class="card hero">
+    <div style="flex:1">
+      <span class="chip">Mock O-NET</span>
+      <h2>สนามสอบเสมือนจริง</h2>
+      <div style="font-size:14px">32 ข้อ · 60 นาที · เหมือนวันสอบจริง</div>
+      <div style="font-size:13px;margin-top:8px;opacity:.9">เปิดให้สอบเมื่อเพิ่มข้อสอบ Part 2 ครบ</div>
+    </div>
+    <svg width="84" height="84" viewBox="0 0 92 92" aria-hidden="true"><rect x="18" y="10" width="56" height="72" rx="8" fill="#fff" stroke="#1F2547" stroke-width="3"/><rect x="34" y="4" width="24" height="12" rx="4" fill="#FFC83D" stroke="#1F2547" stroke-width="3"/><path d="M30 34l6 6 10-12M30 58l6 6 10-12" fill="none" stroke="#18B5A4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 36h12M52 60h12" stroke="#1F2547" stroke-width="3" stroke-linecap="round"/></svg>
+  </div>
+  <div class="sec">เลือกภารกิจ</div>
+  <div class="parts">
+    <button class="part" style="background:var(--blue)" data-go="cats" type="button"><span style="font-size:12px;font-weight:600">Part 1 · 21 ข้อในข้อสอบจริง</span><b style="font-size:18px">Language Use</b><span style="font-size:13px">การใช้ภาษา</span><span class="bar"><i id="p1bar" style="width:0"></i></span></button>
+    <button class="part" style="background:var(--teal)" data-go="cats" type="button"><span style="font-size:12px;font-weight:600">Part 2 · 11 ข้อในข้อสอบจริง</span><b style="font-size:18px">Reading</b><span style="font-size:13px">การอ่าน</span><span class="bar"><i id="p2bar" style="width:0"></i></span></button>
+  </div>
+  <div class="card daily" id="daily">
+    <svg width="40" height="40" viewBox="0 0 24 24" fill="#FF6B5B" stroke="#1F2547" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4 1-7 1-9z"/></svg>
+    <div style="flex:1"><b>ภารกิจวันนี้ 5 ข้อ</b><div style="font-size:13px" id="dailyText">คละทุกสถานการณ์</div></div>
+    <button class="btn" style="background:#1F2547;color:#fff" id="dailyBtn" type="button">ลุย</button>
+  </div>
+  <div class="tiles">
+    <div class="tile">คลังคำศัพท์<span class="soon">เร็ว ๆ นี้</span></div>
+    <div class="tile">เทคนิคทำข้อสอบ<span class="soon">เร็ว ๆ นี้</span></div>
+    <div class="tile">เกมคำศัพท์<span class="soon">เร็ว ๆ นี้</span></div>
+  </div>
+</section>
+
+<style>
+.hd{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.back{width:46px;height:46px;border-radius:14px;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;flex:none}
+.collect{padding:10px 14px;margin-bottom:16px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.cat{border:2px solid var(--line);border-radius:18px;padding:10px;text-align:left;color:#1F2547;display:flex;flex-direction:column;gap:3px;min-height:112px;box-shadow:0 4px 0 var(--line)}
+.cat .code{font-size:11px;font-weight:700;background:#fff;border-radius:99px;padding:1px 8px;align-self:flex-start}
+.cat b{font-size:15px;line-height:1.3}.cat small{font-size:12px}
+.cat[disabled]{opacity:.55;box-shadow:none;cursor:default}
+.mini{height:6px;border-radius:99px;background:#fff;margin-top:auto}.mini i{display:block;height:100%;background:#1F2547;border-radius:99px}
+</style>
+<section id="v-cats" class="hide">
+  <div class="hd"><button class="back" data-go="home" aria-label="กลับหน้าแรก" type="button"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button><h1 style="font-size:22px">ฝึกตามหมวด</h1></div>
+  <div class="card collect"><div style="display:flex;justify-content:space-between;font-weight:600"><span>สถานการณ์ที่เก็บได้</span><b id="collectN">0 / 0</b></div><div class="bar" style="background:var(--soft)"><i id="collectBar" style="width:0"></i></div></div>
+  <div class="sec">Part 1 · Language Use</div><div class="grid2" id="cats1"></div>
+  <div class="sec">Part 2 · Reading</div><div class="grid2" id="cats2"></div>
+</section>
+
+<style>
+.filters{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.f{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-weight:600}
+.f[aria-pressed=true]{background:var(--line);color:var(--bg)}
+.mix{width:100%;justify-content:flex-start;background:var(--vio);color:#fff;margin-bottom:14px}
+.sit{border:2px solid var(--line);border-radius:14px;padding:8px 10px;min-height:60px;text-align:left;background:var(--card);display:flex;flex-direction:column;justify-content:center;gap:2px}
+.sit b{font-size:14px;line-height:1.3}.sit .row{display:flex;justify-content:space-between;font-size:12px}
+.sit.done{background:var(--ok);border-color:var(--teal)}.sit.part{background:light-dark(#FFF1C9,#3A3320)}
+.stars{color:#C98A00;letter-spacing:1px}
+</style>
+<section id="v-sits" class="hide">
+  <div class="hd"><button class="back" data-go="cats" aria-label="กลับไปเลือกหมวด" type="button"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button><div><div class="muted" id="sitCode"></div><h1 style="font-size:21px" id="sitTitle"></h1></div></div>
+  <p class="muted" style="margin:0 0 10px">ยิ่งเจอสถานการณ์หลากหลาย ยิ่งรับมือข้อสอบได้ทุกแบบ ทำชุดละ 10 ข้อ ได้ 10 เต็ม = 3 ดาว</p>
+  <div class="filters" role="group" aria-label="กรองสถานการณ์"><button class="f" data-f="all" aria-pressed="true" type="button">ทั้งหมด</button><button class="f" data-f="todo" aria-pressed="false" type="button">ยังไม่ครบ 3 ดาว</button><button class="f" data-f="done" aria-pressed="false" type="button">ครบแล้ว</button></div>
+  <button class="btn mix" id="mixBtn" type="button"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>สุ่มคละทุกสถานการณ์ 10 ข้อ</button>
+  <div class="grid2" id="sitGrid"></div>
+</section>
+
+<style>
+.qtop{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.prog{height:12px;border:2px solid var(--line);border-radius:99px;overflow:hidden;background:var(--card)}.prog i{display:block;height:100%;background:#18B5A4;transition:width .3s}
+.tag{display:inline-block;border:2px solid var(--line);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700;background:#FF8A7A;color:#1F2547;margin-bottom:10px}
+.qcard{padding:14px;margin-bottom:14px;display:flex;flex-direction:column;gap:8px}
+.psg{background:#FFFBEA;border:2px solid #FFE08A;border-radius:14px;padding:12px 14px;margin:4px 0 10px;font-size:15px;line-height:1.65;color:var(--ink,#222)}.psg h4{margin:0 0 6px;font-size:16px;color:#B26A00}.psg p{margin:0 0 7px}.psg p:last-child{margin-bottom:0}
+.ctx{font-size:13px;font-weight:700;color:var(--mute);font-style:italic}
+.lvl{display:inline-block;font-size:12px;font-weight:800;padding:2px 10px;border-radius:999px;margin-bottom:6px}.lvl1{background:#DFF5E1;color:#1E7B34}.lvl2{background:#FFF1C9;color:#8A5A00}.lvl3{background:#FFE0E0;color:#B42318}.pic{margin:8px 0 10px}.pic svg{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:14px;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.say{display:flex;gap:8px;align-items:flex-start}.say.r{flex-direction:row-reverse}
+.who{flex:none;min-width:34px;height:34px;padding:0 6px;border-radius:17px;border:2px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:700;background:#7CC8FF;color:#1F2547}
+.say.r .who{background:var(--yel)}
+.bub{background:var(--soft);border-radius:4px 14px 14px 14px;padding:7px 11px;font-size:16px}
+.say.r .bub{background:light-dark(#FFF1C9,#3A3320);border-radius:14px 4px 14px 14px}
+.plain{font-size:16px}.ask{font-weight:700}
+.blank{display:inline-block;min-width:70px;border-bottom:3px solid var(--blue);height:1em;vertical-align:-2px}
+.opts{display:flex;flex-direction:column;gap:9px;margin-bottom:14px}
+.opt{display:flex;align-items:center;gap:10px;min-height:52px;padding:6px 12px;text-align:left;border:2px solid var(--line);border-radius:16px;background:var(--card);font-size:16px}
+.opt .n{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:700;font-size:13px}
+.opt.ok{background:var(--ok);border:3px solid var(--teal)}.opt.ok .n{background:var(--teal);color:#fff;border-color:var(--teal)}
+.opt.no{background:var(--bad);border:3px solid var(--coral)}.opt.no .n{background:var(--coral);color:#fff;border-color:var(--coral)}
+.opt:disabled{cursor:default;color:inherit}
+.fb{padding:12px 14px;margin-bottom:14px;color:#fff}.fb.good{background:var(--teal)}.fb.wrong{background:var(--coral)}
+.fb b{font-size:18px;display:block;margin-bottom:2px}.fb p{margin:0;font-size:15px}
+.qact{display:flex;gap:10px}.qact .btn:last-child{flex:1}
+</style>
+<section id="v-quiz" class="hide">
+  <div class="qtop"><button class="back" id="quitBtn" aria-label="ออกจากแบบฝึกหัด" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div style="flex:1"><div style="display:flex;justify-content:space-between;font-weight:700;font-size:14px"><span id="qNum"></span><span id="qScore"></span></div><div class="prog"><i id="qBar"></i></div></div></div>
+  <span class="tag" id="qTag"></span>
+  <div class="card qcard" id="qBox"></div>
+  <div class="opts" id="qOpts"></div>
+  <div class="card fb hide" id="qFb" aria-live="polite"></div>
+  <div class="qact"><button class="btn ghost" id="speakBtn" type="button">ฟังเสียง</button><button class="btn hide" id="nextBtn" type="button">ข้อต่อไป</button></div>
+</section>
+
+<style>
+.res{background:var(--vio);margin:-16px -16px 16px;padding:24px 16px 20px;color:#fff;text-align:center;border-bottom:3px solid var(--line);border-radius:0 0 28px 28px}
+.res h1{font-size:28px;margin-top:6px}
+.score{display:flex;align-items:center;gap:16px;padding:16px;margin-bottom:14px}
+.ring{flex:none;width:100px;height:100px;border-radius:50%;display:grid;place-items:center}
+.ring div{width:76px;height:76px;border-radius:50%;background:var(--card);display:grid;place-items:center;text-align:center;line-height:1.1}
+.big{font-size:26px;font-weight:700}
+.rev{padding:12px 14px;margin-bottom:14px}.rev h2{font-size:17px;margin-bottom:8px}
+.wrongItem{border-top:2px dashed var(--soft);padding:8px 0;font-size:14px}
+.wrongItem:first-of-type{border-top:0}
+.pill{display:inline-block;background:var(--bad);color:light-dark(#B3261E,#FFB4A8);border-radius:8px;padding:0 8px;font-weight:700;margin-right:6px}
+.acts{display:flex;flex-direction:column;gap:10px}.acts .btn{width:100%}
+</style>
+<section id="v-result" class="hide">
+  <div class="res"><svg width="84" height="84" viewBox="0 0 96 96" aria-hidden="true"><path d="M28 14h40v22a20 20 0 0 1-40 0z" fill="#FFC83D" stroke="#1F2547" stroke-width="4" stroke-linejoin="round"/><path d="M28 20H14v6a14 14 0 0 0 14 14M68 20h14v6a14 14 0 0 1-14 14" fill="none" stroke="#1F2547" stroke-width="4" stroke-linejoin="round"/><path d="M48 56v14" stroke="#1F2547" stroke-width="4"/><rect x="32" y="70" width="32" height="12" rx="3" fill="#FF6B5B" stroke="#1F2547" stroke-width="4"/></svg><h1 id="rTitle"></h1><div id="rSub" style="font-size:14px"></div></div>
+  <div class="card score"><div class="ring" id="rRing"><div><span class="big" id="rScore"></span><span class="muted" id="rPct"></span></div></div><div><div class="stars" id="rStars" style="font-size:28px"></div><b id="rMsg"></b><div class="muted" id="rTime"></div></div></div>
+  <div class="card rev" id="rRev"></div>
+  <div class="acts"><button class="btn" id="rNext" type="button"></button><button class="btn ghost" id="rAgain" type="button">ทำชุดนี้อีกครั้ง</button><button class="btn ghost" data-go="sits" id="rBack" type="button">กลับไปเลือกสถานการณ์</button></div>
+</section>
+
+<style>
+.stat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.stat div{padding:12px 6px;text-align:center}.stat b{display:block;font-size:24px}
+.catrow{padding:12px 14px;margin-bottom:10px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+.danger{background:none;border:0;color:var(--coral);text-decoration:underline;padding:8px 0;font-size:14px}
+</style>
+<section id="v-me" class="hide">
+  <div class="hd"><h1 style="font-size:22px">ผลของฉัน</h1></div>
+  <div class="stat"><div class="card"><b id="mSets">0</b><span class="muted">สถานการณ์ที่ทำแล้ว</span></div><div class="card"><b id="mAcc">–</b><span class="muted">ตอบถูกเฉลี่ย</span></div><div class="card"><b id="mStreak">0</b><span class="muted">วันติดต่อกัน</span></div></div>
+  <div id="mCats"></div>
+  <p class="note">ความคืบหน้าเก็บไว้ในเครื่องนี้เท่านั้น ถ้าเปลี่ยนเครื่องหรือล้างข้อมูลเบราว์เซอร์ คะแนนจะเริ่มใหม่</p>
+  <button class="danger" id="resetBtn" type="button">ล้างคะแนนทั้งหมด</button>
+  <div class="card hide" id="resetAsk" style="padding:12px 14px;margin-top:8px"><b>ล้างคะแนนทั้งหมดจริงไหม?</b><div style="display:flex;gap:10px;margin-top:10px"><button class="btn" id="resetYes" style="background:var(--coral);color:#fff" type="button">ล้างเลย</button><button class="btn ghost" id="resetNo" type="button">ยกเลิก</button></div></div>
+</section>
+
+<style>
+.dialog{position:fixed;inset:0;background:rgba(15,17,35,.55);display:grid;place-items:center;padding:16px;z-index:20}
+.dialog .card{padding:18px;width:min(100%,400px)}
+.dialog input{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:2px solid var(--line);border-radius:12px;margin:10px 0;background:var(--bg);color:var(--ink)}
+</style>
+<div class="dialog hide" id="nameDlg" role="dialog" aria-modal="true" aria-labelledby="nameH"><form class="card" id="nameForm"><h2 id="nameH" style="font-size:20px">หนูชื่ออะไรจ๊ะ</h2><label class="muted" for="nameIn">พิมพ์ชื่อเล่น เพื่อให้แอปทักทาย</label><input id="nameIn" maxlength="20" autocomplete="off"><div style="display:flex;gap:10px"><button class="btn" type="submit">บันทึก</button><button class="btn ghost" type="button" id="nameCancel">ข้าม</button></div></form></div>
+
+</div>
+
+<style>
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:3px solid var(--line);z-index:10}
+.nav div{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.nav button{background:none;border:0;min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;font-weight:600;color:var(--mute)}
+.nav button[aria-current=page]{color:var(--blue)}
+</style>
+<nav class="nav" aria-label="เมนูหลัก" id="nav"><div>
+  <button data-go="home" type="button"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>หน้าแรก</button>
+  <button data-go="cats" type="button"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>ฝึกตามหมวด</button>
+  <button data-go="me" type="button"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>ผลของฉัน</button>
+</div></nav>
+
+<script>
+{
+const CATS=[
+ {id:'p1a',part:1,th:'สนทนาในชีวิตประจำวัน',en:'Everyday Talk',code:'ต1.2',plan:30,bg:'#FFC83D',file:'data/p1a.json'},
+ {id:'p1b',part:1,th:'ภาษาในโรงเรียน',en:'At School',code:'ต4.1',plan:12,bg:'#7FE0C4',file:'data/p1b.json'},
+ {id:'p1c',part:1,th:'เทศกาลและวัฒนธรรม',en:'Festivals & Culture',code:'ต2.1 ต2.2',plan:15,bg:'#FFB3D1',file:'data/p1c.json'},
+ {id:'p1d',part:1,th:'เสียงและเครื่องหมาย',en:'Sounds & Punctuation',code:'ต2.2',plan:10,bg:'#C9F27A',file:'data/p1d.json'},
+ {id:'p2a',part:2,th:'ป้ายและประกาศ',en:'Signs & Notices',code:'ต1.1',plan:20,bg:'#7CC8FF',file:'data/p2a.json'},
+ {id:'p2b',part:2,th:'ภาพและสถานการณ์',en:'Picture Stories',code:'ต1.1',plan:15,bg:'#FF8A7A',file:'data/p2b.json'},
+ {id:'p2c',part:2,th:'แผนที่ กราฟ ตาราง',en:'Maps & Charts',code:'ต1.3',plan:15,bg:'#B9A6FF',file:'data/p2c.json'},
+ {id:'p2d',part:2,th:'อ่านเรื่องสั้น',en:'Short Reads',code:'ต1.1 ต2.1',plan:15,bg:'#FFD9A0',file:'data/p2d.json'}];
+const KEY='onetkids-p6-v1';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let S={name:'',best:{},answered:0,correct:0,days:[],daily:''};
+try{const t=localStorage.getItem(KEY);if(t)S=Object.assign(S,JSON.parse(t))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const DATA={};
+async function load(cat){if(DATA[cat.id])return DATA[cat.id];const r=await fetch(cat.file);const j=await r.json();DATA[cat.id]=j;return j}
+const starsOf=sc=>sc>=10?3:sc>=8?2:sc>=5?1:0;
+const starTxt=n=>'★'.repeat(n)+'☆'.repeat(3-n);
+const totalStars=()=>Object.values(S.best).reduce((a,b)=>a+starsOf(b),0);
+const doneIn=id=>Object.keys(S.best).filter(k=>k.toLowerCase().startsWith(id.replace(/^p(\d)/,'p$1-'))).length;
+function catOfSet(setId){const m=setId.match(/^P(\d)-([A-Z])/);return 'p'+m[1]+m[2].toLowerCase()}
+
+let view='home',curCat=CATS[0],filter='all',Q=null;
+function go(v){view=v;for(const s of ['home','cats','sits','quiz','result','me'])$('v-'+s).classList.toggle('hide',s!==v);
+ $('topbar').classList.toggle('hide',v==='quiz'||v==='result');
+ $('nav').classList.toggle('hide',v==='quiz');
+ for(const b of document.querySelectorAll('#nav button'))b.toggleAttribute('aria-current',b.dataset.go===v||(v==='sits'&&b.dataset.go==='cats'));
+ document.querySelectorAll('#nav button[aria-current]').forEach(b=>b.setAttribute('aria-current','page'));
+ window.scrollTo(0,0);render()}
+
+function render(){
+ $('starCount').textContent=totalStars();
+ $('nameBtn').textContent=S.name?'สวัสดีจ้า น้อง'+S.name:'สวัสดีจ้า ตั้งชื่อเล่นได้ที่นี่';
+ $('ava').textContent=S.name?S.name.charAt(0):'?';
+ const plan=p=>CATS.filter(c=>c.part===p).reduce((a,c)=>a+c.plan,0),done=p=>CATS.filter(c=>c.part===p).reduce((a,c)=>a+doneIn(c.id),0);
+ $('p1bar').style.width=(done(1)/plan(1)*100)+'%';$('p2bar').style.width=(done(2)/plan(2)*100)+'%';
+ $('dailyText').textContent=S.daily===today()?'ทำแล้ววันนี้ · ต่อเนื่อง '+streak()+' วัน':'คละทุกสถานการณ์ · ต่อเนื่อง '+streak()+' วัน';
+ if(view==='cats')renderCats();if(view==='sits')renderSits();if(view==='me')renderMe();
+}
+function streak(){const set=new Set(S.days);const k=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');const d=new Date();if(!set.has(k(d)))d.setDate(d.getDate()-1);let n=0;while(set.has(k(d))){n++;d.setDate(d.getDate()-1)}return n}
+
+function renderCats(){
+ const total=CATS.reduce((a,c)=>a+c.plan,0),got=Object.values(S.best).filter(v=>starsOf(v)>0).length;
+ $('collectN').textContent=got+' / '+total;$('collectBar').style.width=(got/total*100)+'%';
+ for(const p of [1,2])$('cats'+p).innerHTML=CATS.filter(c=>c.part===p).map(c=>{const on=!!c.file,d=doneIn(c.id);
+  return `<button class="cat" style="background:${c.bg}" data-cat="${c.id}" ${on?'':'disabled'} type="button"><span style="display:flex;justify-content:space-between;align-items:center;gap:4px"><span class="code">${c.code}</span><small>${on?c.plan+' สถานการณ์':'กำลังเพิ่ม'}</small></span><b>${c.th}</b><small>${c.en}</small><span class="mini"><i style="width:${d/c.plan*100}%"></i></span></button>`}).join('');
+}
+async function renderSits(){
+ $('sitCode').textContent=(curCat.part===1?'Part 1 · ':'Part 2 · ')+curCat.code;$('sitTitle').textContent=curCat.th;
+ const sets=await load(curCat);
+ $('sitGrid').innerHTML=sets.filter(s=>{const n=starsOf(S.best[s.id]||0);return filter==='all'||(filter==='done'?n===3:n<3)}).map(s=>{const sc=S.best[s.id],n=starsOf(sc||0);
+  const cls=sc==null?'':n===3?'done':'part';const note=sc==null?'ใหม่':'สูงสุด '+sc+'/10';
+  return `<button class="sit ${cls}" data-set="${esc(s.id)}" type="button"><b>${esc(s.th)}</b><span class="row"><span class="stars">${sc==null?'':starTxt(n)}</span><span class="muted" style="font-size:12px">${note}</span></span></button>`}).join('')||'<p class="muted">ไม่มีสถานการณ์ในตัวกรองนี้</p>';
+}
+function renderMe(){
+ $('mSets').textContent=Object.keys(S.best).length;$('mAcc').textContent=S.answered?Math.round(S.correct/S.answered*100)+'%':'–';$('mStreak').textContent=streak();
+ $('mCats').innerHTML=CATS.map(c=>{const d=doneIn(c.id),st=Object.entries(S.best).filter(([k])=>catOfSet(k)===c.id).reduce((a,[,v])=>a+starsOf(v),0);
+  return `<div class="card catrow"><div style="display:flex;justify-content:space-between;gap:8px"><b>${c.th}</b><span class="muted">${c.file?d+'/'+c.plan:'กำลังเพิ่ม'}</span></div><div class="bar" style="background:var(--soft);margin:6px 0"><i style="width:${d/c.plan*100}%"></i></div><span class="stars">★ ${st}</span> <span class="muted">ดาวจากหมวดนี้</span></div>`}).join('');
+}
+
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+function start(items,meta){Q={items,meta,i:0,score:0,wrong:[],t0:Date.now(),picked:null};go('quiz');showQ()}
+async function startSet(id){const sets=await load(curCat);const s=sets.find(x=>x.id===id);start(s.questions.map(q=>({q,set:s})),{type:'set',set:s})}
+async function startMix(n,type){const cats=type==='daily'?CATS.filter(c=>c.file):[curCat];const all=[];for(const c of cats){const sets=await load(c);for(const s of sets)for(const q of s.questions)all.push({q,set:s})}start(shuffle(all).slice(0,n),{type})}
+
+function lineHTML(t,who){
+ const m=t.match(/^([A-Z][A-Za-z.' ]{0,18}):\s(.*)$/);
+ const body=esc(m?m[2]:t).replace(/_{4,}/g,'<span class="blank" aria-label="ช่องว่าง"></span>');
+ if(m){const name=m[1];if(!(name in who))who[name]=Object.keys(who).length%2;return `<div class="say ${who[name]?'r':''}"><span class="who" aria-hidden="true">${esc(name.charAt(0))}</span><span class="bub"><b>${esc(name)}:</b> ${body}</span></div>`}
+ const isAsk=/\?$/.test(t)&&!/^"/.test(t);return `<div class="plain ${isAsk?'ask':''}">${body}</div>`}
+function showQ(){
+ const it=Q.items[Q.i],q=it.q,who={};Q.picked=null;
+ $('qNum').textContent='ข้อ '+(Q.i+1)+' / '+Q.items.length;$('qScore').textContent='ถูก '+Q.score;
+ $('qBar').style.width=(Q.i/Q.items.length*100)+'%';$('qTag').textContent=it.set.th;
+ $('qBox').innerHTML=([,'⭐ ง่าย','⭐⭐ ปานกลาง','⭐⭐⭐ ท้าทาย'][q.level]?`<div class="lvl lvl${q.level}">${[,'⭐ ง่าย','⭐⭐ ปานกลาง','⭐⭐⭐ ท้าทาย'][q.level]}</div>`:'')+(q.context?`<div class="ctx">${esc(q.context)}</div>`:'')+(q.passage?`<div class="psg">${q.passage.title?`<h4>${esc(q.passage.title)}</h4>`:''}${q.passage.text.split('\n').map(p=>`<p>${esc(p)}</p>`).join('')}</div>`:'')+(q.pic&&/^<svg[\s>]/.test(q.pic)?`<div class="pic">${q.pic}</div>`:'')+q.lines.map(l=>lineHTML(l,who)).join('');
+ $('qOpts').innerHTML=q.options.map((o,k)=>`<button class="opt" data-k="${k}" type="button"><span class="n">${k+1}</span><span>${esc(o)}</span></button>`).join('');
+ $('qFb').classList.add('hide');$('nextBtn').classList.add('hide');
+}
+function pick(k){
+ if(Q.picked!==null)return;Q.picked=k;const it=Q.items[Q.i],q=it.q,ok=k===q.answer;
+ if(ok)Q.score++;else Q.wrong.push({n:Q.i+1,it,k});S.answered++;if(ok)S.correct++;save();
+ document.querySelectorAll('#qOpts .opt').forEach((b,j)=>{b.disabled=true;if(j===q.answer)b.classList.add('ok');else if(j===k)b.classList.add('no')});
+ const fb=$('qFb');fb.className='card fb '+(ok?'good':'wrong');
+ fb.innerHTML=`<b>${ok?'ถูกต้อง เก่งมาก!':'ยังไม่ใช่ คำตอบคือข้อ '+(q.answer+1)}</b><p>${esc(q.explain)}</p>`;
+ $('qScore').textContent='ถูก '+Q.score;$('nextBtn').textContent=Q.i+1<Q.items.length?'ข้อต่อไป':'ดูผลคะแนน';$('nextBtn').classList.remove('hide');$('nextBtn').focus();
+}
+function next(){if(Q.i+1<Q.items.length){Q.i++;showQ();window.scrollTo(0,0)}else finish()}
+function finish(){
+ const m=Q.meta,n=Q.items.length,sc=Q.score,pct=Math.round(sc/n*100);
+ if(m.type==='set'){const prev=S.best[m.set.id];if(prev==null||sc>prev)S.best[m.set.id]=sc}
+ if(m.type==='daily'){S.daily=today()}
+ if(!S.days.includes(today()))S.days.push(today());S.days=S.days.slice(-60);save();
+ go('result');
+ const name=S.name?' น้อง'+S.name:'';$('rTitle').textContent=(pct>=80?'เก่งมาก':pct>=50?'ทำได้ดี':'สู้ ๆ นะ')+name+'!';
+ $('rSub').textContent=m.type==='set'?m.set.th+' · '+m.set.id:m.type==='daily'?'ภารกิจวันนี้':'สุ่มคละทุกสถานการณ์';
+ $('rScore').textContent=sc+'/'+n;$('rPct').textContent=pct+'%';
+ $('rRing').style.background=`conic-gradient(#18B5A4 0 ${pct}%, var(--soft) ${pct}% 100%)`;
+ const st=m.type==='set'?starsOf(sc):null;$('rStars').textContent=st==null?'':starTxt(st);
+ $('rMsg').textContent=st==null?'ฝึกเพิ่มได้ทุกวัน':st===3?'ได้ 3 ดาวเต็ม!':'ได้ 10 เต็มเพื่อเก็บ 3 ดาว';
+ const sec=Math.round((Date.now()-Q.t0)/1000);$('rTime').textContent='ใช้เวลา '+Math.floor(sec/60)+' นาที '+sec%60+' วินาที';
+ $('rRev').innerHTML=Q.wrong.length?'<h2>ข้อที่ควรทบทวน</h2>'+Q.wrong.map(w=>`<div class="wrongItem"><span class="pill">ข้อ ${w.n}</span>คำตอบที่ถูก: <b>${esc(w.it.q.options[w.it.q.answer])}</b><div class="muted">${esc(w.it.q.explain)}</div></div>`).join(''):'<h2>ถูกทุกข้อ ยอดเยี่ยมมาก!</h2>';
+ const sets=DATA[curCat.id]||[];const idx=m.type==='set'?sets.findIndex(s=>s.id===m.set.id):-1;
+ const nx=idx>=0&&idx+1<sets.length?sets[idx+1]:null;Q.nextSet=nx;
+ $('rNext').textContent=nx?'ทำชุดถัดไป: '+nx.th:'สุ่มคละอีก 10 ข้อ';$('rAgain').classList.toggle('hide',m.type!=='set');
+}
+function speak(){try{const q=Q.items[Q.i].q;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(q.lines.join('. ').replace(/_{4,}/g,'blank'));u.lang='en-US';u.rate=.85;speechSynthesis.speak(u)}catch(e){$('speakBtn').textContent='เครื่องนี้อ่านออกเสียงไม่ได้'}}
+
+document.addEventListener('click',e=>{
+ const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);return}
+ const c=e.target.closest('[data-cat]');if(c){curCat=CATS.find(x=>x.id===c.dataset.cat);filter='all';syncF();go('sits');return}
+ const s=e.target.closest('[data-set]');if(s){startSet(s.dataset.set);return}
+ const o=e.target.closest('.opt');if(o){pick(+o.dataset.k);return}
+ const f=e.target.closest('[data-f]');if(f){filter=f.dataset.f;syncF();renderSits()}
+});
+function syncF(){document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter))}
+$('nextBtn').onclick=next;$('speakBtn').onclick=speak;
+$('quitBtn').onclick=()=>{try{speechSynthesis.cancel()}catch(e){}go(Q.meta.type==='set'||Q.meta.type==='mix'?'sits':'home')};
+$('mixBtn').onclick=()=>startMix(10,'mix');$('dailyBtn').onclick=()=>startMix(5,'daily');
+$('rAgain').onclick=()=>startSet(Q.meta.set.id);
+$('rNext').onclick=()=>Q.nextSet?startSet(Q.nextSet.id):startMix(10,'mix');
+$('nameBtn').onclick=()=>{$('nameIn').value=S.name;$('nameDlg').classList.remove('hide');$('nameIn').focus()};
+$('nameCancel').onclick=()=>$('nameDlg').classList.add('hide');
+$('nameForm').onsubmit=e=>{e.preventDefault();S.name=$('nameIn').value.trim();save();$('nameDlg').classList.add('hide');render()};
+$('resetBtn').onclick=()=>$('resetAsk').classList.remove('hide');$('resetNo').onclick=()=>$('resetAsk').classList.add('hide');
+$('resetYes').onclick=()=>{S={name:S.name,best:{},answered:0,correct:0,days:[],daily:''};save();$('resetAsk').classList.add('hide');render()};
+go('home');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1580 @@
+[
+ {
+  "id": "P1-D01",
+  "th": "เสียงสระ",
+  "en": "Vowel sounds",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Which word has the SAME vowel sound as \"sheep\"?"
+    ],
+    "options": [
+     "set",
+     "ship",
+     "sit",
+     "seat"
+    ],
+    "answer": 3,
+    "explain": "sheep ออกเสียงสระอี ยาว (/iː/) เหมือน seat ส่วน ship และ sit เป็นสระอิ สั้น และ set เป็นสระเอะ",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has the SAME vowel sound as \"cake\"?"
+    ],
+    "options": [
+     "cat",
+     "car",
+     "rain",
+     "cap"
+    ],
+    "answer": 2,
+    "explain": "cake ออกเสียงสระเอ (/eɪ/) เหมือน rain ส่วน cap และ cat เป็นสระแอ และ car เป็นสระอา",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has the SAME vowel sound as \"boat\"?"
+    ],
+    "options": [
+     "coat",
+     "cook",
+     "hot",
+     "cut"
+    ],
+    "answer": 0,
+    "explain": "boat ออกเสียงสระโอ (/əʊ/ หรือ /oʊ/) เหมือน coat ส่วน hot เป็นสระเอาะ (/ɒ/ แบบอังกฤษ แบบอเมริกันใกล้เสียง อา /ɑː/) cut เป็นสระอะ และ cook เป็นสระอุ",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has the SAME vowel sound as \"moon\"?"
+    ],
+    "options": [
+     "cut",
+     "boat",
+     "book",
+     "school"
+    ],
+    "answer": 3,
+    "explain": "moon ออกเสียงสระอู ยาว (/uː/) เหมือน school ส่วน book ออกเสียงสระอุ สั้น",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Look at the letters \"oo\". Which word has a DIFFERENT vowel sound from the other three?"
+    ],
+    "options": [
+     "good",
+     "food",
+     "foot",
+     "book"
+    ],
+    "answer": 1,
+    "explain": "book, foot, good ออกเสียงสระอุ สั้น (/ʊ/) ส่วน food ออกเสียงสระอู ยาว (/uː/) จึงต่างจากคำอื่น",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has a DIFFERENT vowel sound from the other three?"
+    ],
+    "options": [
+     "cut",
+     "hat",
+     "cat",
+     "bag"
+    ],
+    "answer": 0,
+    "explain": "cat, hat, bag ออกเสียงสระแอ (/æ/) ส่วน cut ออกเสียงสระอะ (/ʌ/)",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Look at the letter \"u\". Which word has a DIFFERENT vowel sound from the other three?"
+    ],
+    "options": [
+     "sun",
+     "bus",
+     "put",
+     "cup"
+    ],
+    "answer": 2,
+    "explain": "cup, sun, bus ออกเสียงสระอะ (/ʌ/) ส่วน put ออกเสียงสระอุ (/ʊ/) แม้จะสะกดด้วย u เหมือนกัน",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has a DIFFERENT vowel sound from the other three?"
+    ],
+    "options": [
+     "girl",
+     "bread",
+     "shirt",
+     "bird"
+    ],
+    "answer": 1,
+    "explain": "bird, girl, shirt ออกเสียงสระเออ (/ɜː/) ส่วน bread ออกเสียงสระเอะ (/e/)",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which pair of words has the SAME vowel sound?"
+    ],
+    "options": [
+     "blue – shoe",
+     "book – boot",
+     "hat – hate",
+     "bit – bite"
+    ],
+    "answer": 0,
+    "explain": "blue กับ shoe ออกเสียงสระ /uː/ เหมือนกัน แม้จะสะกดต่างกัน ส่วน book (/ʊ/) กับ boot (/uː/) hat (/æ/) กับ hate (/eɪ/) และ bit (/ɪ/) กับ bite (/aɪ/) ออกเสียงต่างกัน ต้องฟังเสียง ไม่ใช่ดูตัวสะกด",
+    "level": 3
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has the SAME vowel sound as \"ea\" in \"head\"?"
+    ],
+    "options": [
+     "team",
+     "meat",
+     "beach",
+     "bed"
+    ],
+    "answer": 3,
+    "explain": "ea ใน head ออกเสียง /e/ เหมือน bed ส่วน beach, team และ meat แม้สะกดด้วย ea เหมือนกัน แต่ออกเสียง /iː/",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-D02",
+  "th": "เสียงท้ายคำ -s และ -ed",
+  "en": "Final sounds",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Which word ends with a /z/ sound?"
+    ],
+    "options": [
+     "books",
+     "dogs",
+     "maps",
+     "cats"
+    ],
+    "answer": 1,
+    "explain": "dogs ลงท้ายด้วยเสียงก้อง g จึงออกเสียง -s เป็น /z/ ส่วน cats, maps, books ออกเสียง /s/",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word ends with an /s/ sound?"
+    ],
+    "options": [
+     "eggs",
+     "bags",
+     "trees",
+     "cups"
+    ],
+    "answer": 3,
+    "explain": "cups ลงท้ายด้วยเสียงไม่ก้อง p จึงออกเสียง -s เป็น /s/ ส่วน bags, eggs, trees ออกเสียง /z/",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word ends with an /ɪz/ sound?"
+    ],
+    "options": [
+     "buses",
+     "cats",
+     "dogs",
+     "books"
+    ],
+    "answer": 0,
+    "explain": "คำที่ลงท้ายด้วยเสียง s, x, sh, ch เมื่อเติม -es จะออกเสียง /ɪz/ เช่น buses ส่วน cats และ books ออกเสียง /s/ dogs ออกเสียง /z/",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word ends with an /ɪd/ sound?"
+    ],
+    "options": [
+     "liked",
+     "jumped",
+     "wanted",
+     "opened"
+    ],
+    "answer": 2,
+    "explain": "คำที่ลงท้ายด้วยเสียง t หรือ d เมื่อเติม -ed จะออกเสียง /ɪd/ เช่น wanted ส่วน jumped และ liked ออกเสียง /t/ opened ออกเสียง /d/",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has a DIFFERENT -ed sound from the other three?"
+    ],
+    "options": [
+     "washed",
+     "played",
+     "walked",
+     "cooked"
+    ],
+    "answer": 1,
+    "explain": "walked, cooked, washed ลงท้ายด้วยเสียงไม่ก้อง (k, sh) จึงออกเสียง -ed เป็น /t/ ส่วน played ออกเสียง /d/",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has a DIFFERENT -s/-es ending sound from the other three?"
+    ],
+    "options": [
+     "boxes",
+     "dishes",
+     "pens",
+     "watches"
+    ],
+    "answer": 2,
+    "explain": "watches, boxes, dishes ออกเสียงท้าย /ɪz/ ส่วน pens ออกเสียง /z/",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has a DIFFERENT -ed sound from the other three?"
+    ],
+    "options": [
+     "cleaned",
+     "visited",
+     "needed",
+     "painted"
+    ],
+    "answer": 0,
+    "explain": "needed, visited, painted ลงท้ายด้วยเสียง d หรือ t จึงออกเสียง /ɪd/ ส่วน cleaned ออกเสียง /d/",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "How many syllables are in the word \"washed\"?"
+    ],
+    "options": [
+     "Three",
+     "Two",
+     "Four",
+     "One"
+    ],
+    "answer": 3,
+    "explain": "washed ออกเสียง วอชท์ เป็นพยางค์เดียว -ed ออกเสียงเพียง /t/ ไม่ได้เพิ่มพยางค์ (เพิ่มพยางค์เฉพาะคำที่ลงท้ายด้วยเสียง t หรือ d)",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "In which sentence does the verb end with an /ɪd/ sound?"
+    ],
+    "options": [
+     "She needed some help.",
+     "She played the piano.",
+     "She watched TV.",
+     "She walked to school."
+    ],
+    "answer": 0,
+    "explain": "needed ลงท้ายด้วยเสียง /ɪd/ เพราะคำกริยาเดิมลงท้ายด้วยเสียง /d/ ส่วน walked และ watched ออกเสียง /t/ และ played ออกเสียง /d/",
+    "level": 3
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has the SAME ending sound as \"kissed\"?"
+    ],
+    "options": [
+     "visited",
+     "smiled",
+     "jumped",
+     "hugged"
+    ],
+    "answer": 2,
+    "explain": "kissed กับ jumped ลงท้ายด้วยเสียง /t/ เหมือนกัน ส่วน hugged และ smiled ลงท้ายด้วยเสียง /d/ และ visited ลงท้ายด้วยเสียง /ɪd/",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-D03",
+  "th": "การลงเสียงหนักในคำ",
+  "en": "Word stress",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Which word is stressed on the FIRST syllable?"
+    ],
+    "options": [
+     "banana",
+     "teacher",
+     "computer",
+     "tomorrow"
+    ],
+    "answer": 1,
+    "explain": "teacher ลงเสียงหนักพยางค์แรก TEA-cher ส่วน to-MOR-row, ba-NA-na, com-PU-ter ลงเสียงหนักพยางค์ที่สอง",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word is stressed on the SECOND syllable?"
+    ],
+    "options": [
+     "doctor",
+     "apple",
+     "mother",
+     "begin"
+    ],
+    "answer": 3,
+    "explain": "begin ลงเสียงหนักพยางค์ที่สอง be-GIN ส่วน DOC-tor, MO-ther, AP-ple ลงเสียงหนักพยางค์แรก",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word is stressed on the FIRST syllable?"
+    ],
+    "options": [
+     "birthday",
+     "October",
+     "today",
+     "July"
+    ],
+    "answer": 0,
+    "explain": "BIRTH-day ลงเสียงหนักพยางค์แรก ส่วน to-DAY, Ju-LY, Oc-TO-ber ลงเสียงหนักพยางค์ที่สอง",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word is stressed on the SECOND syllable?"
+    ],
+    "options": [
+     "garden",
+     "table",
+     "giraffe",
+     "window"
+    ],
+    "answer": 2,
+    "explain": "gi-RAFFE ลงเสียงหนักพยางค์ที่สอง ส่วน TA-ble, WIN-dow, GAR-den ลงเสียงหนักพยางค์แรก",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has a DIFFERENT stress pattern from the other three?"
+    ],
+    "options": [
+     "about",
+     "monkey",
+     "pencil",
+     "happy"
+    ],
+    "answer": 0,
+    "explain": "HAP-py, PEN-cil, MON-key ลงเสียงหนักพยางค์แรก ส่วน a-BOUT ลงเสียงหนักพยางค์ที่สอง",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has a DIFFERENT stress pattern from the other three?"
+    ],
+    "options": [
+     "hospital",
+     "family",
+     "beautiful",
+     "potato"
+    ],
+    "answer": 3,
+    "explain": "HOS-pi-tal, BEAU-ti-ful, FA-mi-ly ลงเสียงหนักพยางค์แรก ส่วน po-TA-to ลงเสียงหนักพยางค์ที่สอง",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has a DIFFERENT stress pattern from the other three?"
+    ],
+    "options": [
+     "butterfly",
+     "umbrella",
+     "elephant",
+     "newspaper"
+    ],
+    "answer": 1,
+    "explain": "E-le-phant, BUT-ter-fly, NEWS-pa-per ลงเสียงหนักพยางค์แรก ส่วน um-BREL-la ลงเสียงหนักพยางค์ที่สอง",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which country name is stressed on the LAST syllable?"
+    ],
+    "options": [
+     "China",
+     "Thailand",
+     "Japan",
+     "England"
+    ],
+    "answer": 2,
+    "explain": "ja-PAN ลงเสียงหนักพยางค์สุดท้าย ส่วน THAI-land, ENG-land, CHI-na ลงเสียงหนักพยางค์แรก",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word has the SAME stress pattern as \"banana\" (ba-NA-na)?"
+    ],
+    "options": [
+     "tomorrow",
+     "elephant",
+     "afternoon",
+     "hamburger"
+    ],
+    "answer": 0,
+    "explain": "banana มีสามพยางค์และเน้นพยางค์ที่สอง เหมือน to-MOR-row ส่วน EL-e-phant และ HAM-bur-ger เน้นพยางค์แรก และ af-ter-NOON เน้นพยางค์สุดท้าย",
+    "level": 3
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word is stressed on the LAST syllable?"
+    ],
+    "options": [
+     "beautiful",
+     "holiday",
+     "afternoon",
+     "animal"
+    ],
+    "answer": 2,
+    "explain": "af-ter-NOON เน้นพยางค์สุดท้าย ส่วน BEAU-ti-ful, HOL-i-day และ AN-i-mal เน้นพยางค์แรก",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-D04",
+  "th": "ทำนองเสียงขึ้น คำถาม Yes/No",
+  "en": "Rising intonation",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Which sentence usually ends with a RISING tone (↗)?"
+    ],
+    "options": [
+     "Close the door, please.",
+     "Are you ready?",
+     "Where are you going?",
+     "I'm ready now."
+    ],
+    "answer": 1,
+    "explain": "คำถามที่ตอบด้วย Yes/No เช่น Are you ready? มักขึ้นเสียงสูงท้ายประโยค ส่วนคำถาม Wh- ประโยคบอกเล่า และประโยคคำสั่ง มักลงเสียงต่ำ",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence usually ends with a RISING tone (↗)?"
+    ],
+    "options": [
+     "I have a new pencil.",
+     "What's your name?",
+     "Do you have a pencil?",
+     "Who is that boy?"
+    ],
+    "answer": 2,
+    "explain": "Do you have ...? เป็นคำถาม Yes/No จึงขึ้นเสียงท้ายประโยค ส่วน What และ Who เป็นคำถาม Wh- ที่ลงเสียง",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence usually ends with a RISING tone (↗)?"
+    ],
+    "options": [
+     "It's raining.",
+     "Is it raining?",
+     "What a rainy day!",
+     "Why is it raining?"
+    ],
+    "answer": 1,
+    "explain": "Is it ...? เป็นคำถาม Yes/No จึงขึ้นเสียง ส่วนประโยคบอกเล่า อุทาน และคำถาม Why ลงเสียง",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence usually ends with a RISING tone (↗)?"
+    ],
+    "options": [
+     "This is my book.",
+     "Whose book is this?",
+     "Is this your book?",
+     "Take your book home."
+    ],
+    "answer": 2,
+    "explain": "Is this ...? เป็นคำถาม Yes/No จึงขึ้นเสียง ส่วน Whose เป็นคำถาม Wh- ที่ลงเสียง",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question can you answer with \"Yes\" or \"No\"?"
+    ],
+    "options": [
+     "Why do you like mangoes?",
+     "Which fruit do you like?",
+     "When do you eat mangoes?",
+     "Do you like mangoes?"
+    ],
+    "answer": 3,
+    "explain": "Do you ...? ตอบด้วย Yes/No ได้ และขึ้นเสียงท้ายประโยค ส่วนคำถาม Which, Why, When ต้องตอบเป็นข้อมูล",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence usually ends with a RISING tone (↗)?"
+    ],
+    "options": [
+     "Have you finished your homework?",
+     "When will you finish your homework?",
+     "Finish your homework now.",
+     "I have finished my homework."
+    ],
+    "answer": 0,
+    "explain": "Have you ...? เป็นคำถาม Yes/No จึงขึ้นเสียง ส่วนประโยคบอกเล่า คำถาม When และประโยคคำสั่งลงเสียง",
+    "level": 2
+   },
+   {
+    "context": "Tom wants to know if his friend wants to play.",
+    "lines": [
+     "What does he ask with a rising tone (↗)?"
+    ],
+    "options": [
+     "Let's play football.",
+     "What do you want to play?",
+     "I want to play now.",
+     "Do you want to play?"
+    ],
+    "answer": 3,
+    "explain": "ทอมอยากรู้ว่าเพื่อนอยากเล่นไหม จึงถามแบบ Yes/No Do you want to play? ซึ่งขึ้นเสียง ส่วน What do you want to play? ถามว่าอยากเล่นอะไร และลงเสียง",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence usually ends with a RISING tone (↗)?"
+    ],
+    "options": [
+     "He walks to school.",
+     "Walk to school, please.",
+     "Does he walk to school?",
+     "How does he go to school?"
+    ],
+    "answer": 2,
+    "explain": "Does he ...? เป็นคำถาม Yes/No จึงขึ้นเสียง ส่วนคำถาม How ประโยคบอกเล่า และประโยคคำสั่งลงเสียง",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Ann says, \"You're coming to my party?\" Her voice goes UP (↗) at the end.",
+     "What does the rising tone show?"
+    ],
+    "options": [
+     "She is asking a question.",
+     "She is very angry.",
+     "She is saying goodbye.",
+     "She is giving an order."
+    ],
+    "answer": 0,
+    "explain": "ประโยคนี้เรียงแบบประโยคบอกเล่า แต่แอนใช้เสียงสูงขึ้นตอนท้าย (rising tone) จึงกลายเป็นคำถามว่าอีกฝ่ายจะมางานหรือไม่ ไม่ใช่คำสั่งหรือการโกรธ",
+    "level": 3
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which pair of questions BOTH usually end with a rising tone (↗)?"
+    ],
+    "options": [
+     "What's your name? / Can you swim?",
+     "Where do you live? / Who is he?",
+     "Is it cold? / How are you?",
+     "Can you swim? / Is she your sister?"
+    ],
+    "answer": 3,
+    "explain": "คำถามที่ตอบ Yes/No เช่น Can you swim? และ Is she your sister? มักลงท้ายเสียงสูงขึ้น ส่วนคำถามที่ขึ้นต้นด้วย What, Where, Who หรือ How มักลงท้ายเสียงต่ำลง แต่ละคู่ที่ผิดจึงมีคำถามแบบ Wh- อยู่อย่างน้อยหนึ่งคำถาม",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-D05",
+  "th": "ทำนองเสียงลง คำถาม Wh- และบอกเล่า",
+  "en": "Falling intonation",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Which question usually ends with a FALLING tone (↘)?"
+    ],
+    "options": [
+     "What time is it?",
+     "Are you hungry?",
+     "Is it time to go?",
+     "Are we late?"
+    ],
+    "answer": 0,
+    "explain": "What time ...? เป็นคำถาม Wh- จึงลงเสียงท้ายประโยค ส่วนอีกสามข้อเป็นคำถาม Yes/No ที่ขึ้นเสียง",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence usually ends with a FALLING tone (↘)?"
+    ],
+    "options": [
+     "Is the ice cream cold?",
+     "I like ice cream.",
+     "Do you like ice cream?",
+     "Does she like ice cream?"
+    ],
+    "answer": 1,
+    "explain": "ประโยคบอกเล่า I like ice cream. ลงเสียงท้ายประโยค ส่วนอีกสามข้อเป็นคำถาม Yes/No ที่ขึ้นเสียง",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question usually ends with a FALLING tone (↘)?"
+    ],
+    "options": [
+     "Who is your English teacher?",
+     "Is English easy for you?",
+     "Is Mr. Brown your teacher?",
+     "Do you have English today?"
+    ],
+    "answer": 0,
+    "explain": "Who ...? เป็นคำถาม Wh- จึงลงเสียง ส่วนอีกสามข้อเป็นคำถาม Yes/No",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence usually ends with a FALLING tone (↘)?"
+    ],
+    "options": [
+     "Is the window open?",
+     "Is it hot in here?",
+     "Please open the window.",
+     "Shall I open the window?"
+    ],
+    "answer": 2,
+    "explain": "ประโยคขอร้อง Please open the window. ลงเสียง ส่วนอีกสามข้อเป็นคำถาม Yes/No ที่ขึ้นเสียง",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question usually ends with a FALLING tone (↘)?"
+    ],
+    "options": [
+     "Do you go to school by bus?",
+     "Can you walk to school?",
+     "Is your school far?",
+     "How do you go to school?"
+    ],
+    "answer": 3,
+    "explain": "How ...? เป็นคำถาม Wh- จึงลงเสียง ส่วน Do, Is, Can เป็นคำถาม Yes/No ที่ขึ้นเสียง",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question usually ends with a FALLING tone (↘)?"
+    ],
+    "options": [
+     "Were you late yesterday?",
+     "Is the bus late?",
+     "Why are you late?",
+     "Are you late today?"
+    ],
+    "answer": 2,
+    "explain": "Why ...? เป็นคำถาม Wh- จึงลงเสียง ส่วนอีกสามข้อเป็นคำถาม Yes/No",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question needs an answer with information, NOT \"Yes\" or \"No\"?"
+    ],
+    "options": [
+     "Did you go out yesterday?",
+     "Was it hot yesterday?",
+     "Did you have fun?",
+     "Where did you go yesterday?"
+    ],
+    "answer": 3,
+    "explain": "Where ...? ต้องตอบเป็นสถานที่ จึงเป็นคำถาม Wh- ที่ลงเสียง ส่วนอีกสามข้อตอบด้วย Yes/No ได้",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question usually ends with a FALLING tone (↘)?"
+    ],
+    "options": [
+     "Do you want this one?",
+     "Which one do you want?",
+     "Is there one for me?",
+     "Is this one yours?"
+    ],
+    "answer": 1,
+    "explain": "Which ...? เป็นคำถาม Wh- จึงลงเสียง ส่วนอีกสามข้อเป็นคำถาม Yes/No ที่ขึ้นเสียง",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which pair of sentences BOTH usually end with a falling tone (↘)?"
+    ],
+    "options": [
+     "Do you like it? / Is it hot?",
+     "Are you tired? / Where do you live?",
+     "Can I go? / What's that?",
+     "Where do you live? / Please sit down."
+    ],
+    "answer": 3,
+    "explain": "คำถาม Wh- อย่าง Where do you live? และประโยคคำสั่งอย่าง Please sit down. มักลงท้ายเสียงต่ำลง ส่วนคำถาม Yes/No อย่าง Are you tired?, Do you like it?, Is it hot? และ Can I go? มักลงท้ายเสียงสูงขึ้น",
+    "level": 3
+   },
+   {
+    "context": null,
+    "lines": [
+     "Mai asks, \"Do you want tea or coffee?\" She wants Ben to choose one of the two drinks.",
+     "How does her voice usually go?"
+    ],
+    "options": [
+     "Up on both drinks",
+     "Up on \"tea\" and down on \"coffee\"",
+     "Down on both drinks",
+     "Down on \"tea\" and up on \"coffee\""
+    ],
+    "answer": 1,
+    "explain": "คำถามให้เลือกระหว่างสองอย่าง มักใช้เสียงสูงที่ทางเลือกแรก (tea ↗) และเสียงต่ำที่ทางเลือกสุดท้าย (coffee ↘) เพื่อบอกว่ามีให้เลือกแค่สองอย่างนี้",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-D06",
+  "th": "ตัวพิมพ์ใหญ่",
+  "en": "Capital letters",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "my birthday is in June.",
+     "My birthday is in June.",
+     "My Birthday is in june.",
+     "My birthday is in june."
+    ],
+    "answer": 1,
+    "explain": "คำแรกของประโยคและชื่อเดือนต้องขึ้นต้นด้วยตัวพิมพ์ใหญ่ ส่วน birthday ไม่ต้องใช้ตัวพิมพ์ใหญ่",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "We live in Thailand.",
+     "we live in thailand.",
+     "We Live in Thailand.",
+     "We live in thailand."
+    ],
+    "answer": 0,
+    "explain": "ชื่อประเทศ Thailand ต้องขึ้นต้นด้วยตัวพิมพ์ใหญ่ ส่วนคำกริยา live ไม่ต้องใช้ตัวพิมพ์ใหญ่",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "Christmas is in december.",
+     "Christmas Is in December.",
+     "Christmas is in December.",
+     "christmas is in December."
+    ],
+    "answer": 2,
+    "explain": "ชื่อเทศกาล (Christmas) และชื่อเดือน (December) ต้องขึ้นต้นด้วยตัวพิมพ์ใหญ่ ส่วน is ไม่ต้อง",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which word does NOT need a capital letter?"
+    ],
+    "options": [
+     "apple",
+     "monday",
+     "bangkok",
+     "english"
+    ],
+    "answer": 0,
+    "explain": "apple เป็นคำนามทั่วไป จึงไม่ต้องใช้ตัวพิมพ์ใหญ่ ส่วน Monday (วัน), Bangkok (เมือง), English (ภาษา) ต้องใช้ตัวพิมพ์ใหญ่",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "Tom and I go to school on monday.",
+     "tom and I go to school on Monday.",
+     "Tom and i go to school on Monday.",
+     "Tom and I go to school on Monday."
+    ],
+    "answer": 3,
+    "explain": "ชื่อคน (Tom) คำว่า I และชื่อวัน (Monday) ต้องใช้ตัวพิมพ์ใหญ่เสมอ",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "Is nida from Chiang Mai?",
+     "Is Nida from chiang mai?",
+     "Is Nida from Chiang Mai?",
+     "is Nida from Chiang Mai?"
+    ],
+    "answer": 2,
+    "explain": "คำแรกของประโยค ชื่อคน (Nida) และชื่อเมือง (Chiang Mai) ต้องขึ้นต้นด้วยตัวพิมพ์ใหญ่",
+    "level": 2
+   },
+   {
+    "context": "My friend lives in japan near the sea.",
+    "lines": [
+     "Which word should start with a capital letter?"
+    ],
+    "options": [
+     "sea",
+     "lives",
+     "friend",
+     "japan"
+    ],
+    "answer": 3,
+    "explain": "Japan เป็นชื่อประเทศ จึงต้องเขียนเป็น Japan ส่วนคำอื่นเป็นคำทั่วไป",
+    "level": 2
+   },
+   {
+    "context": "We went to the zoo on saturday with my dad.",
+    "lines": [
+     "Which word should start with a capital letter?"
+    ],
+    "options": [
+     "dad",
+     "saturday",
+     "zoo",
+     "went"
+    ],
+    "answer": 1,
+    "explain": "ชื่อวันต้องขึ้นต้นด้วยตัวพิมพ์ใหญ่ Saturday ส่วน my dad ไม่ได้ใช้เป็นชื่อ จึงใช้ตัวพิมพ์เล็ก",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "\"my friend ploy lives in bangkok.\"",
+     "How many words in this sentence need a capital letter?"
+    ],
+    "options": [
+     "Four",
+     "One",
+     "Two",
+     "Three"
+    ],
+    "answer": 3,
+    "explain": "คำที่ต้องขึ้นต้นด้วยตัวพิมพ์ใหญ่มีสามคำ คือ My (คำแรกของประโยค) Ploy (ชื่อคน) และ Bangkok (ชื่อเมือง)",
+    "level": 3
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "On Monday, Mr. Smith and I visited London.",
+     "On monday, Mr. Smith and I visited London.",
+     "On Monday, Mr. Smith and i visited London.",
+     "On Monday, mr. Smith and I visited london."
+    ],
+    "answer": 0,
+    "explain": "ชื่อวัน (Monday) คำนำหน้าชื่อ (Mr.) ชื่อคน (Smith) ชื่อเมือง (London) และคำว่า I ต้องขึ้นต้นด้วยตัวพิมพ์ใหญ่เสมอ ประโยคที่ผิดแต่ละประโยคมีคำที่ควรเป็นตัวพิมพ์ใหญ่แต่ไม่ได้เขียน",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-D07",
+  "th": "จุด เครื่องหมายคำถาม อัศเจรีย์",
+  "en": "Full stops, question & exclamation marks",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "where are you going?",
+     "Where, are you going?",
+     "Where are you going?",
+     "Where are you going."
+    ],
+    "answer": 2,
+    "explain": "ประโยคคำถามต้องจบด้วยเครื่องหมายคำถาม (?) และขึ้นต้นด้วยตัวพิมพ์ใหญ่ ไม่ต้องมีจุลภาคหลัง Where",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Do you like music ____",
+     "Which mark should go in the blank?"
+    ],
+    "options": [
+     "a full stop (.)",
+     "a question mark (?)",
+     "an exclamation mark (!)",
+     "a comma (,)"
+    ],
+    "answer": 1,
+    "explain": "Do you ...? เป็นประโยคคำถาม จึงจบด้วยเครื่องหมายคำถาม (?)",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "My sister is ten years old ____",
+     "Which mark should go in the blank?"
+    ],
+    "options": [
+     "a question mark (?)",
+     "an apostrophe (')",
+     "a comma (,)",
+     "a full stop (.)"
+    ],
+    "answer": 3,
+    "explain": "ประโยคบอกเล่าทั่วไปจบด้วยจุด (.)",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Ouch ____ I hurt my finger.",
+     "Which mark should go in the blank?"
+    ],
+    "options": [
+     "an apostrophe (')",
+     "a question mark (?)",
+     "an exclamation mark (!)",
+     "a hyphen (-)"
+    ],
+    "answer": 2,
+    "explain": "Ouch เป็นคำอุทานแสดงความเจ็บ จึงตามด้วยเครื่องหมายอัศเจรีย์ (!)",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence needs a question mark (?) at the end?"
+    ],
+    "options": [
+     "Please sit down",
+     "Can you help me",
+     "What a big dog",
+     "I can help you"
+    ],
+    "answer": 1,
+    "explain": "Can you ...? เป็นประโยคคำถาม จึงต้องจบด้วย (?) ส่วนประโยคขอร้อง บอกเล่า และอุทานไม่ใช้ (?)",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence needs an exclamation mark (!) at the end?"
+    ],
+    "options": [
+     "What a cute puppy",
+     "Is the puppy cute",
+     "The puppy is in the box",
+     "Where is the puppy"
+    ],
+    "answer": 0,
+    "explain": "What a ...! เป็นประโยคอุทาน จึงต้องจบด้วย (!) ส่วน Where และ Is เป็นคำถาม",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Tom shouted, \"Watch out ____ A car is coming!\"",
+     "Which mark should go in the blank?"
+    ],
+    "options": [
+     "a question mark (?)",
+     "an exclamation mark (!)",
+     "a comma (,)",
+     "an apostrophe (')"
+    ],
+    "answer": 1,
+    "explain": "Watch out! เป็นคำเตือนเมื่อมีอันตราย จึงใช้เครื่องหมายอัศเจรีย์ (!)",
+    "level": 2
+   },
+   {
+    "context": "I like cats. Do you like cats? They are so cute!",
+    "lines": [
+     "How many sentences are there?"
+    ],
+    "options": [
+     "Two",
+     "Four",
+     "Five",
+     "Three"
+    ],
+    "answer": 3,
+    "explain": "มี 3 ประโยค จบด้วย (.) (?) และ (!) อย่างละ 1 ประโยค",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which text uses ALL the marks correctly?"
+    ],
+    "options": [
+     "Wow! You got a new bike. Can I ride it?",
+     "Wow! You got a new bike. Can I ride it.",
+     "Wow. You got a new bike! Can I ride it.",
+     "Wow? You got a new bike. Can I ride it!"
+    ],
+    "answer": 0,
+    "explain": "Wow แสดงความตื่นเต้นจึงใช้ ! ประโยคบอกเล่าใช้ . และ Can I ride it เป็นคำถามจึงใช้ ? คำตอบที่ผิดมีอย่างน้อยหนึ่งจุดที่ใช้เครื่องหมายผิด โดยเฉพาะคำถามที่ลงท้ายด้วย . หรือ !",
+    "level": 3
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is NOT written correctly?"
+    ],
+    "options": [
+     "What a big cake!",
+     "Is this your pencil?",
+     "I can't find my pencil.",
+     "Where is my pencil."
+    ],
+    "answer": 3,
+    "explain": "Where is my pencil เป็นคำถาม ต้องลงท้ายด้วยเครื่องหมาย ? ไม่ใช่ . ประโยคอื่นใช้เครื่องหมายถูกต้อง คำว่า NOT ต้องหาประโยคที่ผิด",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-D08",
+  "th": "จุลภาคและ apostrophe",
+  "en": "Commas & apostrophes",
+  "questions": [
+   {
+    "context": "It's very hot today.",
+    "lines": [
+     "What does \"It's\" mean here?"
+    ],
+    "options": [
+     "Its",
+     "It does",
+     "It was",
+     "It is"
+    ],
+    "answer": 3,
+    "explain": "It's ในประโยคนี้ย่อมาจาก It is ส่วน its (ไม่มี ') แปลว่า ของมัน",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "What is the short form of \"I am\"?"
+    ],
+    "options": [
+     "Im'",
+     "I'm",
+     "I'am",
+     "Im"
+    ],
+    "answer": 1,
+    "explain": "I am ย่อเป็น I'm โดยใช้ ' แทนตัว a ที่หายไป",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "What is the long form of \"don't\"?"
+    ],
+    "options": [
+     "did not",
+     "done not",
+     "does not",
+     "do not"
+    ],
+    "answer": 3,
+    "explain": "don't ย่อมาจาก do not ส่วน did not ย่อเป็น didn't และ does not ย่อเป็น doesn't",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "Were going to the beach.",
+     "We'are going to the beach.",
+     "We're going to the beach.",
+     "Wer'e going to the beach."
+    ],
+    "answer": 2,
+    "explain": "We are ย่อเป็น We're (' แทนตัว a) ส่วน Were เป็นกริยาช่อง 2 ของ are ความหมายต่างกัน",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "I like apples, oranges and bananas.",
+     "I like apples oranges and bananas.",
+     "I like, apples, oranges and bananas.",
+     "I like apples, oranges, and, bananas."
+    ],
+    "answer": 0,
+    "explain": "เมื่อเรียงของหลายอย่าง ใช้จุลภาค (,) คั่น และใช้ and ก่อนอย่างสุดท้าย ไม่ใส่จุลภาคหลัง like หรือหลัง and",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "This is Toms bag.",
+     "This is Tom's bag.",
+     "This is Toms's bag.",
+     "This is Tom,s bag."
+    ],
+    "answer": 1,
+    "explain": "แสดงความเป็นเจ้าของด้วย 's เช่น Tom's bag (กระเป๋าของทอม)",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "You're a student, are'nt you?",
+     "You're a student, aren't you.",
+     "You're a student, aren't you?",
+     "You're a student aren't you?"
+    ],
+    "answer": 2,
+    "explain": "ก่อนคำถามท้าย (aren't you) ต้องมีจุลภาค และจบด้วย (?) ส่วน are not ย่อเป็น aren't (' แทนตัว o)",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "The dog's name is Max.",
+     "The dog's' name is Max.",
+     "The dog,s name is Max.",
+     "The dogs name is Max."
+    ],
+    "answer": 0,
+    "explain": "ชื่อของสุนัข เขียนว่า The dog's name ใช้ 's แสดงความเป็นเจ้าของ",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is written correctly?"
+    ],
+    "options": [
+     "The cat is licking its' paw.",
+     "The cat is licking it's paw.",
+     "The cat is licking its paw.",
+     "The cat's is licking its paw."
+    ],
+    "answer": 2,
+    "explain": "its (ของมัน) ไม่มีเครื่องหมาย ' ส่วน it's ย่อมาจาก it is จึงใช้ในประโยคนี้ไม่ได้ its' ไม่มีในภาษาอังกฤษ และ The cat's is ใช้ ' ผิดที่",
+    "level": 3
+   },
+   {
+    "context": null,
+    "lines": [
+     "\"These are my sisters' bags.\"",
+     "What does this sentence mean?"
+    ],
+    "options": [
+     "The bags belong to two or more sisters.",
+     "My sister has only one bag.",
+     "My sisters are carrying one bag.",
+     "The bags belong to only one sister."
+    ],
+    "answer": 0,
+    "explain": "เครื่องหมาย ' หลังตัว s (sisters') แสดงความเป็นเจ้าของของคำนามพหูพจน์ จึงหมายถึงพี่สาวหรือน้องสาวหลายคน ถ้าเป็นคนเดียวจะเขียน sister's",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-D09",
+  "th": "การเรียงคำในประโยคบอกเล่า",
+  "en": "Word order",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is correct?"
+    ],
+    "options": [
+     "I have a red car.",
+     "I red have a car.",
+     "I have a car red.",
+     "I have red a car."
+    ],
+    "answer": 0,
+    "explain": "ภาษาอังกฤษวางคำคุณศัพท์ไว้หน้าคำนาม a red car (ภาษาไทยพูดว่า รถสีแดง)",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is correct?"
+    ],
+    "options": [
+     "I every day play football.",
+     "Every I day play football.",
+     "I play football every day.",
+     "I play every day football."
+    ],
+    "answer": 2,
+    "explain": "ประโยคบอกเล่าเรียง ประธาน + กริยา + กรรม แล้วตามด้วยคำบอกเวลา every day ไว้ท้ายประโยค",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is correct?"
+    ],
+    "options": [
+     "My brother is very tall.",
+     "My brother is tall very.",
+     "Very my brother is tall.",
+     "My brother very is tall."
+    ],
+    "answer": 0,
+    "explain": "very ขยายคำคุณศัพท์ จึงวางไว้หน้า tall ทันที is very tall",
+    "level": 1
+   },
+   {
+    "context": "Translate into English: บ้านหลังใหญ่",
+    "lines": [
+     "Which is correct?"
+    ],
+    "options": [
+     "house a big",
+     "a house big",
+     "big a house",
+     "a big house"
+    ],
+    "answer": 3,
+    "explain": "ภาษาอังกฤษเรียง a + คำคุณศัพท์ + คำนาม เป็น a big house ไม่เรียงตามภาษาไทย",
+    "level": 1
+   },
+   {
+    "context": "Put the words in order: school / at / lunch / we / eat",
+    "lines": [
+     "Which sentence is correct?"
+    ],
+    "options": [
+     "We at school eat lunch.",
+     "We eat lunch at school.",
+     "Eat we lunch at school.",
+     "We lunch eat at school."
+    ],
+    "answer": 1,
+    "explain": "เรียง ประธาน (We) + กริยา (eat) + กรรม (lunch) + สถานที่ (at school)",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is correct?"
+    ],
+    "options": [
+     "She has big a black dog.",
+     "She has a dog big black.",
+     "She has a big black dog.",
+     "She has a black big dog."
+    ],
+    "answer": 2,
+    "explain": "คำบอกขนาด (big) มาก่อนคำบอกสี (black) และทั้งหมดอยู่หน้าคำนาม dog",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is correct?"
+    ],
+    "options": [
+     "She always early gets up.",
+     "She gets always up early.",
+     "She gets up always early.",
+     "She always gets up early."
+    ],
+    "answer": 3,
+    "explain": "คำบอกความถี่ (always) วางไว้หน้ากริยาแท้ gets",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which is correct?"
+    ],
+    "options": [
+     "two birds little",
+     "two little birds",
+     "birds two little",
+     "little two birds"
+    ],
+    "answer": 1,
+    "explain": "ตัวเลขมาก่อนคำคุณศัพท์ และทั้งหมดอยู่หน้าคำนาม two little birds",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which sentence is correct?"
+    ],
+    "options": [
+     "We have usually lunch at school at noon.",
+     "We usually lunch have at school at noon.",
+     "We usually have lunch at school at noon.",
+     "We usually have at noon lunch at school."
+    ],
+    "answer": 2,
+    "explain": "usually (คำบอกความถี่) วางหน้ากริยาแท้ have และกรรม lunch ต้องตามหลังกริยาทันที แล้วจึงตามด้วยสถานที่ (at school) และเวลา (at noon)",
+    "level": 3
+   },
+   {
+    "context": "Translate into English: แมวสีขาวตัวเล็กสองตัว",
+    "lines": [
+     "Which is correct?"
+    ],
+    "options": [
+     "small two white cats",
+     "two small white cats",
+     "two cats small white",
+     "two white small cats"
+    ],
+    "answer": 1,
+    "explain": "ภาษาอังกฤษเรียงจำนวน (two) ขนาด (small) สี (white) แล้วจึงตามด้วยคำนาม (cats) ซึ่งกลับกันกับภาษาไทยที่วางคำนามไว้หน้า",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-D10",
+  "th": "การเรียงคำในประโยคคำถาม",
+  "en": "Question word order",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Which question is correct?"
+    ],
+    "options": [
+     "Where you live?",
+     "Do you where live?",
+     "Where you do live?",
+     "Where do you live?"
+    ],
+    "answer": 3,
+    "explain": "คำถาม Wh- เรียง คำถาม + do/does + ประธาน + กริยา Where do you live? (ภาษาไทยพูดว่า คุณอยู่ที่ไหน)",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question is correct?"
+    ],
+    "options": [
+     "Can swim he?",
+     "Can he swim?",
+     "Swim can he?",
+     "He swim can?"
+    ],
+    "answer": 1,
+    "explain": "คำถาม Yes/No กับ can ให้ย้าย can ไว้หน้าประธาน Can he swim?",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question is correct?"
+    ],
+    "options": [
+     "Your sister how old is?",
+     "How old your sister is?",
+     "How is your sister old?",
+     "How old is your sister?"
+    ],
+    "answer": 3,
+    "explain": "เรียง How old + is + ประธาน (your sister)",
+    "level": 1
+   },
+   {
+    "context": "Put the words in order: you / are / how",
+    "lines": [
+     "Which question is correct?"
+    ],
+    "options": [
+     "How you are?",
+     "How are you?",
+     "Are how you?",
+     "Are you how?"
+    ],
+    "answer": 1,
+    "explain": "เรียง How + are + you",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question is correct?"
+    ],
+    "options": [
+     "What is she doing?",
+     "Is what she doing?",
+     "What doing is she?",
+     "What she is doing?"
+    ],
+    "answer": 0,
+    "explain": "คำถาม Wh- กับ is ต้องวาง is ไว้หน้าประธาน What is she doing?",
+    "level": 2
+   },
+   {
+    "context": "Translate into English: คุณชอบสีอะไร",
+    "lines": [
+     "Which question is correct?"
+    ],
+    "options": [
+     "What do you like colour?",
+     "What colour like you?",
+     "What colour do you like?",
+     "What colour you like?"
+    ],
+    "answer": 2,
+    "explain": "เรียง What colour + do + you + like ไม่เรียงตามภาษาไทย",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question is correct?"
+    ],
+    "options": [
+     "Like Ken does football?",
+     "Does Ken likes football?",
+     "Do Ken like football?",
+     "Does Ken like football?"
+    ],
+    "answer": 3,
+    "explain": "ประธานเอกพจน์ (Ken) ใช้ Does และกริยาไม่เติม s Does Ken like ...?",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question is correct?"
+    ],
+    "options": [
+     "Where went you yesterday?",
+     "Where you went yesterday?",
+     "Where did you go yesterday?",
+     "Where did you went yesterday?"
+    ],
+    "answer": 2,
+    "explain": "ใช้ did ในคำถามอดีต แล้วกริยากลับเป็นช่อง 1 Where did you go ...?",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Which question is correct?"
+    ],
+    "options": [
+     "What time does the film start?",
+     "What time is the film start?",
+     "What time the film starts?",
+     "What time does the film starts?"
+    ],
+    "answer": 0,
+    "explain": "คำถามใน Present Simple ใช้ Wh- + does + ประธาน + กริยาช่องที่ 1 ไม่เติม s คือ What time does the film start? เมื่อมี does แล้วกริยาต้องไม่เติม s",
+    "level": 3
+   },
+   {
+    "context": "Put the words in order: did / where / last / you / go / weekend",
+    "lines": [
+     "Which question is correct?"
+    ],
+    "options": [
+     "Where did go you last weekend?",
+     "Where did you go last weekend?",
+     "Did where you go last weekend?",
+     "Where you did go last weekend?"
+    ],
+    "answer": 1,
+    "explain": "คำถามอดีตเรียง Wh- + did + ประธาน + กริยาช่องที่ 1 + เวลา คือ Where did you go last weekend?",
+    "level": 3
+   }
+  ]
+ }
+]

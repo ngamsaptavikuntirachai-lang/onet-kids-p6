@@ -1,0 +1,3333 @@
+[
+ {
+  "id": "P2-A01",
+  "th": "ป้ายจราจร",
+  "en": "Traffic signs",
+  "questions": [
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"STOP\"",
+     "What should a driver do at this sign?"
+    ],
+    "options": [
+     "Stop the car completely",
+     "Drive a little faster",
+     "Turn on the radio now",
+     "Park the car on the left"
+    ],
+    "answer": 0,
+    "explain": "STOP แปลว่า หยุด ผู้ขับขี่ต้องหยุดรถให้สนิท",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"SCHOOL ZONE – SLOW DOWN\"",
+     "What should drivers do here?"
+    ],
+    "options": [
+     "Stop and park",
+     "Turn around",
+     "Drive fast",
+     "Drive slowly"
+    ],
+    "answer": 3,
+    "explain": "SLOW DOWN แปลว่า ลดความเร็ว เพราะเป็นเขตโรงเรียน (school zone) ที่มีเด็กเดินไปมา",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"PEDESTRIAN CROSSING\"",
+     "Who crosses the road here?"
+    ],
+    "options": [
+     "Cars that are turning",
+     "Bicycles going fast",
+     "People who are walking",
+     "Trains that are passing"
+    ],
+    "answer": 2,
+    "explain": "pedestrian แปลว่า คนเดินเท้า pedestrian crossing คือทางม้าลายสำหรับคนข้ามถนน",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"BUS STOP\"",
+     "What can people do here?"
+    ],
+    "options": [
+     "Park their cars",
+     "Wait for a bus",
+     "Cross the road",
+     "Ride a bicycle"
+    ],
+    "answer": 1,
+    "explain": "BUS STOP คือป้ายรถเมล์ ที่สำหรับยืนรอรถโดยสาร",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"NO U-TURN\"",
+     "What must drivers NOT do here?"
+    ],
+    "options": [
+     "Turn on their lights",
+     "Stop at the red light",
+     "Turn around and go back",
+     "Go straight on"
+    ],
+    "answer": 2,
+    "explain": "U-turn คือการกลับรถ NO U-TURN จึงแปลว่า ห้ามกลับรถ",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"NO ENTRY\"",
+     "Which sentence is TRUE?"
+    ],
+    "options": [
+     "Cars can enter this road.",
+     "Cars must park on this road.",
+     "People must enter here.",
+     "Cars must not go into this road."
+    ],
+    "answer": 3,
+    "explain": "NO ENTRY แปลว่า ห้ามเข้า รถห้ามเข้าถนนสายนี้",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"RED – STOP / YELLOW – GET READY TO STOP / GREEN – GO\"",
+     "The light is yellow. What should drivers do?"
+    ],
+    "options": [
+     "Drive much faster",
+     "Park the car now",
+     "Get ready to stop",
+     "Turn around quickly"
+    ],
+    "answer": 2,
+    "explain": "ป้ายบอกว่าไฟเหลือง (YELLOW) หมายถึง GET READY TO STOP คือเตรียมหยุด",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"SPEED LIMIT 30\"",
+     "What does this sign mean?"
+    ],
+    "options": [
+     "Don't drive faster than 30 km/h.",
+     "Drive at least 30 km/h.",
+     "Only 30 cars can use this road.",
+     "The road is 30 km long."
+    ],
+    "answer": 0,
+    "explain": "speed limit คือ ความเร็วสูงสุดที่ขับได้ จึงห้ามขับเร็วเกิน 30 กิโลเมตรต่อชั่วโมง",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"SCHOOL ZONE – SPEED LIMIT 30 – 7–9 a.m. and 3–5 p.m.\"",
+     "Dad drives past the school at 4 p.m. What must he do?"
+    ],
+    "options": [
+     "Drive at any speed he likes.",
+     "Stop the car and park it.",
+     "Drive at about 60 km/h.",
+     "Drive no faster than 30 km/h."
+    ],
+    "answer": 3,
+    "explain": "ป้ายจำกัดความเร็ว 30 กม./ชม. ช่วง 7–9 น. และ 15–17 น. เวลา 16:00 น. อยู่ในช่วงบ่าย พ่อจึงต้องขับไม่เกิน 30 กม./ชม. ไม่ได้บอกให้หยุดรถ",
+    "level": 3
+   },
+   {
+    "context": "There are two signs on the same road.",
+    "lines": [
+     "\"NO U-TURN\" and \"ONE WAY →\"",
+     "Which sentence is TRUE?"
+    ],
+    "options": [
+     "Drivers can go both ways along this road.",
+     "Drivers must keep going in the arrow's direction.",
+     "Drivers can turn around here and go back.",
+     "Drivers must stop here and wait for a while."
+    ],
+    "answer": 1,
+    "explain": "NO U-TURN คือห้ามกลับรถ และ ONE WAY → คือรถวิ่งได้ทางเดียวตามลูกศร ผู้ขับจึงต้องขับตรงไปตามทิศของลูกศร ต้องใช้ความหมายของป้ายทั้งสองร่วมกัน",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A02",
+  "th": "ป้ายห้าม",
+  "en": "No-signs",
+  "questions": [
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"NO SMOKING\"",
+     "What does this sign mean?"
+    ],
+    "options": [
+     "You must not eat here.",
+     "You must not run here.",
+     "You can smoke here.",
+     "You must not smoke here."
+    ],
+    "answer": 3,
+    "explain": "NO SMOKING แปลว่า ห้ามสูบบุหรี่",
+    "level": 1
+   },
+   {
+    "context": "There is a sign next to the lake.",
+    "lines": [
+     "\"NO SWIMMING\"",
+     "What must people NOT do?"
+    ],
+    "options": [
+     "Walk near the lake",
+     "Sit by the lake",
+     "Swim in the lake",
+     "Take photos of the lake"
+    ],
+    "answer": 2,
+    "explain": "NO SWIMMING แปลว่า ห้ามว่ายน้ำ จึงห้ามลงว่ายน้ำในทะเลสาบ ส่วนการเดิน ถ่ายรูป หรือนั่งริมทะเลสาบทำได้",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"NO LITTERING\"",
+     "What does this sign mean?"
+    ],
+    "options": [
+     "Don't shout near here.",
+     "Don't drop rubbish here.",
+     "Don't run in this area.",
+     "Don't sit on the grass."
+    ],
+    "answer": 1,
+    "explain": "litter แปลว่า ทิ้งขยะไม่เป็นที่ NO LITTERING จึงแปลว่า ห้ามทิ้งขยะ",
+    "level": 1
+   },
+   {
+    "context": "Read the sign at the temple door.",
+    "lines": [
+     "\"NO SHOES INSIDE\"",
+     "What should visitors do before they go in?"
+    ],
+    "options": [
+     "Buy new shoes",
+     "Wash their shoes",
+     "Take off their shoes",
+     "Put on their shoes"
+    ],
+    "answer": 2,
+    "explain": "NO SHOES INSIDE แปลว่า ห้ามสวมรองเท้าเข้าไปข้างใน จึงต้องถอดรองเท้าก่อน",
+    "level": 1
+   },
+   {
+    "context": "Ben is in a museum. He sees this sign.",
+    "lines": [
+     "\"NO PHOTOS\"",
+     "Ben wants to take a picture. What should he do?"
+    ],
+    "options": [
+     "Use the flash",
+     "Put his camera away",
+     "Ask a friend to take one",
+     "Take many pictures"
+    ],
+    "answer": 1,
+    "explain": "NO PHOTOS แปลว่า ห้ามถ่ายรูป เบนจึงต้องเก็บกล้อง การให้เพื่อนถ่ายแทนก็ยังเป็นการถ่ายรูป",
+    "level": 2
+   },
+   {
+    "context": "There is a sign next to a painting.",
+    "lines": [
+     "\"PLEASE DO NOT TOUCH\"",
+     "What should visitors do?"
+    ],
+    "options": [
+     "Look but not touch",
+     "Clean it",
+     "Touch it gently",
+     "Take it home"
+    ],
+    "answer": 0,
+    "explain": "DO NOT TOUCH แปลว่า ห้ามจับ ผู้ชมจึงทำได้แค่ดู",
+    "level": 2
+   },
+   {
+    "context": "Read the sign in the computer room.",
+    "lines": [
+     "\"NO FOOD OR DRINKS\"",
+     "Which is NOT allowed?"
+    ],
+    "options": [
+     "Using computers",
+     "Reading books",
+     "Talking quietly",
+     "Drinking juice"
+    ],
+    "answer": 3,
+    "explain": "NO FOOD OR DRINKS แปลว่า ห้ามนำอาหารและเครื่องดื่มเข้า จึงห้ามดื่มน้ำผลไม้",
+    "level": 2
+   },
+   {
+    "context": "Tom is riding his bike in the park. He sees this sign.",
+    "lines": [
+     "\"NO CYCLING\"",
+     "What should Tom do?"
+    ],
+    "options": [
+     "Ride next to a friend",
+     "Get off and walk his bike",
+     "Ride faster on the path",
+     "Ride on the grass instead"
+    ],
+    "answer": 1,
+    "explain": "NO CYCLING แปลว่า ห้ามขี่จักรยาน ทอมจึงต้องลงจากจักรยานแล้วจูงเดิน",
+    "level": 2
+   },
+   {
+    "context": "Read the sign in the library.",
+    "lines": [
+     "\"NO FOOD OR DRINKS. WATER IN A BOTTLE WITH A LID IS OK.\"",
+     "What can Mai bring into the library?"
+    ],
+    "options": [
+     "A bottle of water with a lid",
+     "A cup of hot tea with milk",
+     "An open can of orange juice",
+     "A bag of potato chips for later"
+    ],
+    "answer": 0,
+    "explain": "ป้ายห้ามอาหารและเครื่องดื่ม แต่ยกเว้นน้ำเปล่าในขวดที่มีฝาปิด ชา ขนมมันฝรั่ง และน้ำผลไม้กระป๋องที่เปิดแล้วจึงเอาเข้าไม่ได้",
+    "level": 3
+   },
+   {
+    "context": "Read the sign at the beach.",
+    "lines": [
+     "\"NO SWIMMING AFTER 6 P.M.\"",
+     "Which sentence is TRUE?"
+    ],
+    "options": [
+     "You can swim here at 7 p.m.",
+     "You can swim here only at night.",
+     "You can swim here at 5 p.m.",
+     "You can never swim here."
+    ],
+    "answer": 2,
+    "explain": "ป้ายห้ามว่ายน้ำหลัง 18:00 น. เวลา 17:00 น. ยังว่ายได้ ส่วน 19:00 น. และตอนกลางคืนว่ายไม่ได้ และป้ายไม่ได้ห้ามตลอดเวลา",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A03",
+  "th": "ป้ายเตือนอันตราย",
+  "en": "Warning signs",
+  "questions": [
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"DANGER! DEEP WATER\"",
+     "What does this sign tell you?"
+    ],
+    "options": [
+     "The water is clean to drink.",
+     "The water is deep and dangerous.",
+     "There are swimming lessons here.",
+     "The water is safe for children."
+    ],
+    "answer": 1,
+    "explain": "DANGER แปลว่า อันตราย DEEP WATER แปลว่า น้ำลึก",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"CAUTION: WET FLOOR\"",
+     "What should you do?"
+    ],
+    "options": [
+     "Run quickly",
+     "Pour more water",
+     "Dance on the floor",
+     "Walk carefully"
+    ],
+    "answer": 3,
+    "explain": "caution แปลว่า ระวัง wet floor แปลว่า พื้นเปียก จึงต้องเดินอย่างระมัดระวัง",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"KEEP OUT\"",
+     "What does this sign mean?"
+    ],
+    "options": [
+     "Do not go in.",
+     "Please come in.",
+     "Take something out.",
+     "Keep the door open."
+    ],
+    "answer": 0,
+    "explain": "KEEP OUT แปลว่า ห้ามเข้า",
+    "level": 1
+   },
+   {
+    "context": "Read the sign on the stove.",
+    "lines": [
+     "\"HOT! DO NOT TOUCH\"",
+     "Why shouldn't you touch it?"
+    ],
+    "options": [
+     "It is broken.",
+     "It is very cold.",
+     "It is very dirty.",
+     "It can burn you."
+    ],
+    "answer": 3,
+    "explain": "ป้ายบอกว่า HOT (ร้อน) ถ้าจับอาจถูกลวกได้",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"MIND YOUR STEP\"",
+     "What does this sign mean?"
+    ],
+    "options": [
+     "Wait for the lift.",
+     "Take a very big step.",
+     "Be careful where you walk.",
+     "Count your steps."
+    ],
+    "answer": 2,
+    "explain": "mind ในที่นี้แปลว่า ระวัง MIND YOUR STEP แปลว่า ระวังก้าว ระวังสะดุด",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"DANGER: HIGH VOLTAGE\"",
+     "What is dangerous here?"
+    ],
+    "options": [
+     "Electricity",
+     "Fast cars",
+     "Wild animals",
+     "Deep water"
+    ],
+    "answer": 0,
+    "explain": "high voltage แปลว่า ไฟฟ้าแรงสูง สิ่งที่อันตรายคือไฟฟ้า",
+    "level": 2
+   },
+   {
+    "context": "Read the sign on the gate.",
+    "lines": [
+     "\"BEWARE OF THE DOG\"",
+     "What does the sign tell visitors?"
+    ],
+    "options": [
+     "Dogs can play here.",
+     "Be careful of the dog.",
+     "Please feed the dog.",
+     "The dog is for sale."
+    ],
+    "answer": 1,
+    "explain": "beware of แปลว่า ระวัง BEWARE OF THE DOG จึงแปลว่า ระวังสุนัข",
+    "level": 2
+   },
+   {
+    "context": "Read the label on a box.",
+    "lines": [
+     "\"FRAGILE – HANDLE WITH CARE\"",
+     "How should you carry this box?"
+    ],
+    "options": [
+     "Roughly",
+     "Quickly",
+     "Upside down",
+     "Carefully"
+    ],
+    "answer": 3,
+    "explain": "fragile แปลว่า แตกง่าย handle with care แปลว่า จับถือด้วยความระมัดระวัง",
+    "level": 2
+   },
+   {
+    "context": "There is a sign in the hallway: CAUTION: WET FLOOR.",
+    "lines": [
+     "Mark: We're late! Let's run to class!",
+     "Tom: ________"
+    ],
+    "options": [
+     "No, let's walk. The floor is wet.",
+     "Yes, the floor is very dry.",
+     "OK, let's run as fast as we can!",
+     "Let's slide on the floor!"
+    ],
+    "answer": 0,
+    "explain": "ป้าย CAUTION: WET FLOOR เตือนว่าพื้นเปียก ต้องเดินระวัง ทอมจึงบอกให้เดิน ไม่ใช่วิ่งหรือไถลบนพื้น ซึ่งอันตราย",
+    "level": 3
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"DANGER! DEEP WATER. NO SWIMMING. CHILDREN MUST STAY WITH AN ADULT.\"",
+     "Which sentence is NOT true?"
+    ],
+    "options": [
+     "Nobody should swim here.",
+     "Children should stay with an adult.",
+     "Children can swim here alone.",
+     "The water here is deep."
+    ],
+    "answer": 2,
+    "explain": "ป้ายห้ามว่ายน้ำ (NO SWIMMING) และเด็กต้องอยู่กับผู้ใหญ่ ประโยคที่บอกว่าเด็กว่ายน้ำคนเดียวได้จึงไม่จริง ประโยคอื่นตรงกับป้าย",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A04",
+  "th": "ป้ายในโรงแรม",
+  "en": "Hotel signs",
+  "questions": [
+   {
+    "context": "Read the sign on a hotel room door.",
+    "lines": [
+     "\"DO NOT DISTURB\"",
+     "What does the guest want?"
+    ],
+    "options": [
+     "Please bring more towels.",
+     "Please bring breakfast now.",
+     "Nobody should knock or come in.",
+     "Please clean the room now."
+    ],
+    "answer": 2,
+    "explain": "disturb แปลว่า รบกวน DO NOT DISTURB แปลว่า ห้ามรบกวน แขกไม่ต้องการให้ใครเคาะหรือเข้าห้อง",
+    "level": 1
+   },
+   {
+    "context": "Read the signs in the hotel.",
+    "lines": [
+     "\"RECEPTION / RESTAURANT / SWIMMING POOL / GYM\"",
+     "Where do guests go to check in?"
+    ],
+    "options": [
+     "Swimming pool",
+     "Restaurant",
+     "Gym",
+     "Reception"
+    ],
+    "answer": 3,
+    "explain": "reception คือแผนกต้อนรับ เป็นที่ที่แขกเช็กอินและรับกุญแจห้อง",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"CHECK-OUT TIME: 12:00 NOON\"",
+     "When must guests leave their rooms?"
+    ],
+    "options": [
+     "By 12 noon",
+     "Before breakfast",
+     "At 2 p.m.",
+     "By 12 midnight"
+    ],
+    "answer": 0,
+    "explain": "check-out คือการคืนห้อง noon แปลว่า เที่ยงวัน แขกจึงต้องคืนห้องภายในเที่ยงวัน",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"LIFT OUT OF ORDER. PLEASE USE THE STAIRS.\"",
+     "Why must guests use the stairs?"
+    ],
+    "options": [
+     "The lift is too small.",
+     "The lift is not working.",
+     "The stairs are broken.",
+     "The lift is for staff."
+    ],
+    "answer": 1,
+    "explain": "out of order แปลว่า เสีย ใช้การไม่ได้ ลิฟต์เสียจึงต้องใช้บันได",
+    "level": 1
+   },
+   {
+    "context": "Read the card in the hotel room.",
+    "lines": [
+     "\"ROOM SERVICE – DIAL 0\"",
+     "How can a guest order food to the room?"
+    ],
+    "options": [
+     "Write a letter to the chef",
+     "Wait in the lobby",
+     "Go to the swimming pool",
+     "Call 0 on the room phone"
+    ],
+    "answer": 3,
+    "explain": "room service คือบริการส่งอาหารถึงห้อง dial 0 แปลว่า กดหมายเลข 0",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"BREAKFAST 6:30–10:00 a.m. – RESTAURANT, 2ND FLOOR\"",
+     "Where is breakfast?"
+    ],
+    "options": [
+     "In the guests' own rooms",
+     "By the swimming pool outside",
+     "In the restaurant on the 2nd floor",
+     "In the lobby on the 1st floor"
+    ],
+    "answer": 2,
+    "explain": "ป้ายบอกว่าอาหารเช้าอยู่ที่ห้องอาหารชั้น 2",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"POOL OPEN 7 a.m.–7 p.m. / CHILDREN UNDER 12 MUST BE WITH AN ADULT\"",
+     "Who can NOT swim alone?"
+    ],
+    "options": [
+     "A fifteen-year-old girl",
+     "A mother",
+     "A grandfather",
+     "A ten-year-old boy"
+    ],
+    "answer": 3,
+    "explain": "เด็กอายุต่ำกว่า 12 ปีต้องมีผู้ใหญ่ดูแล เด็กชายอายุ 10 ขวบจึงว่ายน้ำคนเดียวไม่ได้",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"FREE WI-FI – PASSWORD: SUNNY123\"",
+     "What do guests need to use the Wi-Fi?"
+    ],
+    "options": [
+     "The password",
+     "A ticket",
+     "Some money",
+     "A key card"
+    ],
+    "answer": 0,
+    "explain": "ป้ายบอกว่า Wi-Fi ฟรี (FREE) แต่ต้องใช้รหัสผ่าน (password)",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"CHECK-IN: 2 p.m. / CHECK-OUT: 12 noon\"",
+     "The Lee family arrives at the hotel at 11 a.m. Which sentence is TRUE?"
+    ],
+    "options": [
+     "They can go to their room right now.",
+     "They are one hour late for check-in.",
+     "They must wait three hours to check in.",
+     "They must leave the hotel at 2 p.m."
+    ],
+    "answer": 2,
+    "explain": "เช็กอินได้ตั้งแต่ 14:00 น. ครอบครัวมาถึง 11:00 น. จึงต้องรอสามชั่วโมง พวกเขามาก่อนเวลา ไม่ได้มาสาย",
+    "level": 3
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"POOL OPEN 7 a.m.–7 p.m. / CHILDREN UNDER 12 MUST BE WITH AN ADULT\"",
+     "Ben is 13. Why can't he swim at the pool at 7:30 p.m.?"
+    ],
+    "options": [
+     "Adults can't swim there at night.",
+     "The pool is closed then.",
+     "He is too young to swim alone.",
+     "The pool opens at 8 p.m."
+    ],
+    "answer": 1,
+    "explain": "เบ็นอายุ 13 ปี จึงว่ายน้ำคนเดียวได้ (กฎใช้กับเด็กอายุต่ำกว่า 12 ปี) แต่สระปิด 19:00 น. เวลา 19:30 น. สระจึงปิดแล้ว",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A05",
+  "th": "โรงพยาบาลและร้านขายยา",
+  "en": "Hospital & drugstore",
+  "questions": [
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"PHARMACY\"",
+     "What can you buy here?"
+    ],
+    "options": [
+     "Shoes",
+     "Train tickets",
+     "School uniforms",
+     "Medicine"
+    ],
+    "answer": 3,
+    "explain": "pharmacy คือร้านขายยา จึงซื้อยาได้",
+    "level": 1
+   },
+   {
+    "context": "Read the sign at the hospital.",
+    "lines": [
+     "\"EMERGENCY\"",
+     "When should people go here?"
+    ],
+    "options": [
+     "When they visit a friend",
+     "When someone is badly hurt",
+     "When they want vitamins",
+     "When they want to pay a bill"
+    ],
+    "answer": 1,
+    "explain": "emergency แปลว่า เหตุฉุกเฉิน ห้องฉุกเฉินสำหรับคนที่บาดเจ็บหรือป่วยหนัก",
+    "level": 1
+   },
+   {
+    "context": "Read the sign on the drugstore.",
+    "lines": [
+     "\"OPEN 24 HOURS\"",
+     "When is the drugstore open?"
+    ],
+    "options": [
+     "All day and all night",
+     "From 2 p.m. to 4 p.m.",
+     "Only on weekdays",
+     "Only in the morning"
+    ],
+    "answer": 0,
+    "explain": "open 24 hours แปลว่า เปิด 24 ชั่วโมง คือเปิดทั้งวันทั้งคืน",
+    "level": 1
+   },
+   {
+    "context": "Read the sign in Thailand.",
+    "lines": [
+     "\"AMBULANCE – CALL 1669\"",
+     "Which number should you call for an ambulance?"
+    ],
+    "options": [
+     "191",
+     "199",
+     "1234",
+     "1669"
+    ],
+    "answer": 3,
+    "explain": "ป้ายบอกให้โทร 1669 เพื่อเรียกรถพยาบาล ส่วน 191 คือเบอร์ตำรวจ และ 199 คือเบอร์ดับเพลิง",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"WAITING ROOM – PLEASE WAIT FOR YOUR NAME\"",
+     "What should patients do?"
+    ],
+    "options": [
+     "Call the doctor's phone",
+     "Sit and wait to hear their name",
+     "Go home and come back",
+     "Go into the doctor's room now"
+    ],
+    "answer": 1,
+    "explain": "ป้ายบอกให้รอจนกว่าจะถูกเรียกชื่อ",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"VISITING HOURS: 10 a.m.–8 p.m.\"",
+     "Can Ann visit her grandma at 9 p.m.?"
+    ],
+    "options": [
+     "Yes, it is visiting time.",
+     "No, it is too early.",
+     "No, it is too late.",
+     "Yes, she can visit any time."
+    ],
+    "answer": 2,
+    "explain": "เวลาเยี่ยมไข้ถึง 2 ทุ่ม (8 p.m.) เวลา 3 ทุ่ม (9 p.m.) จึงสายเกินไป",
+    "level": 2
+   },
+   {
+    "context": "Read the hospital sign.",
+    "lines": [
+     "\"1st floor: Emergency / 2nd floor: Children's doctor / 3rd floor: Eye doctor / 4th floor: Dentist\"",
+     "Pim has a toothache. Which floor should she go to?"
+    ],
+    "options": [
+     "The 3rd floor",
+     "The 1st floor",
+     "The 2nd floor",
+     "The 4th floor"
+    ],
+    "answer": 3,
+    "explain": "ปวดฟัน (toothache) ต้องไปหาหมอฟัน (dentist) ที่ชั้น 4",
+    "level": 2
+   },
+   {
+    "context": "Ken can't see the board in class clearly.",
+    "lines": [
+     "Which doctor should he see?"
+    ],
+    "options": [
+     "A foot doctor",
+     "A dentist",
+     "An eye doctor",
+     "A skin doctor"
+    ],
+    "answer": 2,
+    "explain": "เคนมองกระดานไม่ชัด เป็นปัญหาเรื่องสายตา จึงต้องไปหาจักษุแพทย์ (eye doctor)",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"VISITING HOURS: 10 a.m.–8 p.m.\"",
+     "Ann arrives at the hospital at 7:15 p.m. How long can she visit her grandma?"
+    ],
+    "options": [
+     "45 minutes",
+     "15 minutes",
+     "2 hours",
+     "1 hour 15 minutes"
+    ],
+    "answer": 0,
+    "explain": "เวลาเยี่ยมสิ้นสุด 20:00 น. แอนมาถึง 19:15 น. จึงเยี่ยมได้ 45 นาที (19:15 → 20:00)",
+    "level": 3
+   },
+   {
+    "context": "Read the medicine label.",
+    "lines": [
+     "\"Take 2 tablets every 6 hours. Do not take more than 8 tablets a day.\"",
+     "Joe takes 2 tablets at 6 a.m. When can he take the next 2 tablets?"
+    ],
+    "options": [
+     "At 6 p.m.",
+     "At 8 a.m.",
+     "At 12 noon",
+     "At 10 a.m."
+    ],
+    "answer": 2,
+    "explain": "ฉลากบอกให้กินยาทุก 6 ชั่วโมง กินครั้งแรก 06:00 น. ครั้งถัดไปจึงเป็น 06:00 + 6 ชั่วโมง = 12:00 น. (เที่ยงวัน)",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A06",
+  "th": "ห้างและร้านค้า",
+  "en": "Shop signs",
+  "questions": [
+   {
+    "context": "The sign on the shop door says CLOSED.",
+    "lines": [
+     "What does it mean?"
+    ],
+    "options": [
+     "Everything in the shop is free.",
+     "The shop is selling things now.",
+     "The shop is new.",
+     "You can't go in and shop now."
+    ],
+    "answer": 3,
+    "explain": "CLOSED แปลว่า ปิด ร้านไม่เปิดขายในตอนนี้",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"FITTING ROOM\"",
+     "What do people do here?"
+    ],
+    "options": [
+     "Pay for clothes",
+     "Try on clothes",
+     "Wash clothes",
+     "Make clothes"
+    ],
+    "answer": 1,
+    "explain": "fitting room คือห้องลองเสื้อผ้า",
+    "level": 1
+   },
+   {
+    "context": "Read the signs in the shop.",
+    "lines": [
+     "\"CASHIER / FITTING ROOM / TOILET / EXIT\"",
+     "Where do you pay for your things?"
+    ],
+    "options": [
+     "Cashier",
+     "Fitting room",
+     "Exit",
+     "Toilet"
+    ],
+    "answer": 0,
+    "explain": "cashier คือแคชเชียร์ จุดชำระเงิน",
+    "level": 1
+   },
+   {
+    "context": "Read the sign on the door.",
+    "lines": [
+     "\"PUSH\"",
+     "How do you open this door?"
+    ],
+    "options": [
+     "Lift it up",
+     "Push it away from you",
+     "Knock on it",
+     "Pull it toward you"
+    ],
+    "answer": 1,
+    "explain": "PUSH แปลว่า ผลัก ต้องดันประตูออกไปข้างหน้า ส่วน PULL แปลว่า ดึง",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"SALE – 50% OFF\"",
+     "A shirt was 400 baht. How much is it now?"
+    ],
+    "options": [
+     "450 baht",
+     "50 baht",
+     "200 baht",
+     "350 baht"
+    ],
+    "answer": 2,
+    "explain": "50% off คือ ลดครึ่งราคา 400 บาทลดครึ่งเหลือ 200 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"EVERYTHING 20 BAHT\"",
+     "Lek buys three pens. How much does she pay?"
+    ],
+    "options": [
+     "23 baht",
+     "20 baht",
+     "80 baht",
+     "60 baht"
+    ],
+    "answer": 3,
+    "explain": "ทุกชิ้นราคา 20 บาท ปากกา 3 ด้าม 3 × 20 = 60 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"BIG SALE! ENDS SUNDAY\"",
+     "When is the last day of the sale?"
+    ],
+    "options": [
+     "Sunday",
+     "Friday",
+     "Saturday",
+     "Monday"
+    ],
+    "answer": 0,
+    "explain": "ends Sunday แปลว่า สิ้นสุดวันอาทิตย์ วันสุดท้ายจึงเป็นวันอาทิตย์",
+    "level": 2
+   },
+   {
+    "context": "Read the sign at the shop entrance.",
+    "lines": [
+     "\"PLEASE LEAVE YOUR BAGS AT THE COUNTER\"",
+     "What should customers do?"
+    ],
+    "options": [
+     "Take their bags into the shop",
+     "Leave their bags at the counter",
+     "Buy a new bag at the counter",
+     "Carry bags for other people"
+    ],
+    "answer": 1,
+    "explain": "ป้ายบอกให้ฝากกระเป๋าไว้ที่เคาน์เตอร์ก่อนเข้าร้าน",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"SALE – 30% OFF\"",
+     "A bag was 500 baht. How much is it now?"
+    ],
+    "options": [
+     "300 baht",
+     "470 baht",
+     "150 baht",
+     "350 baht"
+    ],
+    "answer": 3,
+    "explain": "30% ของ 500 บาท คือ 150 บาท ลดแล้วเหลือ 500 − 150 = 350 บาท 150 บาทคือส่วนลด ไม่ใช่ราคาที่ต้องจ่าย",
+    "level": 3
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"OPEN 10 a.m.–9 p.m. / BIG SALE THIS WEEKEND ONLY\"",
+     "It is Saturday, 9:30 p.m. Can Mai buy things on sale now?"
+    ],
+    "options": [
+     "No, the sale ended yesterday.",
+     "Yes, the sale is this weekend.",
+     "No, the shop is closed now.",
+     "Yes, the shop opens at 9 p.m."
+    ],
+    "answer": 2,
+    "explain": "การลดราคามีในสุดสัปดาห์นี้จริง แต่ร้านปิด 21:00 น. เวลา 21:30 น. ร้านจึงปิดแล้ว มายซื้อของไม่ได้ ต้องดูทั้งวันและเวลา",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A07",
+  "th": "สนามบินและสถานี",
+  "en": "Airport & station",
+  "questions": [
+   {
+    "context": "Read the sign at the airport.",
+    "lines": [
+     "\"DEPARTURES ↑ / ARRIVALS ↓\"",
+     "Sam is going to fly to Japan. Which way should he go?"
+    ],
+    "options": [
+     "Down to Arrivals",
+     "Up to Departures",
+     "To the bus stop",
+     "To the car park"
+    ],
+    "answer": 1,
+    "explain": "departures คือขาออก สำหรับคนที่จะเดินทางออกไป แซมจะบินไปญี่ปุ่นจึงต้องไปทาง Departures",
+    "level": 1
+   },
+   {
+    "context": "Read the sign at the train station.",
+    "lines": [
+     "\"PLATFORM 3 – TRAIN TO CHIANG MAI\"",
+     "Where should people going to Chiang Mai wait?"
+    ],
+    "options": [
+     "On Platform 3",
+     "On Platform 1",
+     "At the ticket office",
+     "At the bus stop"
+    ],
+    "answer": 0,
+    "explain": "platform คือชานชาลา รถไฟไปเชียงใหม่จอดที่ชานชาลาที่ 3",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"TICKET OFFICE\"",
+     "What can you do there?"
+    ],
+    "options": [
+     "Take a shower",
+     "Eat lunch",
+     "Get on the train",
+     "Buy tickets"
+    ],
+    "answer": 3,
+    "explain": "ticket office คือห้องขายตั๋ว",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"EXIT\"",
+     "What does this sign mean?"
+    ],
+    "options": [
+     "The way in",
+     "The way out",
+     "A shop",
+     "The toilet"
+    ],
+    "answer": 1,
+    "explain": "EXIT แปลว่า ทางออก ส่วนทางเข้าคือ ENTRANCE",
+    "level": 1
+   },
+   {
+    "context": "Mom is meeting Grandpa. He is coming home on a plane.",
+    "lines": [
+     "Where should she wait for him?"
+    ],
+    "options": [
+     "At Departures",
+     "At the check-in desk",
+     "At Arrivals",
+     "At the ticket office"
+    ],
+    "answer": 2,
+    "explain": "arrivals คือขาเข้า เป็นที่รอรับผู้โดยสารที่เพิ่งลงจากเครื่องบิน",
+    "level": 2
+   },
+   {
+    "context": "Read the boarding pass.",
+    "lines": [
+     "\"Flight FA 208 / Gate 12 / Boarding 9:40 / Seat 23A\"",
+     "Where does the passenger get on the plane?"
+    ],
+    "options": [
+     "At Gate 12",
+     "At Gate 208",
+     "At Gate 9",
+     "At Gate 23"
+    ],
+    "answer": 0,
+    "explain": "gate คือประตูขึ้นเครื่อง บัตรระบุว่า Gate 12 ส่วน 23A คือเลขที่นั่ง",
+    "level": 2
+   },
+   {
+    "context": "Read the boarding pass.",
+    "lines": [
+     "\"Flight FA 208 / Gate 12 / Boarding 9:40 / Seat 23A\"",
+     "What time does boarding start?"
+    ],
+    "options": [
+     "2:08",
+     "2:30",
+     "12:00",
+     "9:40"
+    ],
+    "answer": 3,
+    "explain": "boarding แปลว่า การขึ้นเครื่อง บัตรระบุว่าเริ่มขึ้นเครื่องเวลา 9:40 น.",
+    "level": 2
+   },
+   {
+    "context": "Read the sign at the airport.",
+    "lines": [
+     "\"BAGGAGE CLAIM\"",
+     "What do passengers do here?"
+    ],
+    "options": [
+     "Get on the plane quickly",
+     "Check in for their flight",
+     "Get their bags after the flight",
+     "Buy new bags for the trip"
+    ],
+    "answer": 2,
+    "explain": "baggage claim คือจุดรับกระเป๋าเดินทางหลังเครื่องลง",
+    "level": 2
+   },
+   {
+    "context": "Read the boarding pass.",
+    "lines": [
+     "\"Flight FA 208 / Gate 12 / Boarding 9:40 / Departure 10:10 / Seat 23A\"",
+     "How long after boarding starts does the plane leave?"
+    ],
+    "options": [
+     "30 minutes",
+     "40 minutes",
+     "20 minutes",
+     "1 hour"
+    ],
+    "answer": 0,
+    "explain": "เริ่มขึ้นเครื่อง (Boarding) 09:40 น. เครื่องออก (Departure) 10:10 น. ห่างกัน 30 นาที",
+    "level": 3
+   },
+   {
+    "context": "Read the timetable.",
+    "lines": [
+     "\"Trains to Hua Hin: 8:00 / 10:30 / 13:15\"",
+     "Joe gets to the station at 10:35 and misses the 10:30 train. How long must he wait for the next train?"
+    ],
+    "options": [
+     "2 hours 45 minutes",
+     "3 hours 15 minutes",
+     "2 hours 40 minutes",
+     "5 minutes"
+    ],
+    "answer": 2,
+    "explain": "โจมาถึง 10:35 น. รถไฟขบวนถัดไปออก 13:15 น. ต้องรอ 2 ชั่วโมง 40 นาที (10:35 → 12:35 = 2 ชั่วโมง, 12:35 → 13:15 = 40 นาที)",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A08",
+  "th": "สวนสาธารณะและสวนสัตว์",
+  "en": "Park & zoo",
+  "questions": [
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"KEEP OFF THE GRASS\"",
+     "What does this sign mean?"
+    ],
+    "options": [
+     "Please sit on the grass.",
+     "Water the grass.",
+     "Don't walk on the grass.",
+     "Please cut the grass."
+    ],
+    "answer": 2,
+    "explain": "keep off แปลว่า อย่าเข้าไป KEEP OFF THE GRASS จึงแปลว่า ห้ามเหยียบหญ้า",
+    "level": 1
+   },
+   {
+    "context": "Read the sign at the zoo.",
+    "lines": [
+     "\"PLEASE DO NOT FEED THE ANIMALS\"",
+     "What must visitors NOT do?"
+    ],
+    "options": [
+     "Look at the animals",
+     "Take photos of the animals",
+     "Buy drinks",
+     "Give food to the animals"
+    ],
+    "answer": 3,
+    "explain": "feed แปลว่า ให้อาหาร ป้ายห้ามให้อาหารสัตว์",
+    "level": 1
+   },
+   {
+    "context": "Read the sign in the park.",
+    "lines": [
+     "\"PICNIC AREA\"",
+     "What can families do here?"
+    ],
+    "options": [
+     "Go swimming in the lake",
+     "Eat food together outside",
+     "Park their cars and buses",
+     "Feed the lions and tigers"
+    ],
+    "answer": 1,
+    "explain": "picnic area คือบริเวณปิกนิก ที่นั่งกินอาหารกลางแจ้ง",
+    "level": 1
+   },
+   {
+    "context": "Read the sign in the park.",
+    "lines": [
+     "\"PLEASE PUT RUBBISH IN THE BIN\"",
+     "What should visitors do with their empty bottles?"
+    ],
+    "options": [
+     "Give them to the animals",
+     "Leave them on the grass",
+     "Throw them in the lake",
+     "Put them in the bin"
+    ],
+    "answer": 3,
+    "explain": "ป้ายบอกให้ทิ้งขยะลงถัง (bin)",
+    "level": 1
+   },
+   {
+    "context": "Read the zoo map.",
+    "lines": [
+     "\"Elephants – Zone A / Penguins – Zone B / Lions – Zone C / Gift shop – Zone D\"",
+     "Where can you see the penguins?"
+    ],
+    "options": [
+     "In Zone B",
+     "In Zone C",
+     "In Zone D",
+     "In Zone A"
+    ],
+    "answer": 0,
+    "explain": "แผนที่บอกว่านกเพนกวินอยู่โซน B",
+    "level": 2
+   },
+   {
+    "context": "Read the zoo sign.",
+    "lines": [
+     "\"SEAL SHOW: 11:00 a.m. and 3:00 p.m.\"",
+     "Mali gets to the zoo at 12:00. When is the next seal show?"
+    ],
+    "options": [
+     "At 5:00 p.m.",
+     "At 12:00 p.m.",
+     "At 3:00 p.m.",
+     "At 11:00 a.m."
+    ],
+    "answer": 2,
+    "explain": "รอบ 11 โมงผ่านไปแล้ว รอบถัดไปคือบ่าย 3 โมง",
+    "level": 2
+   },
+   {
+    "context": "Read the zoo price list.",
+    "lines": [
+     "\"Adults 100 baht / Children 50 baht / Under 3: free\"",
+     "Dad, Mom and their 7-year-old son go to the zoo. How much do they pay?"
+    ],
+    "options": [
+     "150 baht",
+     "250 baht",
+     "200 baht",
+     "300 baht"
+    ],
+    "answer": 1,
+    "explain": "ผู้ใหญ่ 2 คน 2 × 100 = 200 บาท เด็ก 7 ขวบ 50 บาท รวม 250 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the sign in the park.",
+    "lines": [
+     "\"BICYCLES FOR RENT – 40 BAHT AN HOUR\"",
+     "Tom rents a bicycle for 2 hours. How much does he pay?"
+    ],
+    "options": [
+     "80 baht",
+     "60 baht",
+     "40 baht",
+     "42 baht"
+    ],
+    "answer": 0,
+    "explain": "ชั่วโมงละ 40 บาท 2 ชั่วโมง 2 × 40 = 80 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the zoo price list.",
+    "lines": [
+     "\"Adults 100 baht / Children 50 baht / Under 3: free\"",
+     "Mom, Dad, Nok (8) and baby Ton (2) go to the zoo. Dad pays with 500 baht. How much change does he get?"
+    ],
+    "options": [
+     "200 baht",
+     "150 baht",
+     "300 baht",
+     "250 baht"
+    ],
+    "answer": 3,
+    "explain": "ผู้ใหญ่สองคน 200 บาท นก (8 ขวบ) 50 บาท และต้น (2 ขวบ) เข้าฟรี รวม 250 บาท จ่าย 500 บาท จึงได้เงินทอน 250 บาท",
+    "level": 3
+   },
+   {
+    "context": "Read the zoo sign.",
+    "lines": [
+     "\"SEAL SHOW: 11:00 a.m. and 3:00 p.m. Each show is 30 minutes long.\"",
+     "Mali arrives at the first show at 11:20 a.m. How many minutes of the show does she miss?"
+    ],
+    "options": [
+     "10 minutes",
+     "40 minutes",
+     "20 minutes",
+     "30 minutes"
+    ],
+    "answer": 2,
+    "explain": "รอบแรกเริ่ม 11:00 น. มะลิมาถึง 11:20 น. จึงพลาดไป 20 นาที และยังดูได้อีก 10 นาทีจนจบตอน 11:30 น.",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A09",
+  "th": "โรงเรียนและห้องสมุด",
+  "en": "School & library signs",
+  "questions": [
+   {
+    "context": "Read the sign in the library.",
+    "lines": [
+     "\"QUIET, PLEASE.\"",
+     "What should people do?"
+    ],
+    "options": [
+     "Shout to friends",
+     "Speak quietly",
+     "Play music",
+     "Sing loudly"
+    ],
+    "answer": 1,
+    "explain": "QUIET, PLEASE. แปลว่า กรุณาเงียบ",
+    "level": 1
+   },
+   {
+    "context": "Read the sign on a door at school.",
+    "lines": [
+     "\"STAFF ONLY\"",
+     "Who can go into this room?"
+    ],
+    "options": [
+     "Parents and their children",
+     "All of the students",
+     "Everybody who visits",
+     "Teachers and school workers"
+    ],
+    "answer": 3,
+    "explain": "staff คือบุคลากร STAFF ONLY แปลว่า เฉพาะเจ้าหน้าที่",
+    "level": 1
+   },
+   {
+    "context": "Read the sign on the science lab door.",
+    "lines": [
+     "\"SCIENCE LAB – WEAR SAFETY GLASSES\"",
+     "What must students wear?"
+    ],
+    "options": [
+     "Sun hats",
+     "Swimming caps",
+     "Safety glasses",
+     "Sports shoes"
+    ],
+    "answer": 2,
+    "explain": "ป้ายบอกให้สวมแว่นตานิรภัย (safety glasses) เพื่อป้องกันดวงตา",
+    "level": 1
+   },
+   {
+    "context": "Read the sign in the canteen.",
+    "lines": [
+     "\"NO RUNNING IN THE CANTEEN\"",
+     "What must students NOT do in the canteen?"
+    ],
+    "options": [
+     "Wash their hands",
+     "Sit",
+     "Eat",
+     "Run"
+    ],
+    "answer": 3,
+    "explain": "NO RUNNING แปลว่า ห้ามวิ่ง",
+    "level": 1
+   },
+   {
+    "context": "Read the sign in the library.",
+    "lines": [
+     "\"RETURN BOOKS HERE\"",
+     "What should people put here?"
+    ],
+    "options": [
+     "Library books they are giving back",
+     "Their lunch boxes and bottles",
+     "New books that they want to buy",
+     "Their homework for the teacher"
+    ],
+    "answer": 0,
+    "explain": "return แปลว่า คืน จุดนี้สำหรับคืนหนังสือห้องสมุด",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"LIBRARY HOURS: Mon–Fri 8:00–16:30\"",
+     "Can students use the library on Saturday?"
+    ],
+    "options": [
+     "Yes, it's open all day.",
+     "No, it opens only on Sunday.",
+     "No, it's closed on Saturday.",
+     "Yes, from 8:00 to 16:30."
+    ],
+    "answer": 2,
+    "explain": "ห้องสมุดเปิดวันจันทร์ถึงศุกร์ วันเสาร์จึงปิด",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"STUDENTS CAN BORROW UP TO 3 BOOKS FOR 7 DAYS.\"",
+     "How many books can a student borrow?"
+    ],
+    "options": [
+     "Three",
+     "Seven",
+     "One",
+     "Ten"
+    ],
+    "answer": 0,
+    "explain": "up to 3 books แปลว่า ได้ไม่เกิน 3 เล่ม ส่วน 7 คือจำนวนวันที่ยืมได้",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"LOST PROPERTY – ROOM 105\"",
+     "Ploy lost her pencil case. Where should she go?"
+    ],
+    "options": [
+     "The canteen",
+     "The science lab",
+     "Room 105",
+     "Room 150"
+    ],
+    "answer": 2,
+    "explain": "lost property คือห้องเก็บของหาย ของที่หายอาจถูกนำไปเก็บไว้ที่ห้อง 105",
+    "level": 2
+   },
+   {
+    "context": "Read the library sign.",
+    "lines": [
+     "\"STUDENTS CAN BORROW UP TO 3 BOOKS FOR 7 DAYS.\"",
+     "Ploy borrows two books on Monday, 2 June. What is the last day she can return them?"
+    ],
+    "options": [
+     "Friday, 6 June",
+     "Tuesday, 3 June",
+     "Monday, 16 June",
+     "Monday, 9 June"
+    ],
+    "answer": 3,
+    "explain": "ยืมได้ 7 วัน ยืมวันที่ 2 มิถุนายน วันสุดท้ายที่คืนได้คือ 2 + 7 = 9 มิถุนายน ซึ่งเป็นวันจันทร์เหมือนกัน",
+    "level": 3
+   },
+   {
+    "context": "Read the library sign.",
+    "lines": [
+     "\"LIBRARY HOURS: Mon–Fri 8:00–16:30\"",
+     "Ken finishes class at 16:00 on Friday. How long can he stay in the library that day?"
+    ],
+    "options": [
+     "He can't. It's closed on Friday.",
+     "30 minutes",
+     "16 minutes",
+     "1 hour"
+    ],
+    "answer": 1,
+    "explain": "ห้องสมุดเปิดวันศุกร์และปิด 16:30 น. เคนเลิกเรียน 16:00 น. จึงอยู่ได้ 30 นาที",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A10",
+  "th": "ห้องน้ำ ทางออก ลิฟต์",
+  "en": "Facilities",
+  "questions": [
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"TOILETS: LADIES ← / GENTS →\"",
+     "Which way should a man go?"
+    ],
+    "options": [
+     "Outside",
+     "To the right",
+     "Upstairs",
+     "To the left"
+    ],
+    "answer": 1,
+    "explain": "Gents หมายถึง ห้องน้ำชาย อยู่ทางขวา (→) ส่วน Ladies คือห้องน้ำหญิงอยู่ทางซ้าย",
+    "level": 1
+   },
+   {
+    "context": "Read the sign on the door.",
+    "lines": [
+     "\"FIRE EXIT\"",
+     "When should people use this door?"
+    ],
+    "options": [
+     "When they enter the building",
+     "When they go to lunch",
+     "When there is a fire",
+     "When it is raining"
+    ],
+    "answer": 2,
+    "explain": "fire exit คือทางหนีไฟ ใช้เมื่อเกิดไฟไหม้",
+    "level": 1
+   },
+   {
+    "context": "Read the sign in the mall.",
+    "lines": [
+     "\"INFORMATION\"",
+     "What can you do at this desk?"
+    ],
+    "options": [
+     "Buy food",
+     "Ask questions",
+     "Take a shower",
+     "Sleep"
+    ],
+    "answer": 1,
+    "explain": "information desk คือจุดประชาสัมพันธ์ ไว้สอบถามข้อมูล",
+    "level": 1
+   },
+   {
+    "context": "Read the sign on the toilet door.",
+    "lines": [
+     "\"OUT OF ORDER\"",
+     "What does this sign mean?"
+    ],
+    "options": [
+     "The toilet is broken.",
+     "The toilet is clean.",
+     "The toilet is free.",
+     "The toilet is new."
+    ],
+    "answer": 0,
+    "explain": "out of order แปลว่า เสีย ใช้การไม่ได้",
+    "level": 1
+   },
+   {
+    "context": "In British English, people say \"lift\".",
+    "lines": [
+     "What do people in the USA call it?"
+    ],
+    "options": [
+     "A doorway",
+     "A staircase",
+     "An escalator",
+     "An elevator"
+    ],
+    "answer": 3,
+    "explain": "lift (แบบอังกฤษ) และ elevator (แบบอเมริกัน) แปลว่า ลิฟต์ ส่วน escalator คือบันไดเลื่อน",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"IN CASE OF FIRE, DO NOT USE THE LIFT. USE THE STAIRS.\"",
+     "What should people use if there is a fire?"
+    ],
+    "options": [
+     "The window",
+     "The stairs",
+     "The lift",
+     "The escalator"
+    ],
+    "answer": 1,
+    "explain": "ป้ายบอกว่าเมื่อเกิดไฟไหม้ ห้ามใช้ลิฟต์ ให้ใช้บันได",
+    "level": 2
+   },
+   {
+    "context": "Read the sign in the mall.",
+    "lines": [
+     "\"Floor 3: Cinema / Floor 2: Food court / Floor 1: Shops / Floor B: Car park\"",
+     "Where can you eat lunch?"
+    ],
+    "options": [
+     "On Floor 1",
+     "On Floor 3",
+     "On Floor 2",
+     "On Floor B"
+    ],
+    "answer": 2,
+    "explain": "food court คือศูนย์อาหาร อยู่ชั้น 2",
+    "level": 2
+   },
+   {
+    "context": "Read the sign in the mall.",
+    "lines": [
+     "\"Floor 3: Cinema / Floor 2: Food court / Floor 1: Shops / Floor B: Car park\"",
+     "Dad wants to get his car. Which floor should he go to?"
+    ],
+    "options": [
+     "Floor B",
+     "Floor 3",
+     "Floor 2",
+     "Floor 1"
+    ],
+    "answer": 0,
+    "explain": "car park คือที่จอดรถ อยู่ชั้น B (ชั้นใต้ดิน)",
+    "level": 2
+   },
+   {
+    "context": "Read the sign in the mall.",
+    "lines": [
+     "\"Floor 3: Cinema / Floor 2: Food court / Floor 1: Shops / Floor B: Car park\"",
+     "Nok parks her car and wants to watch a film. How many floors does she go up?"
+    ],
+    "options": [
+     "One floor",
+     "Two floors",
+     "Three floors",
+     "Four floors"
+    ],
+    "answer": 2,
+    "explain": "ที่จอดรถอยู่ชั้น B โรงภาพยนตร์อยู่ชั้น 3 ขึ้นจาก B ไปชั้น 1 ชั้น 2 และชั้น 3 รวมสามชั้น",
+    "level": 3
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"IN CASE OF FIRE, DO NOT USE THE LIFT. USE THE STAIRS.\"",
+     "The fire alarm rings. Grandma says, \"Let's take the lift.\" What should Tom say?"
+    ],
+    "options": [
+     "Let's wait inside the lift, Grandma.",
+     "OK, Grandma. The lift is faster.",
+     "Let's go up to the top floor.",
+     "No, Grandma. We must use the stairs."
+    ],
+    "answer": 3,
+    "explain": "ป้ายบอกว่าเวลาเกิดไฟไหม้ห้ามใช้ลิฟต์ ให้ใช้บันได ทอมจึงต้องบอกคุณยายให้ใช้บันได การรอในลิฟต์หรือขึ้นไปชั้นบนสุดเป็นอันตราย",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A11",
+  "th": "สัญลักษณ์รีไซเคิลและสิ่งแวดล้อม",
+  "en": "Recycling symbols",
+  "questions": [
+   {
+    "context": "Read the signs on the bins.",
+    "lines": [
+     "\"BLUE: PAPER / YELLOW: PLASTIC / GREEN: GLASS / GREY: GENERAL WASTE\"",
+     "Where should you put an old newspaper?"
+    ],
+    "options": [
+     "In the green bin",
+     "In the blue bin",
+     "In the yellow bin",
+     "In the grey bin"
+    ],
+    "answer": 1,
+    "explain": "หนังสือพิมพ์เป็นกระดาษ (paper) จึงทิ้งในถังสีน้ำเงิน (สีถังในป้ายนี้เป็นของสถานที่นี้ ให้ดูตามป้าย)",
+    "level": 1
+   },
+   {
+    "context": "Read the signs on the bins.",
+    "lines": [
+     "\"BLUE: PAPER / YELLOW: PLASTIC / GREEN: GLASS / GREY: GENERAL WASTE\"",
+     "Where should you put a plastic water bottle?"
+    ],
+    "options": [
+     "In the blue bin",
+     "In the grey bin",
+     "In the yellow bin",
+     "In the green bin"
+    ],
+    "answer": 2,
+    "explain": "ขวดน้ำพลาสติกเป็นพลาสติก (plastic) จึงทิ้งในถังสีเหลือง",
+    "level": 1
+   },
+   {
+    "context": "Read the signs on the bins.",
+    "lines": [
+     "\"BLUE: PAPER / YELLOW: PLASTIC / GREEN: GLASS / GREY: GENERAL WASTE\"",
+     "Where should you put an empty glass jar?"
+    ],
+    "options": [
+     "In the yellow bin",
+     "In the grey bin",
+     "In the blue bin",
+     "In the green bin"
+    ],
+    "answer": 3,
+    "explain": "ขวดโหลแก้วเป็นแก้ว (glass) จึงทิ้งในถังสีเขียว",
+    "level": 1
+   },
+   {
+    "context": "Read the sign above the sink.",
+    "lines": [
+     "\"SAVE WATER – TURN OFF THE TAP\"",
+     "What should you do after you wash your hands?"
+    ],
+    "options": [
+     "Leave the water running",
+     "Turn off the tap",
+     "Wash your hands again",
+     "Fill a bucket"
+    ],
+    "answer": 1,
+    "explain": "tap คือก๊อกน้ำ ป้ายบอกให้ปิดก๊อกเพื่อประหยัดน้ำ",
+    "level": 1
+   },
+   {
+    "context": "Read the signs on the bins.",
+    "lines": [
+     "\"BLUE: PAPER / YELLOW: PLASTIC / GREEN: GLASS / GREY: GENERAL WASTE\"",
+     "Where should you put a used tissue?"
+    ],
+    "options": [
+     "In the blue bin",
+     "In the green bin",
+     "In the yellow bin",
+     "In the grey bin"
+    ],
+    "answer": 3,
+    "explain": "ทิชชูที่ใช้แล้วรีไซเคิลไม่ได้ เป็นขยะทั่วไป (general waste) จึงทิ้งในถังสีเทา",
+    "level": 2
+   },
+   {
+    "context": "A poster says: RECYCLE!",
+    "lines": [
+     "What does \"recycle\" mean?"
+    ],
+    "options": [
+     "Buy new things every day",
+     "Throw everything into the sea",
+     "Make old things into new things",
+     "Burn all of the rubbish"
+    ],
+    "answer": 2,
+    "explain": "recycle คือการนำวัสดุเก่ามาผลิตเป็นของใหม่",
+    "level": 2
+   },
+   {
+    "context": "Read the sign next to the light switch.",
+    "lines": [
+     "\"SAVE ENERGY – TURN OFF THE LIGHTS WHEN YOU LEAVE\"",
+     "Why should people turn off the lights?"
+    ],
+    "options": [
+     "To save energy",
+     "To make the room cold",
+     "To clean the room",
+     "To find the door"
+    ],
+    "answer": 0,
+    "explain": "ป้ายบอกว่า SAVE ENERGY คือเพื่อประหยัดพลังงาน",
+    "level": 2
+   },
+   {
+    "context": "A poster says: REDUCE – REUSE – RECYCLE",
+    "lines": [
+     "Nok uses an old jam jar as a pencil holder. Which word matches what she does?"
+    ],
+    "options": [
+     "Reduce",
+     "Reuse",
+     "Refuse",
+     "Recycle"
+    ],
+    "answer": 1,
+    "explain": "reuse คือการนำของเดิมกลับมาใช้ซ้ำ นกใช้ขวดแยมเก่าเป็นที่ใส่ดินสอ ส่วน recycle คือการนำวัสดุไปผลิตใหม่",
+    "level": 2
+   },
+   {
+    "context": "Read the signs on the bins.",
+    "lines": [
+     "\"BLUE: PAPER / YELLOW: PLASTIC / GREEN: GLASS / GREY: GENERAL WASTE\"",
+     "Ann has an old newspaper, a glass bottle and a plastic cup. How many different bins does she need?"
+    ],
+    "options": [
+     "One",
+     "Two",
+     "Four",
+     "Three"
+    ],
+    "answer": 3,
+    "explain": "หนังสือพิมพ์ทิ้งถังสีน้ำเงิน ขวดแก้วทิ้งถังสีเขียว และแก้วพลาสติกทิ้งถังสีเหลือง จึงใช้ถังสามใบ",
+    "level": 3
+   },
+   {
+    "context": "A poster says: REDUCE – REUSE – RECYCLE",
+    "lines": [
+     "Which action is an example of \"reduce\"?"
+    ],
+    "options": [
+     "Using fewer plastic bags",
+     "Making paper from old newspapers",
+     "Using a jam jar as a vase",
+     "Washing a bottle to use again"
+    ],
+    "answer": 0,
+    "explain": "reduce คือการใช้ให้น้อยลง เช่น ใช้ถุงพลาสติกให้น้อยลง ส่วนการใช้ขวดโหลเป็นแจกันและล้างขวดมาใช้อีกคือ reuse และการทำกระดาษจากหนังสือพิมพ์เก่าคือ recycle",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A12",
+  "th": "ฉลากยาและฉลากอาหาร",
+  "en": "Labels",
+  "questions": [
+   {
+    "context": "Read the medicine label.",
+    "lines": [
+     "\"Take 1 tablet after meals, twice a day.\"",
+     "When should you take the medicine?"
+    ],
+    "options": [
+     "After eating",
+     "When you wake up",
+     "Before eating",
+     "At midnight"
+    ],
+    "answer": 0,
+    "explain": "after meals แปลว่า หลังอาหาร",
+    "level": 1
+   },
+   {
+    "context": "Read the label on a bottle.",
+    "lines": [
+     "\"Shake well before use.\"",
+     "What should you do first?"
+    ],
+    "options": [
+     "Wash the bottle",
+     "Put it in the fridge",
+     "Shake the bottle",
+     "Open it slowly"
+    ],
+    "answer": 2,
+    "explain": "shake well แปลว่า เขย่าให้เข้ากัน ต้องเขย่าก่อนใช้",
+    "level": 1
+   },
+   {
+    "context": "Read the label on a juice bottle.",
+    "lines": [
+     "\"Keep in the fridge after opening.\"",
+     "Where should you keep the juice after you open it?"
+    ],
+    "options": [
+     "On the table",
+     "In the sun",
+     "In your bag",
+     "In the fridge"
+    ],
+    "answer": 3,
+    "explain": "ฉลากบอกว่าหลังเปิดแล้วให้เก็บในตู้เย็น (fridge)",
+    "level": 1
+   },
+   {
+    "context": "Read the label on the milk.",
+    "lines": [
+     "\"Fresh milk – 200 ml – Store at 2–6 °C\"",
+     "Where should you keep this milk?"
+    ],
+    "options": [
+     "In the fridge",
+     "In the freezer",
+     "Next to the window",
+     "On the kitchen shelf"
+    ],
+    "answer": 0,
+    "explain": "ฉลากบอกให้เก็บที่อุณหภูมิ 2–6 องศาเซลเซียส ซึ่งคือในตู้เย็น ส่วนช่องแช่แข็งเย็นต่ำกว่า 0 องศา",
+    "level": 1
+   },
+   {
+    "context": "Read the medicine label.",
+    "lines": [
+     "\"Take 1 tablet after meals, twice a day.\"",
+     "How many tablets should you take in one day?"
+    ],
+    "options": [
+     "Four",
+     "One",
+     "Two",
+     "Three"
+    ],
+    "answer": 2,
+    "explain": "ครั้งละ 1 เม็ด วันละ 2 ครั้ง (twice a day) รวมวันละ 2 เม็ด",
+    "level": 2
+   },
+   {
+    "context": "Read the label on the bread.",
+    "lines": [
+     "\"BEST BEFORE: 20 MAY\"",
+     "What does this mean?"
+    ],
+    "options": [
+     "You can open it after 20 May.",
+     "You must buy it before 20 May.",
+     "It was made on 20 May.",
+     "It's best to eat it before 20 May."
+    ],
+    "answer": 3,
+    "explain": "best before แปลว่า ควรบริโภคก่อน คือกินให้หมดก่อนวันที่ 20 พฤษภาคม",
+    "level": 2
+   },
+   {
+    "context": "Read the label.",
+    "lines": [
+     "\"Keep in a cool, dry place.\"",
+     "Where should you keep it?"
+    ],
+    "options": [
+     "In the hot sun",
+     "In a cool cupboard",
+     "In a wet bathroom",
+     "Next to the stove"
+    ],
+    "answer": 1,
+    "explain": "cool, dry place แปลว่า ที่เย็นและแห้ง",
+    "level": 2
+   },
+   {
+    "context": "Read the label on a box of cookies.",
+    "lines": [
+     "\"Contains: milk, eggs, nuts\"",
+     "Who should NOT eat these cookies?"
+    ],
+    "options": [
+     "Someone who can't eat nuts",
+     "Someone who can't eat meat",
+     "Someone who can't eat rice",
+     "Someone who can't eat fish"
+    ],
+    "answer": 0,
+    "explain": "contains แปลว่า มีส่วนผสมของ คุกกี้มีถั่ว (nuts) คนที่กินถั่วไม่ได้จึงไม่ควรกิน",
+    "level": 2
+   },
+   {
+    "context": "Read the medicine label.",
+    "lines": [
+     "\"Take 1 tablet after meals, twice a day, for 5 days.\"",
+     "How many tablets will you take in total?"
+    ],
+    "options": [
+     "Seven",
+     "Ten",
+     "Five",
+     "Two"
+    ],
+    "answer": 1,
+    "explain": "กินวันละ 2 เม็ด เป็นเวลา 5 วัน รวม 2 × 5 = 10 เม็ด",
+    "level": 3
+   },
+   {
+    "context": "Read the label on a bag of bread.",
+    "lines": [
+     "\"BEST BEFORE: 20 MAY. Eat within 3 days of opening.\"",
+     "Lek opens the bread on 10 May. When should she finish it?"
+    ],
+    "options": [
+     "By 20 May",
+     "By 23 May",
+     "By 30 May",
+     "By 13 May"
+    ],
+    "answer": 3,
+    "explain": "ฉลากบอกให้กินให้หมดภายใน 3 วันหลังเปิด เปิดวันที่ 10 พฤษภาคม จึงควรกินให้หมดภายใน 13 พฤษภาคม ซึ่งก่อนวันที่ 20 พฤษภาคมด้วย",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A13",
+  "th": "เมนูอาหาร",
+  "en": "Menus",
+  "questions": [
+   {
+    "context": "Read the menu (prices in baht).",
+    "lines": [
+     "\"Noodle soup 50 / Fried rice 45 / Green curry 60 / Mango sticky rice 40 / Orange juice 25 / Water 10\"",
+     "Which one is a dessert?"
+    ],
+    "options": [
+     "Noodle soup",
+     "Green curry",
+     "Mango sticky rice",
+     "Fried rice"
+    ],
+    "answer": 2,
+    "explain": "dessert คือของหวาน ในเมนูคือข้าวเหนียวมะม่วง",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"SET A – 99 baht: burger + fries + drink\"",
+     "What do you get in Set A?"
+    ],
+    "options": [
+     "A burger, fries and a drink",
+     "Only a burger and nothing else",
+     "Fries and a dessert only",
+     "A burger and a drink only"
+    ],
+    "answer": 0,
+    "explain": "set menu คือชุดอาหาร Set A มีเบอร์เกอร์ เฟรนช์ฟรายส์ และเครื่องดื่ม",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"TODAY'S SPECIAL: Tom Yum Kung – 80 baht\"",
+     "What is the special dish today?"
+    ],
+    "options": [
+     "Fried rice",
+     "Green curry",
+     "Noodle soup",
+     "Tom Yum Kung"
+    ],
+    "answer": 3,
+    "explain": "today's special คือเมนูพิเศษประจำวัน วันนี้คือต้มยำกุ้ง",
+    "level": 1
+   },
+   {
+    "context": "At a restaurant",
+    "lines": [
+     "Waiter: Are you ready to order?",
+     "Ben: ________"
+    ],
+    "options": [
+     "Yes, I'd like the fried rice, please.",
+     "Yes, can I have the bill?",
+     "You're welcome. Enjoy your meal.",
+     "It was really delicious, thanks."
+    ],
+    "answer": 0,
+    "explain": "พนักงานถามว่าพร้อมสั่งอาหารหรือยัง เบนจึงสั่งอาหาร I'd like ... please. ส่วน It was delicious พูดหลังกินเสร็จ",
+    "level": 1
+   },
+   {
+    "context": "Read the menu (prices in baht).",
+    "lines": [
+     "\"Noodle soup 50 / Fried rice 45 / Green curry 60 / Mango sticky rice 40 / Orange juice 25 / Water 10\"",
+     "Which dish costs 60 baht?"
+    ],
+    "options": [
+     "Noodle soup",
+     "Mango sticky rice",
+     "Green curry",
+     "Fried rice"
+    ],
+    "answer": 2,
+    "explain": "เมนูบอกว่าแกงเขียวหวาน (green curry) ราคา 60 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the menu (prices in baht).",
+    "lines": [
+     "\"Noodle soup 50 / Fried rice 45 / Green curry 60 / Mango sticky rice 40 / Orange juice 25 / Water 10\"",
+     "Ann orders fried rice and orange juice. How much does she pay?"
+    ],
+    "options": [
+     "65 baht",
+     "70 baht",
+     "75 baht",
+     "55 baht"
+    ],
+    "answer": 1,
+    "explain": "ข้าวผัด 45 บาท น้ำส้ม 25 บาท รวม 45 + 25 = 70 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the menu at a café.",
+    "lines": [
+     "\"MILK TEA – Small 30 / Medium 40 / Large 50 baht\"",
+     "Two friends each buy a large milk tea. How much do they pay?"
+    ],
+    "options": [
+     "100 baht",
+     "50 baht",
+     "60 baht",
+     "80 baht"
+    ],
+    "answer": 0,
+    "explain": "แก้วใหญ่แก้วละ 50 บาท 2 แก้ว 2 × 50 = 100 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the bottom of the menu.",
+    "lines": [
+     "\"Service charge 10% will be added.\"",
+     "The food costs 200 baht. How much is the bill?"
+    ],
+    "options": [
+     "300 baht",
+     "210 baht",
+     "220 baht",
+     "200 baht"
+    ],
+    "answer": 2,
+    "explain": "ค่าบริการ 10% ของ 200 บาท คือ 20 บาท รวมเป็น 220 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the menu (prices in baht).",
+    "lines": [
+     "\"Noodle soup 50 / Fried rice 45 / Green curry 60 / Mango sticky rice 40 / Orange juice 25 / Water 10\"",
+     "Ken has 100 baht. He wants one main dish and one drink, and he wants to keep the most money. What should he order?"
+    ],
+    "options": [
+     "Fried rice and orange juice",
+     "Fried rice and water",
+     "Green curry and water",
+     "Noodle soup and water"
+    ],
+    "answer": 1,
+    "explain": "ข้าวผัดกับน้ำเปล่า 45 + 10 = 55 บาท ถูกที่สุด จึงเหลือเงินมากที่สุด (45 บาท) ก๋วยเตี๋ยวกับน้ำเปล่า 60 บาท ข้าวผัดกับน้ำส้ม 70 บาท และแกงเขียวหวานกับน้ำเปล่า 70 บาท",
+    "level": 3
+   },
+   {
+    "context": "Read the menu.",
+    "lines": [
+     "\"KIDS' MENU – for children under 12\"",
+     "Who can NOT order from the kids' menu?"
+    ],
+    "options": [
+     "A five-year-old girl",
+     "An eleven-year-old girl",
+     "An eight-year-old boy",
+     "A twelve-year-old boy"
+    ],
+    "answer": 3,
+    "explain": "under 12 หมายถึงอายุน้อยกว่า 12 ปี เด็กอายุ 12 ปีจึงสั่งไม่ได้ ส่วนเด็กอายุ 5, 8 และ 11 ปีสั่งได้",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A14",
+  "th": "คูปองและส่วนลด",
+  "en": "Coupons & discounts",
+  "questions": [
+   {
+    "context": "Read the coupon.",
+    "lines": [
+     "\"Show this coupon to the cashier to get 10% off.\"",
+     "What must customers do?"
+    ],
+    "options": [
+     "Send the coupon by post",
+     "Keep the coupon at home",
+     "Show the coupon when they pay",
+     "Throw the coupon in the bin"
+    ],
+    "answer": 2,
+    "explain": "ต้องแสดงคูปองที่แคชเชียร์ตอนจ่ายเงิน",
+    "level": 1
+   },
+   {
+    "context": "Read the coupon.",
+    "lines": [
+     "\"FREE DRINK WITH ANY PIZZA\"",
+     "How can you get a free drink?"
+    ],
+    "options": [
+     "By buying a drink",
+     "By bringing a friend",
+     "By eating at home",
+     "By buying a pizza"
+    ],
+    "answer": 3,
+    "explain": "ซื้อพิซซ่าถาดใดก็ได้ จะได้เครื่องดื่มฟรี",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"STUDENTS: SHOW YOUR STUDENT CARD AND GET 20% OFF\"",
+     "What do students need to get the discount?"
+    ],
+    "options": [
+     "Their school bag",
+     "Their parents",
+     "Their student card",
+     "Their homework"
+    ],
+    "answer": 2,
+    "explain": "ป้ายบอกให้แสดงบัตรนักเรียน (student card)",
+    "level": 1
+   },
+   {
+    "context": "Read the sign at the restaurant.",
+    "lines": [
+     "\"KIDS EAT FREE ON MONDAYS\"",
+     "When can children eat for free?"
+    ],
+    "options": [
+     "On Mondays",
+     "Every day",
+     "On Fridays",
+     "On weekends"
+    ],
+    "answer": 0,
+    "explain": "ป้ายบอกว่าเด็กกินฟรีทุกวันจันทร์",
+    "level": 1
+   },
+   {
+    "context": "Read the coupon.",
+    "lines": [
+     "\"25% OFF ALL SHOES – Valid until 31 March\"",
+     "A pair of shoes is 400 baht. How much is it with the coupon?"
+    ],
+    "options": [
+     "425 baht",
+     "300 baht",
+     "100 baht",
+     "375 baht"
+    ],
+    "answer": 1,
+    "explain": "25% ของ 400 บาท คือ 100 บาท ลดแล้วเหลือ 300 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the coupon.",
+    "lines": [
+     "\"25% OFF ALL SHOES – Valid until 31 March\"",
+     "Can Fah use this coupon on 5 April?"
+    ],
+    "options": [
+     "Yes, but only for bags.",
+     "Yes, she can use it.",
+     "No, it starts in May.",
+     "No, it is not valid then."
+    ],
+    "answer": 3,
+    "explain": "valid until 31 March แปลว่า ใช้ได้ถึง 31 มีนาคม วันที่ 5 เมษายนจึงใช้ไม่ได้แล้ว",
+    "level": 2
+   },
+   {
+    "context": "Read the sign at the bakery.",
+    "lines": [
+     "\"DONUTS 20 BAHT EACH – BUY 1, GET 1 FREE\"",
+     "Tom wants 4 donuts. How much does he pay?"
+    ],
+    "options": [
+     "20 baht",
+     "80 baht",
+     "40 baht",
+     "60 baht"
+    ],
+    "answer": 2,
+    "explain": "ซื้อ 1 แถม 1 ได้ 4 ชิ้น จ่ายแค่ 2 ชิ้น 2 × 20 = 40 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the coupon.",
+    "lines": [
+     "\"ONE COUPON PER PERSON\"",
+     "Which sentence is TRUE?"
+    ],
+    "options": [
+     "Each person can use two coupons.",
+     "Each person can use only one coupon.",
+     "Everyone gets a free coupon.",
+     "Only one person can come."
+    ],
+    "answer": 1,
+    "explain": "one coupon per person แปลว่า ใช้ได้คนละ 1 ใบ",
+    "level": 2
+   },
+   {
+    "context": "Read the sign at the bakery.",
+    "lines": [
+     "\"DONUTS 20 BAHT EACH – BUY 1, GET 1 FREE\"",
+     "Mai pays 60 baht. How many donuts does she get?"
+    ],
+    "options": [
+     "Six",
+     "Four",
+     "Three",
+     "Five"
+    ],
+    "answer": 0,
+    "explain": "60 บาทซื้อโดนัทได้ 3 ชิ้น (ชิ้นละ 20 บาท) และซื้อ 1 แถม 1 จึงได้ฟรีอีก 3 ชิ้น รวม 6 ชิ้น",
+    "level": 3
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"STUDENTS: SHOW YOUR STUDENT CARD AND GET 20% OFF\"",
+     "A ticket is 150 baht. Pim shows her student card. How much does she pay?"
+    ],
+    "options": [
+     "100 baht",
+     "130 baht",
+     "30 baht",
+     "120 baht"
+    ],
+    "answer": 3,
+    "explain": "20% ของ 150 บาท คือ 30 บาท ลดแล้วเหลือ 150 − 30 = 120 บาท 30 บาทคือส่วนลด ไม่ใช่ราคาที่จ่าย",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A15",
+  "th": "บัตรเชิญ",
+  "en": "Invitations",
+  "questions": [
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"You're invited to Mint's 12th birthday party! Saturday, 18 July, 4–7 p.m., at Mint's house, 15 Lotus Road. Please wear something blue. Please reply by 15 July.\"",
+     "Whose party is it?"
+    ],
+    "options": [
+     "Mint's",
+     "Lotus's",
+     "Mint's mother's",
+     "Joy's"
+    ],
+    "answer": 0,
+    "explain": "บัตรเชิญบอกว่าเป็นงานวันเกิดของมิ้นท์",
+    "level": 1
+   },
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"You're invited to Mint's 12th birthday party! Saturday, 18 July, 4–7 p.m., at Mint's house, 15 Lotus Road. Please wear something blue. Please reply by 15 July.\"",
+     "How old will Mint be?"
+    ],
+    "options": [
+     "18",
+     "15",
+     "7",
+     "12"
+    ],
+    "answer": 3,
+    "explain": "12th birthday คือวันเกิดอายุครบ 12 ปี",
+    "level": 1
+   },
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"You're invited to Mint's 12th birthday party! Saturday, 18 July, 4–7 p.m., at Mint's house, 15 Lotus Road. Please wear something blue. Please reply by 15 July.\"",
+     "What colour should guests wear?"
+    ],
+    "options": [
+     "White",
+     "Red",
+     "Blue",
+     "Pink"
+    ],
+    "answer": 2,
+    "explain": "บัตรเชิญบอกว่า Please wear something blue. ให้ใส่ชุดสีน้ำเงิน/ฟ้า",
+    "level": 1
+   },
+   {
+    "context": "An invitation says: Please reply.",
+    "lines": [
+     "What does \"Please reply\" mean?"
+    ],
+    "options": [
+     "Please bring a present.",
+     "Please come early.",
+     "Please bring a friend.",
+     "Tell them if you can come."
+    ],
+    "answer": 3,
+    "explain": "reply แปลว่า ตอบกลับ คือแจ้งว่าไปร่วมงานได้หรือไม่",
+    "level": 1
+   },
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"You're invited to Mint's 12th birthday party! Saturday, 18 July, 4–7 p.m., at Mint's house, 15 Lotus Road. Please wear something blue. Please reply by 15 July.\"",
+     "When must guests tell Mint if they can come?"
+    ],
+    "options": [
+     "By 7 July",
+     "By 15 July",
+     "By 12 July",
+     "By 18 July"
+    ],
+    "answer": 1,
+    "explain": "Please reply by 15 July แปลว่า กรุณาตอบกลับภายในวันที่ 15 กรกฎาคม",
+    "level": 2
+   },
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"Dear Parents, Please come to our Sports Day on Friday, 20 February at 8 a.m. on the school field. Lunch will be provided.\"",
+     "Who is this invitation for?"
+    ],
+    "options": [
+     "Parents",
+     "Grade 6 students only",
+     "Doctors",
+     "Teachers"
+    ],
+    "answer": 0,
+    "explain": "บัตรเชิญขึ้นต้นด้วย Dear Parents จึงเชิญผู้ปกครอง",
+    "level": 2
+   },
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"Dear Parents, Please come to our Sports Day on Friday, 20 February at 8 a.m. on the school field. Lunch will be provided.\"",
+     "What will the school give the guests?"
+    ],
+    "options": [
+     "Money",
+     "A T-shirt",
+     "Sports shoes",
+     "Lunch"
+    ],
+    "answer": 3,
+    "explain": "lunch will be provided แปลว่า มีอาหารกลางวันให้",
+    "level": 2
+   },
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"Grand opening of Book Corner! Saturday 9 a.m. Free cookies for the first 50 customers.\"",
+     "Who will get free cookies?"
+    ],
+    "options": [
+     "The first 50 customers",
+     "Customers who buy 50 books",
+     "Children only",
+     "All customers"
+    ],
+    "answer": 0,
+    "explain": "ประกาศบอกว่าลูกค้า 50 คนแรกได้คุกกี้ฟรี",
+    "level": 2
+   },
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"You're invited to Mint's 12th birthday party! Saturday, 18 July, 4–7 p.m. Please reply by 15 July.\"",
+     "Joy has a piano lesson from 3 to 5 p.m. that Saturday. When can she get to the party?"
+    ],
+    "options": [
+     "At 4 p.m.",
+     "At about 5 p.m.",
+     "At 3 p.m.",
+     "After 7 p.m."
+    ],
+    "answer": 1,
+    "explain": "งานเริ่ม 16:00 น. แต่จอยเรียนเปียโนถึง 17:00 น. จึงไปถึงงานได้ราว 17:00 น. ซึ่งงานยังไม่เลิก (เลิก 19:00 น.)",
+    "level": 3
+   },
+   {
+    "context": "Read the notice.",
+    "lines": [
+     "\"Grand opening of Book Corner! Saturday 9 a.m. Free cookies for the first 50 customers.\"",
+     "Ann arrives at 11 a.m. She is customer number 80. Which sentence is TRUE?"
+    ],
+    "options": [
+     "The shop is not open yet.",
+     "She is one of the first 50 customers.",
+     "She will not get free cookies.",
+     "She will get two free cookies."
+    ],
+    "answer": 2,
+    "explain": "คุกกี้ฟรีมีแค่ลูกค้า 50 คนแรก แอนเป็นลูกค้าคนที่ 80 จึงไม่ได้คุกกี้ฟรี ร้านเปิดตั้งแต่ 09:00 น. แล้ว",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A16",
+  "th": "โปสเตอร์ประกาศกิจกรรม",
+  "en": "Event posters",
+  "questions": [
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"BOOK FAIR – 10–14 November – 9 a.m.–6 p.m. – City Hall – Free entry – All books 20% off\"",
+     "How much does it cost to go in?"
+    ],
+    "options": [
+     "10 baht",
+     "20 baht",
+     "14 baht",
+     "Nothing. It's free."
+    ],
+    "answer": 3,
+    "explain": "free entry แปลว่า เข้าชมฟรี ส่วน 20% off คือส่วนลดหนังสือ",
+    "level": 1
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"FUN RUN for the Children's Hospital – Sunday 8 March – 6 a.m. – 5 km – 300 baht – Free T-shirt for every runner\"",
+     "How far will people run?"
+    ],
+    "options": [
+     "6 km",
+     "5 km",
+     "300 m",
+     "8 km"
+    ],
+    "answer": 1,
+    "explain": "โปสเตอร์บอกระยะทาง 5 กิโลเมตร",
+    "level": 1
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"FUN RUN for the Children's Hospital – Sunday 8 March – 6 a.m. – 5 km – 300 baht – Free T-shirt for every runner\"",
+     "What does every runner get?"
+    ],
+    "options": [
+     "A T-shirt",
+     "300 baht",
+     "A medal",
+     "A pair of shoes"
+    ],
+    "answer": 0,
+    "explain": "Free T-shirt for every runner แปลว่า นักวิ่งทุกคนได้เสื้อยืดฟรี",
+    "level": 1
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"MOVIE NIGHT on the school field – Friday 7 p.m. – Bring your own blanket – Popcorn 20 baht\"",
+     "What should people bring?"
+    ],
+    "options": [
+     "A pillow",
+     "A chair",
+     "Popcorn",
+     "A blanket"
+    ],
+    "answer": 3,
+    "explain": "Bring your own blanket แปลว่า ให้นำผ้าห่มมาเอง ส่วนป๊อปคอร์นมีขาย",
+    "level": 1
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"BOOK FAIR – 10–14 November – 9 a.m.–6 p.m. – City Hall – Free entry – All books 20% off\"",
+     "How many days is the book fair?"
+    ],
+    "options": [
+     "Five days",
+     "Fourteen days",
+     "Ten days",
+     "Four days"
+    ],
+    "answer": 0,
+    "explain": "งานจัดวันที่ 10, 11, 12, 13, 14 รวม 5 วัน",
+    "level": 2
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"FUN RUN for the Children's Hospital – Sunday 8 March – 6 a.m. – 5 km – 300 baht – Free T-shirt for every runner\"",
+     "Why is there a fun run?"
+    ],
+    "options": [
+     "To find the fastest runner",
+     "To help a children's hospital",
+     "To sell T-shirts",
+     "To open a new park"
+    ],
+    "answer": 1,
+    "explain": "โปสเตอร์บอกว่า FUN RUN for the Children's Hospital จัดเพื่อช่วยโรงพยาบาลเด็ก",
+    "level": 2
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"SCHOOL MUSIC SHOW – Saturday 7 p.m. – Tickets: Adults 100 baht, Students 50 baht\"",
+     "A mother and her two children (both students) go to the show. How much do they pay?"
+    ],
+    "options": [
+     "150 baht",
+     "250 baht",
+     "200 baht",
+     "300 baht"
+    ],
+    "answer": 2,
+    "explain": "ผู้ใหญ่ 1 คน 100 บาท นักเรียน 2 คน 2 × 50 = 100 บาท รวม 200 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"DRAWING CONTEST – Topic: My Hometown – For Grades 4–6 – Send your picture by 30 June\"",
+     "What should students draw?"
+    ],
+    "options": [
+     "Their family",
+     "Their favourite animal",
+     "Their school",
+     "Their hometown"
+    ],
+    "answer": 3,
+    "explain": "topic: My Hometown แปลว่า หัวข้อคือบ้านเกิดของฉัน",
+    "level": 2
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"BOOK FAIR – 10–14 November – 9 a.m.–6 p.m. – City Hall – All books 20% off\"",
+     "A book costs 250 baht. How much is it at the book fair?"
+    ],
+    "options": [
+     "200 baht",
+     "180 baht",
+     "230 baht",
+     "50 baht"
+    ],
+    "answer": 0,
+    "explain": "20% ของ 250 บาท คือ 50 บาท ลดแล้วเหลือ 250 − 50 = 200 บาท 50 บาทคือส่วนลด",
+    "level": 3
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"FUN RUN – Sunday 8 March – 6 a.m. – 5 km – 300 baht per runner – Free T-shirt for every runner\"",
+     "Ben and his dad both join the run. Which sentence is TRUE?"
+    ],
+    "options": [
+     "They pay 300 baht and get one T-shirt.",
+     "They pay 300 baht and get two T-shirts.",
+     "They pay 600 baht and get two T-shirts.",
+     "They pay 600 baht and get one T-shirt."
+    ],
+    "answer": 2,
+    "explain": "ค่าสมัครคนละ 300 บาท สองคนจึงจ่าย 600 บาท และนักวิ่งทุกคนได้เสื้อฟรีคนละตัว จึงได้เสื้อสองตัว ต้องคิดทั้งเงินและจำนวนเสื้อ",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A17",
+  "th": "ตั๋วและบัตรผ่าน",
+  "en": "Tickets",
+  "questions": [
+   {
+    "context": "Read the movie ticket.",
+    "lines": [
+     "\"CITY CINEMA – Hall 3 – Seat F12 – Sat 14 June – 2:30 p.m. – 160 baht\"",
+     "Which hall is the movie in?"
+    ],
+    "options": [
+     "Hall 3",
+     "Hall 14",
+     "Hall 2",
+     "Hall 12"
+    ],
+    "answer": 0,
+    "explain": "ตั๋วระบุ Hall 3 คือโรงที่ 3",
+    "level": 1
+   },
+   {
+    "context": "Read the movie ticket.",
+    "lines": [
+     "\"CITY CINEMA – Hall 3 – Seat F12 – Sat 14 June – 2:30 p.m. – 160 baht\"",
+     "Where should the person sit?"
+    ],
+    "options": [
+     "In seat H3",
+     "In seat F14",
+     "In seat F12",
+     "In seat C16"
+    ],
+    "answer": 2,
+    "explain": "seat แปลว่า ที่นั่ง ตั๋วระบุ Seat F12",
+    "level": 1
+   },
+   {
+    "context": "Read the movie ticket.",
+    "lines": [
+     "\"CITY CINEMA – Hall 3 – Seat F12 – Sat 14 June – 2:30 p.m. – 160 baht\"",
+     "What time does the movie start?"
+    ],
+    "options": [
+     "At 2:30 p.m.",
+     "At 12:00 p.m.",
+     "At 2:00 p.m.",
+     "At 3:00 p.m."
+    ],
+    "answer": 0,
+    "explain": "ตั๋วระบุเวลา 2:30 p.m. คือบ่ายสองโมงครึ่ง",
+    "level": 1
+   },
+   {
+    "context": "Read the bus ticket.",
+    "lines": [
+     "\"Bangkok → Khon Kaen – Leaves 21:00 – Arrives 05:30 – Seat 18 – 450 baht\"",
+     "Where is the bus going?"
+    ],
+    "options": [
+     "To Seat 18",
+     "To Bangkok",
+     "To Khon Kaen",
+     "To Chiang Mai"
+    ],
+    "answer": 2,
+    "explain": "ลูกศร → แสดงว่าเดินทางจากกรุงเทพฯ ไปขอนแก่น",
+    "level": 1
+   },
+   {
+    "context": "Read the bus ticket.",
+    "lines": [
+     "\"Bangkok → Khon Kaen – Leaves 21:00 – Arrives 05:30 – Seat 18 – 450 baht\"",
+     "How long is the trip?"
+    ],
+    "options": [
+     "5 hours 30 minutes",
+     "8 hours 30 minutes",
+     "21 hours",
+     "9 hours"
+    ],
+    "answer": 1,
+    "explain": "ออก 21:00 ถึง 05:30 ของวันถัดไป 21:00 ถึง 05:00 คือ 8 ชั่วโมง บวกอีก 30 นาที",
+    "level": 2
+   },
+   {
+    "context": "Read the concert ticket.",
+    "lines": [
+     "\"Gate C – Zone B – Row 5 – Seat 22 – Doors open 6 p.m. – Show starts 7 p.m.\"",
+     "Which gate should the person use?"
+    ],
+    "options": [
+     "Gate 5",
+     "Gate 22",
+     "Gate B",
+     "Gate C"
+    ],
+    "answer": 3,
+    "explain": "ตั๋วระบุ Gate C ส่วน B คือโซน",
+    "level": 2
+   },
+   {
+    "context": "Read the concert ticket.",
+    "lines": [
+     "\"Gate C – Zone B – Row 5 – Seat 22 – Doors open 6 p.m. – Show starts 7 p.m.\"",
+     "When can people go in?"
+    ],
+    "options": [
+     "From 5 p.m.",
+     "From 10 p.m.",
+     "From 6 p.m.",
+     "From 7 p.m."
+    ],
+    "answer": 2,
+    "explain": "doors open 6 p.m. แปลว่า ประตูเปิดให้เข้าตอน 6 โมงเย็น ส่วน 7 โมงคือเวลาเริ่มแสดง",
+    "level": 2
+   },
+   {
+    "context": "A train ticket says RETURN.",
+    "lines": [
+     "What is a return ticket?"
+    ],
+    "options": [
+     "A ticket you give back",
+     "A ticket to go and come back",
+     "A ticket for children",
+     "A ticket for one way only"
+    ],
+    "answer": 1,
+    "explain": "return ticket คือตั๋วไป-กลับ",
+    "level": 2
+   },
+   {
+    "context": "Read the movie ticket.",
+    "lines": [
+     "\"CITY CINEMA – Hall 3 – Seat F12 – Sat 14 June – 2:30 p.m. – 160 baht\"",
+     "The movie is two hours long. What time will it end?"
+    ],
+    "options": [
+     "At 4:30 p.m.",
+     "At 12:30 p.m.",
+     "At 2:30 p.m.",
+     "At 5:30 p.m."
+    ],
+    "answer": 0,
+    "explain": "ภาพยนตร์เริ่ม 14:30 น. ยาวสองชั่วโมง จึงจบ 16:30 น. (4:30 p.m.)",
+    "level": 3
+   },
+   {
+    "context": "Read the concert ticket.",
+    "lines": [
+     "\"Gate C – Zone B – Row 5 – Seat 22 – Doors open 6 p.m. – Show starts 7 p.m.\"",
+     "Fah arrives at 5:30 p.m. How long must she wait before she can go in?"
+    ],
+    "options": [
+     "1 hour",
+     "1 hour 30 minutes",
+     "She can go in now.",
+     "30 minutes"
+    ],
+    "answer": 3,
+    "explain": "ประตูเปิด 18:00 น. ฟ้ามาถึง 17:30 น. จึงต้องรอ 30 นาที เวลา 19:00 น. คือเวลาที่การแสดงเริ่ม ไม่ใช่เวลาที่เข้าได้",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A18",
+  "th": "ประกาศหาของหายหรือสัตว์เลี้ยง",
+  "en": "Lost & found notices",
+  "questions": [
+   {
+    "context": "Read the notice.",
+    "lines": [
+     "\"LOST! Small brown dog. Name: Coco. Red collar. Lost near Green Park on Monday. Please call 081-000-0000. Reward!\"",
+     "What colour is Coco?"
+    ],
+    "options": [
+     "Red",
+     "Black",
+     "Brown",
+     "Green"
+    ],
+    "answer": 2,
+    "explain": "ประกาศบอกว่า Small brown dog โกโก้เป็นสุนัขสีน้ำตาล ส่วนสีแดงคือปลอกคอ",
+    "level": 1
+   },
+   {
+    "context": "Read the notice.",
+    "lines": [
+     "\"LOST! Small brown dog. Name: Coco. Red collar. Lost near Green Park on Monday. Please call 081-000-0000. Reward!\"",
+     "What colour is Coco's collar?"
+    ],
+    "options": [
+     "Red",
+     "Blue",
+     "Brown",
+     "Green"
+    ],
+    "answer": 0,
+    "explain": "ประกาศบอกว่า Red collar ปลอกคอสีแดง",
+    "level": 1
+   },
+   {
+    "context": "Read the notice.",
+    "lines": [
+     "\"LOST! Small brown dog. Name: Coco. Red collar. Lost near Green Park on Monday. Please call 081-000-0000. Reward!\"",
+     "Where did Coco get lost?"
+    ],
+    "options": [
+     "At the vet",
+     "At school",
+     "Near the river",
+     "Near Green Park"
+    ],
+    "answer": 3,
+    "explain": "ประกาศบอกว่า Lost near Green Park หายใกล้สวนกรีนพาร์ก",
+    "level": 1
+   },
+   {
+    "context": "Read the notice.",
+    "lines": [
+     "\"FOUND: A black wallet in the school library. Please ask at the school office.\"",
+     "Where was the wallet found?"
+    ],
+    "options": [
+     "In the school office",
+     "In the school library",
+     "In the canteen",
+     "On the bus"
+    ],
+    "answer": 1,
+    "explain": "ประกาศบอกว่าพบกระเป๋าสตางค์ในห้องสมุด",
+    "level": 1
+   },
+   {
+    "context": "Read the notice.",
+    "lines": [
+     "\"LOST! Small brown dog. Name: Coco. Red collar. Lost near Green Park on Monday. Please call 081-000-0000. Reward!\"",
+     "What should you do if you find Coco?"
+    ],
+    "options": [
+     "Give the dog a red collar",
+     "Keep the dog at home",
+     "Call 081-000-0000",
+     "Take the dog to Green Park"
+    ],
+    "answer": 2,
+    "explain": "ประกาศบอกให้โทรไปที่เบอร์ 081-000-0000",
+    "level": 2
+   },
+   {
+    "context": "A notice says: Reward!",
+    "lines": [
+     "What does \"reward\" mean?"
+    ],
+    "options": [
+     "A phone number to call",
+     "Money or a gift for helping",
+     "A lost toy or a lost bag",
+     "A new pet for your family"
+    ],
+    "answer": 1,
+    "explain": "reward แปลว่า รางวัล คือเงินหรือของตอบแทนสำหรับคนที่ช่วยเหลือ",
+    "level": 2
+   },
+   {
+    "context": "Read the notice.",
+    "lines": [
+     "\"FOUND: A black wallet in the school library. Please ask at the school office.\"",
+     "What should the owner do?"
+    ],
+    "options": [
+     "Call the police station",
+     "Go back to the library",
+     "Buy a new black wallet",
+     "Go to the school office"
+    ],
+    "answer": 3,
+    "explain": "ประกาศบอกให้ไปติดต่อที่ห้องธุรการ (school office)",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Ploy: Mom, I found a phone on the bus.",
+     "Mom: ________"
+    ],
+    "options": [
+     "You should give it to the bus driver.",
+     "Keep it. It's yours now, dear.",
+     "Throw it in the bin at home.",
+     "Let's sell it at the market."
+    ],
+    "answer": 0,
+    "explain": "เมื่อเก็บของได้ควรนำไปคืนเจ้าของหรือส่งให้พนักงาน แม่จึงแนะนำให้ให้คนขับรถ",
+    "level": 2
+   },
+   {
+    "context": "Read the notice.",
+    "lines": [
+     "\"LOST! Small brown dog. Name: Coco. Red collar. Lost near Green Park on Monday.\"",
+     "Lek sees a small brown dog with a blue collar near Green Park. Is it probably Coco?"
+    ],
+    "options": [
+     "No, because Coco is a cat.",
+     "No, because Coco has a red collar.",
+     "Yes, because all small dogs are brown.",
+     "Yes, because it is near Green Park."
+    ],
+    "answer": 1,
+    "explain": "ประกาศบอกว่าโคโค่ใส่ปลอกคอสีแดง แต่สุนัขที่เล็กเห็นใส่ปลอกคอสีฟ้า จึงน่าจะไม่ใช่โคโค่ แม้จะอยู่ใกล้สวนเหมือนกัน",
+    "level": 3
+   },
+   {
+    "context": "Read the notice.",
+    "lines": [
+     "\"FOUND: A black wallet in the school library. Please ask at the school office.\"",
+     "Sam lost a brown wallet in the canteen. Which sentence is TRUE?"
+    ],
+    "options": [
+     "He should look for it in the library.",
+     "He found a black wallet in the canteen.",
+     "His wallet is at the school office now.",
+     "The wallet in the notice is probably not his."
+    ],
+    "answer": 3,
+    "explain": "กระเป๋าสตางค์ที่เจอเป็นสีดำและเจอในห้องสมุด แต่ของแซมเป็นสีน้ำตาลและหายที่โรงอาหาร จึงน่าจะไม่ใช่ของเขา",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A19",
+  "th": "โน้ตสั้นและข้อความแชต",
+  "en": "Notes & messages",
+  "questions": [
+   {
+    "context": "Read the note on the fridge.",
+    "lines": [
+     "\"Tom, I've gone to the market. Lunch is in the fridge. Please feed the cat. Back at 3. Mom\"",
+     "Where is Mom?"
+    ],
+    "options": [
+     "At the vet",
+     "At work",
+     "At home",
+     "At the market"
+    ],
+    "answer": 3,
+    "explain": "แม่เขียนว่า I've gone to the market. แม่ไปตลาด",
+    "level": 1
+   },
+   {
+    "context": "Read the note on the fridge.",
+    "lines": [
+     "\"Tom, I've gone to the market. Lunch is in the fridge. Please feed the cat. Back at 3. Mom\"",
+     "Where is Tom's lunch?"
+    ],
+    "options": [
+     "In the oven",
+     "In the fridge",
+     "At the market",
+     "On the table"
+    ],
+    "answer": 1,
+    "explain": "โน้ตบอกว่า Lunch is in the fridge. อาหารกลางวันอยู่ในตู้เย็น",
+    "level": 1
+   },
+   {
+    "context": "Read the note on the fridge.",
+    "lines": [
+     "\"Tom, I've gone to the market. Lunch is in the fridge. Please feed the cat. Back at 3. Mom\"",
+     "What must Tom do?"
+    ],
+    "options": [
+     "Feed the cat",
+     "Cook dinner",
+     "Go to the market",
+     "Clean the fridge"
+    ],
+    "answer": 0,
+    "explain": "แม่ขอให้ทอมให้อาหารแมว Please feed the cat.",
+    "level": 1
+   },
+   {
+    "context": "Read the sticky note.",
+    "lines": [
+     "\"Don't forget! Science homework – due Thursday. Bring coloured pencils.\"",
+     "When must the homework be handed in?"
+    ],
+    "options": [
+     "Today",
+     "Next month",
+     "On Tuesday",
+     "On Thursday"
+    ],
+    "answer": 3,
+    "explain": "due Thursday แปลว่า กำหนดส่งวันพฤหัสบดี",
+    "level": 1
+   },
+   {
+    "context": "Read the note on the fridge.",
+    "lines": [
+     "\"Tom, I've gone to the market. Lunch is in the fridge. Please feed the cat. Back at 3. Mom\"",
+     "When will Mom come home?"
+    ],
+    "options": [
+     "At 1 o'clock",
+     "Tomorrow",
+     "At 3 o'clock",
+     "At lunchtime"
+    ],
+    "answer": 2,
+    "explain": "Back at 3 แปลว่า จะกลับมาตอน 3 โมง",
+    "level": 2
+   },
+   {
+    "context": "Read the chat messages.",
+    "lines": [
+     "Jen: Hi Ann! Are you free on Sunday? Let's go to the zoo!",
+     "Ann: Sorry, I can't. I have a piano lesson. How about Saturday?",
+     "Why can't Ann go on Sunday?"
+    ],
+    "options": [
+     "She has to visit her grandma.",
+     "She is sick.",
+     "She doesn't like the zoo.",
+     "She has a piano lesson."
+    ],
+    "answer": 3,
+    "explain": "แอนบอกว่ามีเรียนเปียโน I have a piano lesson.",
+    "level": 2
+   },
+   {
+    "context": "Read the sticky note.",
+    "lines": [
+     "\"Don't forget! Science homework – due Thursday. Bring coloured pencils.\"",
+     "What should the student bring?"
+    ],
+    "options": [
+     "Coloured pencils",
+     "Paint and brushes",
+     "A ruler",
+     "A science book"
+    ],
+    "answer": 0,
+    "explain": "โน้ตบอกว่า Bring coloured pencils. ให้นำดินสอสี (coloured pencils) มา",
+    "level": 2
+   },
+   {
+    "context": "Read Dad's text message.",
+    "lines": [
+     "\"I'm stuck in traffic. I'll be 30 minutes late. Please wait at the school gate.\"",
+     "Where should the child wait?"
+    ],
+    "options": [
+     "At the bus stop",
+     "At the school gate",
+     "At home",
+     "In the classroom"
+    ],
+    "answer": 1,
+    "explain": "พ่อบอกให้รอที่ประตูโรงเรียน (school gate)",
+    "level": 2
+   },
+   {
+    "context": "Read the note on the fridge.",
+    "lines": [
+     "\"Tom, I've gone to the market. Lunch is in the fridge. Please feed the cat. Back at 3. Mom\"",
+     "Tom reads the note at 1:30 p.m. How long is it until Mom comes back?"
+    ],
+    "options": [
+     "One and a half hours",
+     "Exactly two hours",
+     "Only half an hour",
+     "About three hours"
+    ],
+    "answer": 0,
+    "explain": "แม่จะกลับมาตอน 15:00 น. ทอมอ่านโน้ตตอน 13:30 น. จึงอีกหนึ่งชั่วโมงครึ่ง (1:30 → 3:00)",
+    "level": 3
+   },
+   {
+    "context": "Read Dad's text message.",
+    "lines": [
+     "\"I'm stuck in traffic. I'll be 30 minutes late. Please wait at the school gate.\"",
+     "Dad usually picks Lin up at 4:15 p.m. When will he get there today?"
+    ],
+    "options": [
+     "At 3:45 p.m.",
+     "At 4:15 p.m.",
+     "At 4:45 p.m.",
+     "At 5:15 p.m."
+    ],
+    "answer": 2,
+    "explain": "ปกติพ่อมารับ 16:15 น. วันนี้จะมาช้า 30 นาที จึงมาถึง 16:45 น. ถ้าลบ 30 นาทีจะได้ 15:45 น. ซึ่งผิด เพราะมาช้ากว่าเดิม",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P2-A20",
+  "th": "ป้ายเวลาเปิด-ปิด",
+  "en": "Opening hours",
+  "questions": [
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"POST OFFICE – Mon–Fri 8:30 a.m.–4:30 p.m. / Sat 9 a.m.–12 p.m. / Closed on Sundays and public holidays\"",
+     "What time does it open on Monday?"
+    ],
+    "options": [
+     "4:30 p.m.",
+     "12:00 p.m.",
+     "9:00 a.m.",
+     "8:30 a.m."
+    ],
+    "answer": 3,
+    "explain": "วันจันทร์ถึงศุกร์เปิด 8:30 น.",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"POST OFFICE – Mon–Fri 8:30 a.m.–4:30 p.m. / Sat 9 a.m.–12 p.m. / Closed on Sundays and public holidays\"",
+     "Which day is it closed?"
+    ],
+    "options": [
+     "Friday",
+     "Sunday",
+     "Saturday",
+     "Monday"
+    ],
+    "answer": 1,
+    "explain": "Closed on Sundays แปลว่า ปิดวันอาทิตย์",
+    "level": 1
+   },
+   {
+    "context": "Read the sign at the bank.",
+    "lines": [
+     "\"OPEN DAILY 10 a.m.–8 p.m.\"",
+     "What does \"daily\" mean?"
+    ],
+    "options": [
+     "Only at night",
+     "Only on weekdays",
+     "Every day",
+     "Once a week"
+    ],
+    "answer": 2,
+    "explain": "daily แปลว่า ทุกวัน",
+    "level": 1
+   },
+   {
+    "context": "Read the sign at the museum.",
+    "lines": [
+     "\"Open Tue–Sun 9:00–16:00. Closed on Mondays. Last entry 15:30.\"",
+     "What is the last time you can go in?"
+    ],
+    "options": [
+     "9:00",
+     "15:30",
+     "15:00",
+     "16:00"
+    ],
+    "answer": 1,
+    "explain": "last entry แปลว่า เข้าได้ครั้งสุดท้าย คือ 15:30 น. แม้พิพิธภัณฑ์จะปิด 16:00 น.",
+    "level": 1
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"POST OFFICE – Mon–Fri 8:30 a.m.–4:30 p.m. / Sat 9 a.m.–12 p.m. / Closed on Sundays and public holidays\"",
+     "Can you send a letter there on Saturday at 2 p.m.?"
+    ],
+    "options": [
+     "No, it closes at 12 p.m. on Saturday.",
+     "Yes, it is open all day.",
+     "No, it is closed every Saturday.",
+     "Yes, it is open until 4:30 p.m."
+    ],
+    "answer": 0,
+    "explain": "วันเสาร์ไปรษณีย์เปิด 9 โมงถึงเที่ยง บ่าย 2 โมงจึงปิดแล้ว",
+    "level": 2
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"POST OFFICE – Mon–Fri 8:30 a.m.–4:30 p.m. / Sat 9 a.m.–12 p.m. / Closed on Sundays and public holidays\"",
+     "How many days a week is it open?"
+    ],
+    "options": [
+     "Seven days",
+     "Six days",
+     "Four days",
+     "Five days"
+    ],
+    "answer": 1,
+    "explain": "เปิดวันจันทร์ถึงศุกร์ 5 วัน และวันเสาร์อีก 1 วัน รวม 6 วัน",
+    "level": 2
+   },
+   {
+    "context": "Read the sign at the museum.",
+    "lines": [
+     "\"Open Tue–Sun 9:00–16:00. Closed on Mondays. Last entry 15:30.\"",
+     "Ben goes to the museum on Monday at 10:00. What happens?"
+    ],
+    "options": [
+     "He must wait until 15:30.",
+     "He can go in for free.",
+     "He can go in.",
+     "He can't go in. It's closed."
+    ],
+    "answer": 3,
+    "explain": "พิพิธภัณฑ์ปิดวันจันทร์ เบนจึงเข้าไม่ได้",
+    "level": 2
+   },
+   {
+    "context": "Read the sign at the museum.",
+    "lines": [
+     "\"Open Tue–Sun 9:00–16:00. Closed on Mondays. Last entry 15:30.\"",
+     "How many hours is it open each day?"
+    ],
+    "options": [
+     "Six hours",
+     "Nine hours",
+     "Seven hours",
+     "Sixteen hours"
+    ],
+    "answer": 2,
+    "explain": "เปิด 9:00 ถึง 16:00 รวม 7 ชั่วโมง",
+    "level": 2
+   },
+   {
+    "context": "Read the sign at the swimming pool.",
+    "lines": [
+     "\"Morning: 6 a.m.–9 a.m. / Evening: 4 p.m.–8 p.m.\"",
+     "Ken finishes school at 3:30 p.m. What is the earliest time he can swim that day?"
+    ],
+    "options": [
+     "At 4 p.m.",
+     "At 3:30 p.m.",
+     "At 8 p.m.",
+     "At 9 p.m."
+    ],
+    "answer": 0,
+    "explain": "หลังเลิกเรียน 15:30 น. รอบเช้าผ่านไปแล้ว รอบเย็นเปิด 16:00 น. จึงว่ายได้เร็วที่สุด 16:00 น. สระปิด 20:00 น. และไม่เปิดตอน 21:00 น.",
+    "level": 3
+   },
+   {
+    "context": "Read the sign.",
+    "lines": [
+     "\"POST OFFICE – Mon–Fri 8:30 a.m.–4:30 p.m. / Sat 9 a.m.–12 p.m. / Closed on Sundays and public holidays\"",
+     "Lek wants to send a parcel. Today is Sunday, and tomorrow, Monday, is a public holiday. When is the earliest she can send it?"
+    ],
+    "options": [
+     "On Sunday at 9 a.m.",
+     "On Monday at 8:30 a.m.",
+     "On Monday at 9 a.m.",
+     "On Tuesday at 8:30 a.m."
+    ],
+    "answer": 3,
+    "explain": "ไปรษณีย์ปิดวันอาทิตย์และวันหยุดราชการ วันจันทร์เป็นวันหยุดราชการจึงปิดด้วย เร็วที่สุดจึงเป็นวันอังคาร 08:30 น. ต้องใช้เงื่อนไขทั้งสองข้อ",
+    "level": 3
+   }
+  ]
+ }
+]

@@ -1,0 +1,2508 @@
+[
+ {
+  "id": "P1-C01",
+  "th": "คริสต์มาส",
+  "en": "Christmas",
+  "questions": [
+   {
+    "context": "It is 25 December. Ben meets his neighbour.",
+    "lines": [
+     "Ben: Merry Christmas, Mrs. Smith!",
+     "Mrs. Smith: ________"
+    ],
+    "options": [
+     "Good night and sweet dreams, Ben!",
+     "Happy birthday to you, Ben!",
+     "Happy New Year to you too, Ben!",
+     "Merry Christmas to you too, Ben!"
+    ],
+    "answer": 3,
+    "explain": "เบนอวยพร Merry Christmas จึงตอบ Merry Christmas to you too (สุขสันต์วันคริสต์มาสเช่นกัน) ส่วน Happy New Year to you too ใช้ตอบเมื่ออีกฝ่ายอวยพรปีใหม่",
+    "level": 1
+   },
+   {
+    "context": "Read the Christmas card.",
+    "lines": [
+     "\"Dear Tom, Merry Christmas and Happy New Year! Love, Aunt Mary\"",
+     "Who sent this card?"
+    ],
+    "options": [
+     "Tom",
+     "Santa Claus",
+     "Aunt Mary",
+     "Tom's teacher"
+    ],
+    "answer": 2,
+    "explain": "การ์ดลงท้ายด้วย Love, Aunt Mary ผู้ส่งจึงเป็นป้าแมรี่ ส่วน Dear Tom คือผู้รับ",
+    "level": 1
+   },
+   {
+    "context": "Read about Christmas.",
+    "lines": [
+     "\"Christmas is on 25 December. The night before Christmas, 24 December, is called Christmas Eve.\"",
+     "What is Christmas Eve?"
+    ],
+    "options": [
+     "The night of 31 December",
+     "The night of 24 December",
+     "The morning of 26 December",
+     "The first day of the year"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่าคืนก่อนวันคริสต์มาส (24 ธันวาคม) เรียกว่า Christmas Eve ส่วนคืน 31 ธันวาคมคือคืนส่งท้ายปีเก่า",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Kate: Look at our Christmas tree! We put lights and a big star on it.",
+     "Nok: ________"
+    ],
+    "options": [
+     "Wow! It looks beautiful.",
+     "No, thanks. I'm full.",
+     "Don't worry. It will stop soon.",
+     "Oh no! I'm sorry to hear that."
+    ],
+    "answer": 0,
+    "explain": "เคทชวนดูต้นคริสต์มาสที่ประดับไว้ นกจึงชมว่า It looks beautiful. (ดูสวยมาก) ตัวเลือกอื่นใช้ปลอบใจหรือปฏิเสธอาหาร ไม่เข้ากับสถานการณ์",
+    "level": 1
+   },
+   {
+    "context": "Amy opens a present from her grandmother.",
+    "lines": [
+     "Amy: ________ I love this red scarf!",
+     "Grandma: You're welcome, dear."
+    ],
+    "options": [
+     "I'm sorry, Grandma.",
+     "Excuse me, Grandma.",
+     "Help yourself, Grandma.",
+     "Thank you so much, Grandma."
+    ],
+    "answer": 3,
+    "explain": "คุณยายตอบ You're welcome. แสดงว่าเอมี่ขอบคุณ Thank you so much. ส่วน Help yourself ใช้เชิญให้หยิบอาหารเอง",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Lily: What do you usually do on Christmas Day?",
+     "Jack: ________"
+    ],
+    "options": [
+     "I usually go there by car.",
+     "We have a big dinner with the family.",
+     "It's on 25 December every year.",
+     "Yes, I like Christmas very much."
+    ],
+    "answer": 1,
+    "explain": "ลิลี่ถามว่าทำอะไร (What) จึงตอบกิจกรรม We have a big dinner with the family. ส่วน It's on 25 December ตอบว่าเมื่อไร และคำถาม What ตอบด้วย Yes ไม่ได้",
+    "level": 2
+   },
+   {
+    "context": "It is snowing on Christmas morning.",
+    "lines": [
+     "Tim: Let's go outside and make a ________!",
+     "Sara: Good idea! I'll bring a carrot for its nose."
+    ],
+    "options": [
+     "snowman",
+     "kite",
+     "sandcastle",
+     "cake"
+    ],
+    "answer": 0,
+    "explain": "หิมะตกและซาร่าจะเอาแครอทมาทำจมูก จึงเป็นตุ๊กตาหิมะ snowman ส่วน sandcastle (ปราสาททราย) ทำที่ชายหาด",
+    "level": 2
+   },
+   {
+    "context": "Read about Christmas in Australia.",
+    "lines": [
+     "\"In Australia, Christmas is in summer. Many families have a picnic or go to the beach on Christmas Day.\"",
+     "Why do many families go to the beach at Christmas?"
+    ],
+    "options": [
+     "Because they have no Christmas tree.",
+     "Because it is very cold there.",
+     "Because it is summer there.",
+     "Because Santa Claus lives there."
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าคริสต์มาสที่ออสเตรเลียตรงกับฤดูร้อน (summer) คนจึงไปเที่ยวทะเล",
+    "level": 2
+   },
+   {
+    "context": "Read about Christmas in two countries.",
+    "lines": [
+     "\"In England, Christmas is in winter, and it is often cold. In Australia, Christmas is in summer, so many families eat lunch on the beach.\"",
+     "Which sentence is TRUE?"
+    ],
+    "options": [
+     "Australia has Christmas in the winter.",
+     "Christmas is in different seasons in the two countries.",
+     "Both countries have a cold Christmas.",
+     "People in England eat Christmas lunch on the beach."
+    ],
+    "answer": 1,
+    "explain": "อังกฤษมีคริสต์มาสในฤดูหนาว ส่วนออสเตรเลียมีคริสต์มาสในฤดูร้อน จึงอยู่คนละฤดูกัน คนที่ไปกินมื้อกลางวันที่ชายหาดคือคนในออสเตรเลีย ไม่ใช่อังกฤษ",
+    "level": 3
+   },
+   {
+    "context": null,
+    "lines": [
+     "Kate: Christmas Day is on a Saturday this year.",
+     "Ben: So Christmas Eve is on ________."
+    ],
+    "options": [
+     "Saturday",
+     "Thursday",
+     "Sunday",
+     "Friday"
+    ],
+    "answer": 3,
+    "explain": "Christmas Eve คือวันก่อนวันคริสต์มาสหนึ่งวัน ถ้าคริสต์มาสตรงกับวันเสาร์ Christmas Eve จึงเป็นวันศุกร์ (Friday) ต้องรู้ความหมายของ Eve แล้วนับย้อนหนึ่งวัน",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C02",
+  "th": "วันขึ้นปีใหม่",
+  "en": "New Year",
+  "questions": [
+   {
+    "context": "It is midnight on 31 December.",
+    "lines": [
+     "Dad: Let's count down! Five, four, three, two, one!",
+     "Everyone: ________"
+    ],
+    "options": [
+     "Happy birthday!",
+     "Happy New Year!",
+     "Good night!",
+     "Merry Christmas!"
+    ],
+    "answer": 1,
+    "explain": "นับถอยหลังตอนเที่ยงคืนวันที่ 31 ธันวาคม คือเข้าสู่ปีใหม่ ทุกคนจึงพูด Happy New Year!",
+    "level": 1
+   },
+   {
+    "context": "Read about New Year.",
+    "lines": [
+     "\"New Year's Day is on 1 January. The night before it is called New Year's Eve.\"",
+     "When is New Year's Eve?"
+    ],
+    "options": [
+     "On 31 December",
+     "On 1 January",
+     "On 2 January",
+     "On 25 December"
+    ],
+    "answer": 0,
+    "explain": "New Year's Eve คือคืนก่อนวันที่ 1 มกราคม จึงเป็นวันที่ 31 ธันวาคม ส่วน 25 ธันวาคมคือวันคริสต์มาส",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Ann: Happy New Year, Grandpa!",
+     "Grandpa: ________"
+    ],
+    "options": [
+     "Merry Christmas, Ann!",
+     "You're welcome. See you later!",
+     "Thank you. Here you are!",
+     "Thank you. The same to you!"
+    ],
+    "answer": 3,
+    "explain": "ตอบคำอวยพรว่า Thank you. The same to you! (ขอให้เธอเช่นกัน) ส่วน You're welcome ใช้ตอบคำขอบคุณ และ Here you are ใช้ตอนยื่นของ",
+    "level": 1
+   },
+   {
+    "context": "Read the New Year card.",
+    "lines": [
+     "\"Wishing you a happy and healthy New Year! From Lek\"",
+     "What does Lek wish for the reader?"
+    ],
+    "options": [
+     "Good grades in the test",
+     "A long holiday at the beach",
+     "Good health and happiness",
+     "A new house and a car"
+    ],
+    "answer": 2,
+    "explain": "happy and healthy แปลว่า มีความสุขและสุขภาพแข็งแรง ตรงกับ Good health and happiness",
+    "level": 1
+   },
+   {
+    "context": "Read Pim's note.",
+    "lines": [
+     "\"My New Year's resolution: I will read one book every month.\"",
+     "What is a New Year's resolution?"
+    ],
+    "options": [
+     "A promise to be better this year",
+     "A party on New Year's Eve",
+     "A song people sing at midnight",
+     "A gift you give on 1 January"
+    ],
+    "answer": 0,
+    "explain": "New Year's resolution คือ สิ่งที่ตั้งใจจะทำให้ดีขึ้นในปีใหม่ เช่น พิมตั้งใจอ่านหนังสือเดือนละเล่ม",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Tom: What did you do on New Year's Eve?",
+     "Nida: ________"
+    ],
+    "options": [
+     "Yes, I watched the fireworks.",
+     "I will watch the fireworks with my family.",
+     "I watched the fireworks with my family.",
+     "I watch the fireworks every day."
+    ],
+    "answer": 2,
+    "explain": "ถามด้วย did เป็นเรื่องที่ผ่านมาแล้ว จึงตอบด้วยกริยาช่อง 2 watched ส่วนคำถาม What ตอบด้วย Yes ไม่ได้",
+    "level": 2
+   },
+   {
+    "context": "Read about New Year in Thailand.",
+    "lines": [
+     "\"On 1 January, many Thai people go to the temple in the morning. They give food to the monks.\"",
+     "What do many Thai people do on the morning of 1 January?"
+    ],
+    "options": [
+     "They give food to the monks.",
+     "They throw water at their friends.",
+     "They float krathongs on the river.",
+     "They decorate Christmas trees."
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าคนไทยไปวัดและตักบาตร give food to the monks ส่วนการสาดน้ำเป็นประเพณีสงกรานต์ และการลอยกระทงเป็นประเพณีลอยกระทง",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Jane: What's your New Year's resolution?",
+     "Ben: ________"
+    ],
+    "options": [
+     "It was a great New Year's party.",
+     "My favourite holiday is New Year.",
+     "I ate a lot of vegetables last year.",
+     "I'm going to eat more vegetables."
+    ],
+    "answer": 3,
+    "explain": "resolution คือสิ่งที่ตั้งใจจะทำในปีใหม่ จึงตอบเป็นอนาคต I'm going to eat more vegetables. ส่วน I ate ... last year เป็นเรื่องที่ผ่านมาแล้ว",
+    "level": 2
+   },
+   {
+    "context": "Read Ken's New Year's resolutions.",
+    "lines": [
+     "\"This year I will go to bed before ten, play games for only one hour a day and help Mom wash the dishes.\"",
+     "Which is NOT one of Ken's resolutions?"
+    ],
+    "options": [
+     "Play games for less time.",
+     "Help to wash the dishes.",
+     "Eat more fruit every day.",
+     "Go to bed before ten o'clock."
+    ],
+    "answer": 2,
+    "explain": "เคนตั้งใจจะเข้านอนก่อนสี่ทุ่ม เล่นเกมแค่วันละชั่วโมง และช่วยแม่ล้างจาน ไม่ได้พูดถึงการกินผลไม้ คำว่า NOT ต้องหาสิ่งที่ไม่มีในรายการ",
+    "level": 3
+   },
+   {
+    "context": "It is 2 January.",
+    "lines": [
+     "Mike: Happy New Year, Sue!",
+     "Sue: Thanks, but you're one day late!",
+     "Why does Sue say this?"
+    ],
+    "options": [
+     "It is not New Year yet.",
+     "New Year's Day was yesterday.",
+     "Mike came to her house late.",
+     "Mike forgot her birthday."
+    ],
+    "answer": 1,
+    "explain": "วันนี้คือวันที่ 2 มกราคม วันขึ้นปีใหม่คือวันที่ 1 มกราคมซึ่งเป็นเมื่อวาน ซูจึงแซวว่าไมค์อวยพรช้าไปหนึ่งวัน ไม่เกี่ยวกับการมาบ้านสายหรือวันเกิด",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C03",
+  "th": "อีสเตอร์",
+  "en": "Easter",
+  "questions": [
+   {
+    "context": "Read about Easter.",
+    "lines": [
+     "\"Easter is a Christian festival. In many countries, it is in March or April. The date changes every year.\"",
+     "When is Easter?"
+    ],
+    "options": [
+     "In October",
+     "On 25 December",
+     "On the same day every year",
+     "In March or April"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าอีสเตอร์อยู่ในเดือนมีนาคมหรือเมษายน และวันที่เปลี่ยนทุกปี จึงไม่ใช่วันเดิมทุกปี",
+    "level": 1
+   },
+   {
+    "context": "Read about an Easter egg hunt.",
+    "lines": [
+     "\"At Easter, children look for chocolate eggs in the garden. This is called an Easter egg hunt.\"",
+     "What do children do in an Easter egg hunt?"
+    ],
+    "options": [
+     "They buy eggs at the market.",
+     "They paint pictures of chickens.",
+     "They look for eggs.",
+     "They cook eggs for lunch."
+    ],
+    "answer": 2,
+    "explain": "Easter egg hunt คือการตามหาไข่ look for eggs ที่ซ่อนไว้ในสวน",
+    "level": 1
+   },
+   {
+    "context": "Lucy is painting eggs.",
+    "lines": [
+     "Max: What are you doing, Lucy?",
+     "Lucy: ________"
+    ],
+    "options": [
+     "Yes, I'm painting eggs.",
+     "I like eggs for breakfast.",
+     "I painted eggs for Easter.",
+     "I'm painting eggs for Easter."
+    ],
+    "answer": 3,
+    "explain": "ถาม What are you doing? (กำลังทำอะไรอยู่) จึงตอบด้วย Present Continuous I'm painting ... ส่วน painted เป็นอดีต และคำถาม What ตอบด้วย Yes ไม่ได้",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Anna: Happy Easter, Sam! This chocolate egg is for you.",
+     "Sam: ________"
+    ],
+    "options": [
+     "Thank you! Happy Easter to you too.",
+     "Sorry! I'm late for school.",
+     "You're welcome! See you next year.",
+     "No problem! Happy Easter to you too."
+    ],
+    "answer": 0,
+    "explain": "แอนนาให้ของและอวยพร แซมจึงขอบคุณและอวยพรกลับ ส่วน No problem และ You're welcome ใช้ตอบคำขอบคุณ ไม่ใช่ตอบเมื่อได้รับของ",
+    "level": 1
+   },
+   {
+    "context": "Read about Easter Sunday.",
+    "lines": [
+     "\"Many Christians go to church on Easter Sunday. After that, families have a big lunch together.\"",
+     "Where do many Christians go on Easter Sunday?"
+    ],
+    "options": [
+     "To the temple",
+     "To the beach",
+     "To the cinema",
+     "To church"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าชาวคริสต์ไปโบสถ์ church ส่วนวัด (temple) เป็นศาสนสถานของชาวพุทธ",
+    "level": 2
+   },
+   {
+    "context": "Read about spring.",
+    "lines": [
+     "\"In many countries, Easter is in spring. In spring, flowers start to grow and baby animals are born.\"",
+     "Which sentence is TRUE about spring?"
+    ],
+    "options": [
+     "Flowers start to grow.",
+     "It snows every day.",
+     "It is the hottest season.",
+     "Leaves fall from the trees."
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าในฤดูใบไม้ผลิดอกไม้เริ่มเติบโต ส่วนใบไม้ร่วงเป็นลักษณะของฤดูใบไม้ร่วง",
+    "level": 2
+   },
+   {
+    "context": "The children finish the Easter egg hunt.",
+    "lines": [
+     "Tom: How many eggs did you find?",
+     "Jill: ________"
+    ],
+    "options": [
+     "I found them in the garden.",
+     "I found twelve.",
+     "Yes, I found some.",
+     "They were very tasty."
+    ],
+    "answer": 1,
+    "explain": "How many ถามจำนวน จึงตอบ I found twelve. (พบ 12 ฟอง) ส่วน in the garden ตอบว่าที่ไหน",
+    "level": 2
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"Easter Fun Day – Sunday, 5 April. 10:00 a.m. Egg hunt / 11:00 a.m. Egg painting / 12:00 p.m. Lunch\"",
+     "What will the children do at 11:00 a.m.?"
+    ],
+    "options": [
+     "Go to church",
+     "Eat lunch",
+     "Paint eggs",
+     "Look for eggs"
+    ],
+    "answer": 2,
+    "explain": "เวลา 11:00 น. เป็นกิจกรรม Egg painting คือระบายสีไข่ ส่วนหาไข่ตอน 10:00 น. และกินอาหารกลางวันตอน 12:00 น.",
+    "level": 2
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"Easter Fun Day – Sunday, 5 April. 10:00 a.m. Egg hunt / 11:00 a.m. Egg painting / 12:00 p.m. Lunch\"",
+     "Tim arrives at 11:45 a.m. Which activity can he still join from the start?"
+    ],
+    "options": [
+     "Lunch",
+     "The egg hunt",
+     "Egg painting",
+     "All three activities"
+    ],
+    "answer": 0,
+    "explain": "ทิมมาถึง 11:45 น. การหาไข่ (10:00) และการระบายสีไข่ (11:00) เริ่มไปแล้ว กิจกรรมที่ยังทันตั้งแต่ต้นคืออาหารกลางวันตอนเที่ยง",
+    "level": 3
+   },
+   {
+    "context": "Read about Easter.",
+    "lines": [
+     "\"Easter is always on a Sunday. Last year it was on 31 March. This year it is on 20 April.\"",
+     "Which sentence is TRUE?"
+    ],
+    "options": [
+     "Easter is always in the month of April.",
+     "Easter is on a different date each year.",
+     "Easter is always on 31 March every year.",
+     "Easter is always on a Saturday in spring."
+    ],
+    "answer": 1,
+    "explain": "ปีที่แล้วอีสเตอร์ตรงกับ 31 มีนาคม ปีนี้ตรงกับ 20 เมษายน วันที่จึงเปลี่ยนทุกปี แต่ตรงกับวันอาทิตย์เสมอ ไม่ใช่วันเสาร์",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C04",
+  "th": "ฮาโลวีน",
+  "en": "Halloween",
+  "questions": [
+   {
+    "context": "It is 31 October. Some children knock on Mrs. Brown's door.",
+    "lines": [
+     "Children: Trick or treat!",
+     "Mrs. Brown: ________"
+    ],
+    "options": [
+     "Here are some sweets for you!",
+     "Thank you for the sweets!",
+     "Merry Christmas, children!",
+     "Sorry, I'm not hungry."
+    ],
+    "answer": 0,
+    "explain": "เด็ก ๆ พูด Trick or treat! เพื่อขอขนม เจ้าของบ้านจึงให้ขนม Here are some sweets for you! ส่วน Thank you for the sweets เป็นคำพูดของผู้ได้รับขนม",
+    "level": 1
+   },
+   {
+    "context": "Read about Halloween.",
+    "lines": [
+     "\"Halloween is on 31 October. Children wear costumes and go from house to house to get sweets.\"",
+     "What do children wear on Halloween?"
+    ],
+    "options": [
+     "Raincoats",
+     "Swimsuits",
+     "Costumes",
+     "School uniforms"
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าเด็ก ๆ แต่งชุดแฟนซี costumes ในวันฮาโลวีน",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Nan: What are you going to be for Halloween?",
+     "Joe: ________"
+    ],
+    "options": [
+     "I'm going to buy some sweets.",
+     "I was a ghost last year.",
+     "Halloween is on 31 October.",
+     "I'm going to be a ghost."
+    ],
+    "answer": 3,
+    "explain": "What are you going to be? ถามว่าจะแต่งเป็นอะไร จึงตอบ I'm going to be a ghost. ส่วน I was a ghost last year พูดถึงปีที่แล้ว ไม่ได้ตอบคำถาม",
+    "level": 1
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"Halloween Party! Friday, 31 October, 6–9 p.m. at the school hall. Wear a costume. Bring a snack to share.\"",
+     "What should students bring to the party?"
+    ],
+    "options": [
+     "A pumpkin",
+     "A snack",
+     "A present",
+     "Some money"
+    ],
+    "answer": 1,
+    "explain": "โปสเตอร์บอก Bring a snack to share. ให้นำขนมมาแบ่งกัน",
+    "level": 1
+   },
+   {
+    "context": "Ploy sees her friend in a scary costume.",
+    "lines": [
+     "Ploy: Ah! You scared me!",
+     "Friend: ________"
+    ],
+    "options": [
+     "Yes, please. I'd love to.",
+     "Thank you! It's very kind of you.",
+     "Sorry! It's only me, Fern.",
+     "Excuse me. Where is the bus stop?"
+    ],
+    "answer": 2,
+    "explain": "พลอยตกใจ เพื่อนจึงขอโทษและบอกว่าเป็นตัวเอง Sorry! It's only me. ตัวเลือกอื่นใช้ขอบคุณ ตอบรับคำชวน และถามทาง",
+    "level": 2
+   },
+   {
+    "context": "Read the note from the teacher.",
+    "lines": [
+     "\"Pumpkin Contest: Bring your carved pumpkin to class by Thursday. The best one wins a prize!\"",
+     "When must students bring their pumpkins?"
+    ],
+    "options": [
+     "Next month",
+     "After the contest",
+     "On Friday",
+     "By Thursday"
+    ],
+    "answer": 3,
+    "explain": "ประกาศบอก by Thursday แปลว่า ภายในวันพฤหัสบดี (carved pumpkin คือ ฟักทองแกะสลัก)",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Mom: Don't eat too many sweets, Tim.",
+     "Tim: ________ I'll eat just two."
+    ],
+    "options": [
+     "No, thanks, Mom.",
+     "You're welcome, Mom.",
+     "OK, Mom.",
+     "Here you are, Mom."
+    ],
+    "answer": 2,
+    "explain": "แม่เตือนไม่ให้กินขนมมาก ทิมตอบรับ OK, Mom. แล้วบอกว่าจะกินแค่ 2 ชิ้น ส่วน No, thanks ใช้ปฏิเสธเมื่อมีคนเสนอสิ่งของ",
+    "level": 2
+   },
+   {
+    "context": "Read about Halloween.",
+    "lines": [
+     "\"Halloween started a long time ago in Ireland and Scotland. Today, it is very popular in the USA.\"",
+     "Where did Halloween start?"
+    ],
+    "options": [
+     "In Ireland and Scotland",
+     "In the USA and Canada",
+     "In Thailand and Laos",
+     "In Japan and China"
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าฮาโลวีนเริ่มที่ไอร์แลนด์และสกอตแลนด์ ส่วนสหรัฐอเมริกาคือประเทศที่นิยมในปัจจุบัน",
+    "level": 2
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"Halloween Party! Friday, 31 October, 6–9 p.m. at the school hall. Wear a costume. Bring a snack to share.\"",
+     "Joy has a dance class until 7 p.m. on that Friday. Which sentence is TRUE?"
+    ],
+    "options": [
+     "She will miss the whole party.",
+     "She can still go to the party for up to two hours.",
+     "The party is on Saturday, so she is free.",
+     "She can stay at the party for three hours."
+    ],
+    "answer": 1,
+    "explain": "งานเลี้ยงจัด 18:00–21:00 น. จอยเรียนเต้นถึง 19:00 น. จึงยังไปงานได้ตั้งแต่ 19:00 ถึง 21:00 น. รวมสองชั่วโมง งานจัดวันศุกร์ ไม่ใช่วันเสาร์",
+    "level": 3
+   },
+   {
+    "context": null,
+    "lines": [
+     "Nan: I'm going to be a witch for Halloween.",
+     "Joe: Then you'll need a black hat and a ________."
+    ],
+    "options": [
+     "spoon",
+     "pillow",
+     "kite",
+     "broom"
+    ],
+    "answer": 3,
+    "explain": "แม่มด (witch) ในเรื่องเล่าตะวันตกมักใส่หมวกสีดำและขี่ไม้กวาด (broom) สิ่งของอื่นไม่เกี่ยวกับชุดแม่มด",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C05",
+  "th": "วันขอบคุณพระเจ้า",
+  "en": "Thanksgiving",
+  "questions": [
+   {
+    "context": "Read about Thanksgiving.",
+    "lines": [
+     "\"In the USA, Thanksgiving is on the fourth Thursday in November.\"",
+     "When is Thanksgiving in the USA?"
+    ],
+    "options": [
+     "On the first Monday in November",
+     "On the fourth Thursday in October",
+     "On the fourth Thursday in November",
+     "On the last Friday in December"
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าวันขอบคุณพระเจ้าในสหรัฐฯ ตรงกับวันพฤหัสบดีที่ 4 ของเดือนพฤศจิกายน",
+    "level": 1
+   },
+   {
+    "context": "Read the menu.",
+    "lines": [
+     "\"Thanksgiving Dinner: roast turkey, mashed potatoes, corn and pumpkin pie\"",
+     "Which food is a dessert?"
+    ],
+    "options": [
+     "Corn",
+     "Mashed potatoes",
+     "Roast turkey",
+     "Pumpkin pie"
+    ],
+    "answer": 3,
+    "explain": "dessert คือของหวานหลังอาหาร ในเมนูคือพายฟักทอง pumpkin pie ส่วนที่เหลือเป็นอาหารคาว",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Emma: What are you thankful for this year?",
+     "Leo: ________"
+    ],
+    "options": [
+     "I'm hungry. Let's eat now.",
+     "Thank you. You're very kind.",
+     "I'm thankful for my family.",
+     "Yes, I'm very thankful."
+    ],
+    "answer": 2,
+    "explain": "thankful for แปลว่า รู้สึกขอบคุณสำหรับ จึงตอบสิ่งที่ขอบคุณ my family ส่วนคำถาม What ตอบด้วย Yes ไม่ได้",
+    "level": 1
+   },
+   {
+    "context": "At Thanksgiving dinner",
+    "lines": [
+     "Grandma: Would you like some more turkey?",
+     "Jack: ________ I'm full."
+    ],
+    "options": [
+     "No, thank you.",
+     "Here you are.",
+     "Not at all.",
+     "Yes, please."
+    ],
+    "answer": 0,
+    "explain": "แจ็กบอกว่าอิ่มแล้ว (I'm full) จึงปฏิเสธอย่างสุภาพ No, thank you. ส่วน Not at all ใช้ตอบ Do you mind ...?",
+    "level": 1
+   },
+   {
+    "context": "Read about Thanksgiving.",
+    "lines": [
+     "\"On Thanksgiving, families give thanks for the good things in their lives.\"",
+     "What does \"give thanks\" mean?"
+    ],
+    "options": [
+     "Say sorry",
+     "Say thank you",
+     "Say goodbye",
+     "Give presents"
+    ],
+    "answer": 1,
+    "explain": "give thanks แปลว่า ขอบคุณ คือ say thank you",
+    "level": 2
+   },
+   {
+    "context": "Read about the Miller family.",
+    "lines": [
+     "\"Before dinner, the Miller family holds hands. Each person says one thing they are thankful for.\"",
+     "What does each person do before dinner?"
+    ],
+    "options": [
+     "Says what they are thankful for",
+     "Sings a birthday song",
+     "Cooks the turkey",
+     "Gives a present to everyone"
+    ],
+    "answer": 0,
+    "explain": "ก่อนอาหารค่ำ ทุกคนพูดสิ่งที่ตนรู้สึกขอบคุณคนละ 1 อย่าง",
+    "level": 2
+   },
+   {
+    "context": "Read about Canada.",
+    "lines": [
+     "\"Canada also has Thanksgiving, but it is in October, not in November.\"",
+     "When is Thanksgiving in Canada?"
+    ],
+    "options": [
+     "In November",
+     "In April",
+     "In December",
+     "In October"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าแคนาดามีวันขอบคุณพระเจ้าในเดือนตุลาคม ไม่ใช่พฤศจิกายน",
+    "level": 2
+   },
+   {
+    "context": "Read Mia's note.",
+    "lines": [
+     "\"Dear Grandma, Thank you for the delicious pumpkin pie. It was the best! Love, Mia\"",
+     "Why did Mia write this note?"
+    ],
+    "options": [
+     "To invite Grandma to dinner",
+     "To thank Grandma for the pie",
+     "To say sorry to Grandma",
+     "To ask Grandma for a recipe"
+    ],
+    "answer": 1,
+    "explain": "มีอาเขียนขอบคุณคุณยายสำหรับพายฟักทอง Thank you for the delicious pumpkin pie.",
+    "level": 2
+   },
+   {
+    "context": "Read about Thanksgiving.",
+    "lines": [
+     "\"In the USA, Thanksgiving is on the fourth Thursday in November. This year, 1 November is a Thursday.\"",
+     "What is the date of Thanksgiving this year?"
+    ],
+    "options": [
+     "29 November",
+     "28 November",
+     "4 November",
+     "22 November"
+    ],
+    "answer": 3,
+    "explain": "ถ้าวันที่ 1 พฤศจิกายนเป็นวันพฤหัสบดี วันพฤหัสบดีในเดือนนั้นคือ 1, 8, 15 และ 22 วันพฤหัสบดีที่สี่จึงเป็นวันที่ 22 พฤศจิกายน",
+    "level": 3
+   },
+   {
+    "context": "At Thanksgiving dinner",
+    "lines": [
+     "Grandma: Would you like some more pumpkin pie?",
+     "Jack: ________ I'll have just a small piece."
+    ],
+    "options": [
+     "Yes, please.",
+     "You're welcome.",
+     "No, thank you.",
+     "I'm full, thanks."
+    ],
+    "answer": 0,
+    "explain": "แจ็คบอกต่อว่าจะขอชิ้นเล็ก ๆ แสดงว่าตอบรับ จึงต้องพูด Yes, please. ถ้าตอบ No, thank you หรือ I'm full จะขัดกับประโยคถัดไป",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C06",
+  "th": "วันวาเลนไทน์",
+  "en": "Valentine's Day",
+  "questions": [
+   {
+    "context": "Read about Valentine's Day.",
+    "lines": [
+     "\"Valentine's Day is on 14 February. People give cards, roses or chocolate to the people they love.\"",
+     "When is Valentine's Day?"
+    ],
+    "options": [
+     "On 12 August",
+     "On 14 February",
+     "On 14 November",
+     "On 4 February"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่าวันวาเลนไทน์ตรงกับวันที่ 14 กุมภาพันธ์ ส่วน 12 สิงหาคมคือวันแม่ของไทย",
+    "level": 1
+   },
+   {
+    "context": "Nat gives a card to her mother on Valentine's Day.",
+    "lines": [
+     "Nat: This card is for you, Mom. I love you!",
+     "Mom: ________"
+    ],
+    "options": [
+     "Never mind, dear. It's OK.",
+     "You're welcome, dear. See you.",
+     "Thank you, dear. I love you too.",
+     "I'm sorry, dear. I'm too busy."
+    ],
+    "answer": 2,
+    "explain": "ลูกให้การ์ดและบอกรัก แม่จึงขอบคุณและบอกรักกลับ ส่วน You're welcome ใช้ตอบคำขอบคุณ และ Never mind ใช้ตอบคำขอโทษ",
+    "level": 1
+   },
+   {
+    "context": "Read the card.",
+    "lines": [
+     "\"To my best friend, Joy. You are always kind to me. Happy Valentine's Day! From Fah\"",
+     "Who is Joy?"
+    ],
+    "options": [
+     "Fah's little sister",
+     "Fah's best friend",
+     "Fah's mother",
+     "Fah's English teacher"
+    ],
+    "answer": 1,
+    "explain": "การ์ดเขียนว่า To my best friend, Joy จอยจึงเป็นเพื่อนสนิทของฟ้า",
+    "level": 1
+   },
+   {
+    "context": "At a flower shop",
+    "lines": [
+     "Bee: How much is one rose?",
+     "Seller: ________"
+    ],
+    "options": [
+     "It's for my mother.",
+     "Yes, it is.",
+     "It's 20 baht.",
+     "It's red and pink."
+    ],
+    "answer": 2,
+    "explain": "How much ถามราคา จึงตอบเป็นจำนวนเงิน It's 20 baht.",
+    "level": 1
+   },
+   {
+    "context": "Read about Valentine's Day in Japan.",
+    "lines": [
+     "\"In Japan, girls give chocolate to boys on Valentine's Day. One month later, on 14 March, boys give gifts back. This day is called White Day.\"",
+     "What happens on White Day?"
+    ],
+    "options": [
+     "Boys give gifts back to girls.",
+     "Girls give chocolate to boys.",
+     "Everybody wears white clothes.",
+     "People eat white rice."
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าใน White Day (14 มีนาคม) ผู้ชายให้ของขวัญตอบแทน ส่วนผู้หญิงให้ช็อกโกแลตในวันวาเลนไทน์",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Tim: Who are you making that card for?",
+     "Kim: ________"
+    ],
+    "options": [
+     "With red paper.",
+     "Because I love her.",
+     "Next Saturday.",
+     "For my grandmother."
+    ],
+    "answer": 3,
+    "explain": "Who ... for? ถามว่าทำให้ใคร จึงตอบ For my grandmother. ส่วน Because ตอบคำถาม Why และ Next Saturday ตอบคำถาม When",
+    "level": 2
+   },
+   {
+    "context": "Read the price list.",
+    "lines": [
+     "\"Valentine Shop: Card 25 baht / Rose 20 baht / Chocolate box 80 baht\"",
+     "Pim buys one card and two roses. How much does she pay?"
+    ],
+    "options": [
+     "65 baht",
+     "45 baht",
+     "105 baht",
+     "70 baht"
+    ],
+    "answer": 0,
+    "explain": "การ์ด 1 ใบ 25 บาท กุหลาบ 2 ดอก 2 × 20 = 40 บาท รวม 25 + 40 = 65 บาท",
+    "level": 2
+   },
+   {
+    "context": "Read the card.",
+    "lines": [
+     "\"Dear Ploy, will you be my Valentine? From Mint\"",
+     "What does Mint mean?"
+    ],
+    "options": [
+     "Please come to my house.",
+     "Please give me some money.",
+     "Please help me with homework.",
+     "Please be my special friend."
+    ],
+    "answer": 3,
+    "explain": "Will you be my Valentine? เป็นคำชวนให้เป็นคนพิเศษของเรา ตรงกับ Please be my special friend.",
+    "level": 2
+   },
+   {
+    "context": "Read the price list.",
+    "lines": [
+     "\"Valentine Shop: Card 25 baht / Rose 20 baht / Chocolate box 80 baht\"",
+     "Kim has 100 baht. She buys a chocolate box. How many roses can she buy with the money left?"
+    ],
+    "options": [
+     "One",
+     "Two",
+     "None",
+     "Three"
+    ],
+    "answer": 0,
+    "explain": "คิมมี 100 บาท ซื้อกล่องช็อกโกแลต 80 บาท เหลือ 20 บาท ซื้อกุหลาบได้หนึ่งดอก (ดอกละ 20 บาท)",
+    "level": 3
+   },
+   {
+    "context": "Read about White Day.",
+    "lines": [
+     "\"In Japan, girls give chocolate to boys on 14 February. Boys give gifts back one month later, on White Day.\"",
+     "Ken got chocolate from Yumi on Valentine's Day. When will he give her a gift?"
+    ],
+    "options": [
+     "On 14 April",
+     "On 14 March",
+     "On 14 February",
+     "On 1 March"
+    ],
+    "answer": 1,
+    "explain": "ผู้ชายให้ของขวัญตอบแทนหลังจากวันวาเลนไทน์หนึ่งเดือน (one month later) จาก 14 กุมภาพันธ์ไปอีกหนึ่งเดือนคือ 14 มีนาคม",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C07",
+  "th": "วันแม่และวันพ่อ ไทยกับสากล",
+  "en": "Mother's & Father's Day",
+  "questions": [
+   {
+    "context": "Read about Mother's Day.",
+    "lines": [
+     "\"On Mother's Day, Thai children give jasmine flowers to their mothers. Jasmine is white and smells very nice.\"",
+     "What flower do Thai children give on Mother's Day?"
+    ],
+    "options": [
+     "Sunflower",
+     "Orchid",
+     "Jasmine",
+     "Rose"
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าเด็กไทยมอบดอกมะลิ jasmine ให้แม่ในวันแม่",
+    "level": 1
+   },
+   {
+    "context": "Read about the USA.",
+    "lines": [
+     "\"In the USA, Mother's Day is on the second Sunday in May. Father's Day is on the third Sunday in June.\"",
+     "When is Father's Day in the USA?"
+    ],
+    "options": [
+     "On the second Sunday in May",
+     "On the third Sunday in June",
+     "On the second Sunday in June",
+     "On 5 December"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่าวันพ่อในสหรัฐฯ คือวันอาทิตย์ที่ 3 ของเดือนมิถุนายน ส่วนวันอาทิตย์ที่ 2 ของเดือนพฤษภาคมเป็นวันแม่",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Ploy: Tomorrow is Mother's Day. What will you give your mom?",
+     "Nam: ________"
+    ],
+    "options": [
+     "I'll give her a card and some flowers.",
+     "I gave her a card and some flowers.",
+     "Mother's Day is on 12 August.",
+     "She likes flowers very much."
+    ],
+    "answer": 0,
+    "explain": "ถามด้วย will (จะ) เพราะวันแม่คือพรุ่งนี้ จึงตอบ I'll give her ... ส่วน I gave เป็นอดีต",
+    "level": 1
+   },
+   {
+    "context": "Ben gives his father a card on Father's Day.",
+    "lines": [
+     "Ben: Happy Father's Day, Dad! You're the best!",
+     "Dad: ________"
+    ],
+    "options": [
+     "That's too bad, son. I'm sorry.",
+     "Thank you, son. That's very sweet.",
+     "Same to you, son. Happy Father's Day!",
+     "You're welcome, son. Don't mention it."
+    ],
+    "answer": 1,
+    "explain": "ลูกอวยพรและชม พ่อจึงขอบคุณ ส่วน Same to you ใช้ไม่ได้ เพราะเบนไม่ใช่พ่อ และ That's too bad ใช้แสดงความเสียใจ",
+    "level": 1
+   },
+   {
+    "context": "Read Tae's card.",
+    "lines": [
+     "\"Dear Mom, Thank you for cooking for me every day and helping me with my homework. I love you! Tae\"",
+     "What does Tae's mom do for him?"
+    ],
+    "options": [
+     "She teaches English at his school.",
+     "She buys him a lot of new toys.",
+     "She cooks and helps with homework.",
+     "She drives him to school every day."
+    ],
+    "answer": 2,
+    "explain": "การ์ดบอกว่าแม่ทำอาหารให้ทุกวันและช่วยทำการบ้าน",
+    "level": 2
+   },
+   {
+    "context": "Read about Mother's Day.",
+    "lines": [
+     "\"On Mother's Day, many Thai children kneel down and wai their mothers to show respect.\"",
+     "Why do the children wai their mothers?"
+    ],
+    "options": [
+     "To ask for money",
+     "To say sorry",
+     "To say goodbye",
+     "To show respect"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าเด็ก ๆ คุกเข่าไหว้แม่ to show respect (เพื่อแสดงความเคารพ)",
+    "level": 2
+   },
+   {
+    "context": "Read the information.",
+    "lines": [
+     "\"Thai Mother's Day: 12 August / Mother's Day in the USA: the second Sunday in May\"",
+     "Which sentence is CORRECT?"
+    ],
+    "options": [
+     "They are in different months.",
+     "Both are in May.",
+     "Both are on the same day.",
+     "Both are on 12 August."
+    ],
+    "answer": 0,
+    "explain": "วันแม่ของไทยอยู่ในเดือนสิงหาคม ส่วนของสหรัฐฯ อยู่ในเดือนพฤษภาคม จึงอยู่คนละเดือน",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Jim: What are you making, Lisa?",
+     "Lisa: A card for my dad. ________",
+     "Jim: Oh, that's nice. He'll love it."
+    ],
+    "options": [
+     "I lost my scissors today.",
+     "I don't like making cards.",
+     "My dad doesn't like cards.",
+     "It's Father's Day on Sunday."
+    ],
+    "answer": 3,
+    "explain": "ลิซ่าทำการ์ดให้พ่อเพราะวันอาทิตย์เป็นวันพ่อ จิมจึงชมว่าดีและพ่อจะชอบ ตัวเลือกอื่นไม่เข้ากับคำตอบของจิม",
+    "level": 2
+   },
+   {
+    "context": "Read about Thailand.",
+    "lines": [
+     "\"In Thailand, Mother's Day is on 12 August, and Father's Day is on 5 December.\"",
+     "About how long is it from Mother's Day to Father's Day?"
+    ],
+    "options": [
+     "About four months",
+     "About two months",
+     "About one month",
+     "About six months"
+    ],
+    "answer": 0,
+    "explain": "จาก 12 สิงหาคมถึง 5 ธันวาคม ผ่านเดือนกันยายน ตุลาคม และพฤศจิกายน รวมเกือบสี่เดือน จึงตอบประมาณสี่เดือน",
+    "level": 3
+   },
+   {
+    "context": "Nam gives his dad a card.",
+    "lines": [
+     "Dad: Thank you for the card. Did you make it yourself?",
+     "Nam: ________ I drew the flowers too."
+    ],
+    "options": [
+     "Yes, I do.",
+     "Yes, you did.",
+     "No, I didn't.",
+     "Yes, I did."
+    ],
+    "answer": 3,
+    "explain": "คำถามใช้ Did you ...? จึงตอบ Yes, I did. และนัมบอกต่อว่าวาดดอกไม้เองด้วย จึงตอบปฏิเสธไม่ได้ ส่วน do ไม่ตรงกับ Did",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C08",
+  "th": "สงกรานต์เทียบปีใหม่สากล",
+  "en": "Songkran vs New Year",
+  "questions": [
+   {
+    "context": "Read about Songkran.",
+    "lines": [
+     "\"Songkran is the Thai New Year festival. It is from 13 to 15 April.\"",
+     "When is Songkran?"
+    ],
+    "options": [
+     "On 1 January",
+     "On 31 December",
+     "From 13 to 15 August",
+     "From 13 to 15 April"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าสงกรานต์อยู่ระหว่างวันที่ 13–15 เมษายน ส่วนวันที่ 1 มกราคมเป็นปีใหม่สากล",
+    "level": 1
+   },
+   {
+    "context": "Read about Songkran.",
+    "lines": [
+     "\"During Songkran, young people pour water on their elders' hands and ask for a blessing.\"",
+     "What do young people do for their elders?"
+    ],
+    "options": [
+     "Throw water at their faces",
+     "Give them some fireworks",
+     "Pour water on their hands",
+     "Buy them chocolate"
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าเด็ก ๆ รดน้ำที่มือผู้ใหญ่ pour water on their hands และขอพร",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Mai: Where are you going for Songkran?",
+     "Tom: ________"
+    ],
+    "options": [
+     "Yes, I'm going home.",
+     "For three days.",
+     "By bus with my family.",
+     "To my grandparents' house."
+    ],
+    "answer": 3,
+    "explain": "Where ถามสถานที่ จึงตอบ To my grandparents' house. ส่วน By bus ตอบว่าไปอย่างไร และ For three days ตอบว่านานเท่าไร",
+    "level": 1
+   },
+   {
+    "context": "Read about Songkran.",
+    "lines": [
+     "\"Songkran is also a time to go to the temple and make merit.\"",
+     "Where do people go to make merit?"
+    ],
+    "options": [
+     "To the temple",
+     "To the cinema",
+     "To the shopping mall",
+     "To the beach"
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าคนไปทำบุญที่วัด go to the temple and make merit",
+    "level": 1
+   },
+   {
+    "context": "Read about Songkran.",
+    "lines": [
+     "\"Songkran is in the hot season, so people enjoy water fights in the streets.\"",
+     "Why do people enjoy water fights at Songkran?"
+    ],
+    "options": [
+     "Because it rains every day.",
+     "Because it is snowing outside.",
+     "Because the weather is hot.",
+     "Because the weather is cold."
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าสงกรานต์อยู่ในฤดูร้อน (hot season) คนจึงสนุกกับการเล่นน้ำ",
+    "level": 2
+   },
+   {
+    "context": "Read about water festivals.",
+    "lines": [
+     "\"Thailand has Songkran in April. Laos, Myanmar and Cambodia also have water festivals in April.\"",
+     "Which country also has a water festival in April?"
+    ],
+    "options": [
+     "Australia",
+     "England",
+     "Japan",
+     "Laos"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าลาว เมียนมา และกัมพูชาก็มีเทศกาลเล่นน้ำในเดือนเมษายน",
+    "level": 2
+   },
+   {
+    "context": "It is Songkran Day. Somchai pours water on Grandma's hands.",
+    "lines": [
+     "Grandma: ________"
+    ],
+    "options": [
+     "Hurry up! We're very late.",
+     "Thank you. I wish you good health.",
+     "Thank you. Here's your change.",
+     "Be careful! The water is hot."
+    ],
+    "answer": 1,
+    "explain": "เมื่อหลานรดน้ำดำหัว ผู้ใหญ่จะขอบคุณและให้พร I wish you good health. (ขอให้สุขภาพแข็งแรง)",
+    "level": 2
+   },
+   {
+    "context": "Read the table.",
+    "lines": [
+     "\"Songkran: April, water fights, pour water on elders' hands / International New Year: January, countdown, fireworks\"",
+     "Which sentence is TRUE?"
+    ],
+    "options": [
+     "Songkran is in April.",
+     "Water fights are on 1 January.",
+     "Songkran is in January.",
+     "The countdown is in April."
+    ],
+    "answer": 0,
+    "explain": "ตารางบอกว่าสงกรานต์อยู่ในเดือนเมษายน ส่วนการนับถอยหลังเป็นของปีใหม่สากลในเดือนมกราคม",
+    "level": 2
+   },
+   {
+    "context": "Read the table.",
+    "lines": [
+     "\"Songkran: April, water fights, pour water on elders' hands / International New Year: January, countdown, fireworks\"",
+     "Which sentence is NOT true?"
+    ],
+    "options": [
+     "People count down at International New Year.",
+     "People pour water on elders' hands in January.",
+     "Songkran is in April.",
+     "There are water fights at Songkran."
+    ],
+    "answer": 1,
+    "explain": "การรดน้ำดำหัวผู้ใหญ่เป็นประเพณีสงกรานต์ในเดือนเมษายน ไม่ใช่เดือนมกราคม ประโยคอื่นตรงกับตารางทั้งหมด",
+    "level": 3
+   },
+   {
+    "context": "Ben is from England. He is in Bangkok on 13 April.",
+    "lines": [
+     "Ben: Why is everyone throwing water in the street?",
+     "Nok: ________"
+    ],
+    "options": [
+     "It's Songkran, the Thai New Year.",
+     "It's Loy Krathong tonight.",
+     "It's Christmas in Thailand.",
+     "It's raining very hard today."
+    ],
+    "answer": 0,
+    "explain": "วันที่ 13 เมษายนเป็นวันสงกรานต์ ซึ่งเป็นปีใหม่ไทยที่คนเล่นสาดน้ำ ลอยกระทงอยู่ในเดือนพฤศจิกายน และฝนตกไม่ได้ทำให้คนสาดน้ำใส่กัน",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C09",
+  "th": "ลอยกระทง",
+  "en": "Loy Krathong",
+  "questions": [
+   {
+    "context": "Read about Loy Krathong.",
+    "lines": [
+     "\"Loy Krathong is on the night of the full moon in the twelfth Thai month. It is usually in November.\"",
+     "When is Loy Krathong usually?"
+    ],
+    "options": [
+     "In January",
+     "In November",
+     "In August",
+     "In April"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่าลอยกระทงตรงกับคืนวันเพ็ญเดือนสิบสอง มักอยู่ในเดือนพฤศจิกายน",
+    "level": 1
+   },
+   {
+    "context": "Read about krathongs.",
+    "lines": [
+     "\"A krathong is made of banana leaves. People put flowers, a candle and incense sticks on it.\"",
+     "What is a krathong made of?"
+    ],
+    "options": [
+     "Banana leaves",
+     "Plastic bags",
+     "Paper cups",
+     "Glass"
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่ากระทงทำจากใบตอง banana leaves",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Anna: What do people do on Loy Krathong night?",
+     "Mali: ________"
+    ],
+    "options": [
+     "It's on the night of the full moon.",
+     "They float krathongs on the river.",
+     "Yes, they do it every year.",
+     "I'm going with my family this year."
+    ],
+    "answer": 1,
+    "explain": "What do people do? ถามว่าทำอะไร จึงตอบกิจกรรม float krathongs ส่วน It's on the night of the full moon ตอบว่าเมื่อไร",
+    "level": 1
+   },
+   {
+    "context": "Read about Yi Peng.",
+    "lines": [
+     "\"In Chiang Mai, people also release lanterns into the sky. This festival is called Yi Peng.\"",
+     "What do people in Chiang Mai release into the sky?"
+    ],
+    "options": [
+     "Kites",
+     "Birds",
+     "Lanterns",
+     "Balloons"
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าที่เชียงใหม่มีการปล่อยโคม lanterns ขึ้นท้องฟ้า เรียกว่าประเพณียี่เป็ง",
+    "level": 1
+   },
+   {
+    "context": "Read about Loy Krathong.",
+    "lines": [
+     "\"Loy Krathong is a way to say thank you to the river goddess.\"",
+     "Why do people float krathongs?"
+    ],
+    "options": [
+     "To keep the river clean",
+     "To catch some fish",
+     "To win a big prize",
+     "To thank the river goddess"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าลอยกระทงเพื่อขอบคุณพระแม่คงคา say thank you to the river goddess",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Tom: Let's buy a krathong made of foam.",
+     "Fon: ________ Foam is bad for the river."
+    ],
+    "options": [
+     "I don't think that's a good idea.",
+     "That's a great idea. Let's do it.",
+     "Sure, let's buy two of them.",
+     "OK, I think foam ones are nice."
+    ],
+    "answer": 0,
+    "explain": "ฝนบอกต่อว่าโฟมไม่ดีต่อแม่น้ำ จึงต้องไม่เห็นด้วย I don't think that's a good idea. ตัวเลือกอื่นเป็นการเห็นด้วย ขัดกับประโยคต่อมา",
+    "level": 2
+   },
+   {
+    "context": "Read the poster.",
+    "lines": [
+     "\"Loy Krathong Night at City Park – 7–10 p.m. – Krathong contest / Thai dance show / Food stalls\"",
+     "What can people NOT do at City Park?"
+    ],
+    "options": [
+     "Watch a Thai dance show",
+     "Buy food",
+     "Join a krathong contest",
+     "Watch a movie"
+    ],
+    "answer": 3,
+    "explain": "โปสเตอร์มีการประกวดกระทง การแสดงรำไทย และร้านอาหาร ไม่มีการดูภาพยนตร์",
+    "level": 2
+   },
+   {
+    "context": "Read about Lek.",
+    "lines": [
+     "\"Lek made a krathong with her grandmother. They used banana leaves and orange flowers. Then they floated it on the canal near their house.\"",
+     "Who did Lek make the krathong with?"
+    ],
+    "options": [
+     "Her grandmother",
+     "Her class teacher",
+     "Her best friends",
+     "Her little brother"
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าเล็กทำกระทงกับคุณยาย with her grandmother",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Fon: Let's make our krathong from bread this year, not foam.",
+     "Why does Fon say this?"
+    ],
+    "options": [
+     "Bread krathongs are bigger and brighter.",
+     "Foam is too expensive to buy.",
+     "Bread is better for the river and the fish.",
+     "Fish do not like to eat bread."
+    ],
+    "answer": 2,
+    "explain": "โฟมไม่ย่อยสลายและทำให้แม่น้ำสกปรก ส่วนกระทงขนมปังปลากินได้และไม่ทิ้งขยะ ฝนจึงเลือกขนมปังเพราะดีต่อแม่น้ำและปลา ต้องคิดต่อจากความรู้เรื่องโฟม",
+    "level": 3
+   },
+   {
+    "context": "Read about Yi Peng.",
+    "lines": [
+     "\"In Chiang Mai, people also release lanterns into the sky. This festival is called Yi Peng.\"",
+     "Which sentence is TRUE?"
+    ],
+    "options": [
+     "Yi Peng is a festival only in Bangkok.",
+     "You look into the river to see the lanterns.",
+     "People throw water at each other at Yi Peng.",
+     "You look up to see the Yi Peng lanterns."
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าที่เชียงใหม่ คนปล่อยโคมขึ้นฟ้า (release lanterns into the sky) จึงต้องมองขึ้นไปบนฟ้าเพื่อดูโคม ไม่ใช่มองลงไปในแม่น้ำ เทศกาลนี้อยู่ที่เชียงใหม่ และการสาดน้ำเป็นประเพณีสงกรานต์",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C10",
+  "th": "ตรุษจีน",
+  "en": "Chinese New Year",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Lin: Happy Chinese New Year, Grandpa!",
+     "Grandpa: ________ Here is a red envelope for you."
+    ],
+    "options": [
+     "Good luck in your test, Lin!",
+     "Merry Christmas, Lin!",
+     "Happy birthday, Lin!",
+     "Happy New Year, Lin!"
+    ],
+    "answer": 3,
+    "explain": "หลินอวยพรตรุษจีน คุณตาจึงอวยพรกลับว่า Happy New Year และให้อั่งเปา",
+    "level": 1
+   },
+   {
+    "context": "Read about Chinese New Year.",
+    "lines": [
+     "\"Chinese New Year is in January or February. The date changes every year.\"",
+     "When is Chinese New Year?"
+    ],
+    "options": [
+     "In April",
+     "On 1 January every year",
+     "In January or February",
+     "In November"
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าตรุษจีนอยู่ในเดือนมกราคมหรือกุมภาพันธ์ และวันที่เปลี่ยนทุกปี",
+    "level": 1
+   },
+   {
+    "context": "Read about red envelopes.",
+    "lines": [
+     "\"At Chinese New Year, children get red envelopes from older family members. There is money inside.\"",
+     "What is inside a red envelope?"
+    ],
+    "options": [
+     "A letter",
+     "Money",
+     "Candy",
+     "A photo"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่าในซองแดง (อั่งเปา) มีเงิน There is money inside.",
+    "level": 1
+   },
+   {
+    "context": "Aunt May gives Tom a red envelope.",
+    "lines": [
+     "Tom: ________",
+     "Aunt May: You're welcome. Study hard!"
+    ],
+    "options": [
+     "Thank you, Aunt May.",
+     "Excuse me, Aunt May.",
+     "Sorry, Aunt May.",
+     "Me too, Aunt May."
+    ],
+    "answer": 0,
+    "explain": "ป้าเมย์ตอบ You're welcome. แสดงว่าทอมขอบคุณ Thank you.",
+    "level": 1
+   },
+   {
+    "context": "Read about the colour red.",
+    "lines": [
+     "\"At Chinese New Year, many people wear red clothes. They believe red brings good luck.\"",
+     "Why do people wear red?"
+    ],
+    "options": [
+     "Because of a school rule",
+     "Because it is cheap",
+     "Because it is cold",
+     "For good luck"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าคนเชื่อว่าสีแดงนำโชคดี red brings good luck",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Mei: We always clean our house before Chinese New Year.",
+     "Ken: ________",
+     "Mei: To sweep away the bad luck."
+    ],
+    "options": [
+     "Why do you do that?",
+     "How often do you clean?",
+     "Who helps you clean?",
+     "When do you do that?"
+    ],
+    "answer": 0,
+    "explain": "เหม่ยตอบว่า To sweep away the bad luck. (เพื่อปัดเป่าโชคร้าย) เป็นการบอกเหตุผล คำถามจึงขึ้นต้นด้วย Why",
+    "level": 2
+   },
+   {
+    "context": "Read about Chinese New Year's Eve.",
+    "lines": [
+     "\"On Chinese New Year's Eve, the whole family has a big dinner together. They eat fish, chicken and dumplings.\"",
+     "Who has dinner together on New Year's Eve?"
+    ],
+    "options": [
+     "The neighbours",
+     "The teachers",
+     "The whole family",
+     "Only the children"
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าทุกคนในครอบครัว the whole family กินอาหารค่ำด้วยกัน",
+    "level": 2
+   },
+   {
+    "context": "Read about Chinese New Year.",
+    "lines": [
+     "\"Chinese New Year is also called the Spring Festival.\"",
+     "What is another name for Chinese New Year?"
+    ],
+    "options": [
+     "The Spring Festival",
+     "The Lantern Festival",
+     "The Water Festival",
+     "The Moon Festival"
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าตรุษจีนมีอีกชื่อว่า the Spring Festival (เทศกาลฤดูใบไม้ผลิ) ส่วนเทศกาลโคมไฟและไหว้พระจันทร์เป็นคนละเทศกาล",
+    "level": 2
+   },
+   {
+    "context": "Read about Chinese New Year.",
+    "lines": [
+     "\"This year, Chinese New Year is on 10 February. Mei's family always cleans the house the day before.\"",
+     "When does Mei's family clean the house this year?"
+    ],
+    "options": [
+     "On 11 February",
+     "On 1 February",
+     "On 10 January",
+     "On 9 February"
+    ],
+    "answer": 3,
+    "explain": "the day before คือวันก่อนหน้าหนึ่งวัน ตรุษจีนปีนี้ตรงกับ 10 กุมภาพันธ์ ครอบครัวของเหม่ยจึงทำความสะอาดบ้านวันที่ 9 กุมภาพันธ์",
+    "level": 3
+   },
+   {
+    "context": "Read about red envelopes.",
+    "lines": [
+     "\"At Chinese New Year, children get red envelopes from older family members.\"",
+     "Lin is ten years old. Who will most likely give her a red envelope?"
+    ],
+    "options": [
+     "Her classmate",
+     "Her uncle",
+     "Her baby cousin",
+     "Her younger brother"
+    ],
+    "answer": 1,
+    "explain": "ซองแดงมาจากญาติผู้ใหญ่ที่อายุมากกว่า (older family members) ลุงหรือน้าจึงน่าจะให้ ส่วนลูกพี่ลูกน้องที่ยังเป็นทารก น้องชาย และเพื่อนร่วมชั้นไม่ใช่ญาติผู้ใหญ่",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C11",
+  "th": "ธรรมเนียมวันเกิดแบบตะวันตก",
+  "en": "Birthday customs",
+  "questions": [
+   {
+    "context": null,
+    "lines": [
+     "Ann: Today is my birthday!",
+     "Joe: ________"
+    ],
+    "options": [
+     "Happy New Year, Ann!",
+     "Merry Christmas, Ann!",
+     "Happy birthday, Ann!",
+     "Get well soon, Ann!"
+    ],
+    "answer": 2,
+    "explain": "แอนบอกว่าวันนี้เป็นวันเกิด โจจึงอวยพร Happy birthday ส่วน Get well soon ใช้อวยพรคนป่วย",
+    "level": 1
+   },
+   {
+    "context": "Read about birthday cakes.",
+    "lines": [
+     "\"At a birthday party, there is a cake with candles on it. The number of candles is the same as the person's age.\"",
+     "Lucy is eleven today. How many candles are on her cake?"
+    ],
+    "options": [
+     "Eleven",
+     "Ten",
+     "Twelve",
+     "One"
+    ],
+    "answer": 0,
+    "explain": "จำนวนเทียนเท่ากับอายุ ลูซี่อายุ 11 ปี จึงมีเทียน 11 เล่ม",
+    "level": 1
+   },
+   {
+    "context": "Fon gives Pat a present.",
+    "lines": [
+     "Fon: Happy birthday! This is for you.",
+     "Pat: ________ Can I open it now?"
+    ],
+    "options": [
+     "Never mind!",
+     "You're welcome!",
+     "Thank you so much!",
+     "Same to you!"
+    ],
+    "answer": 2,
+    "explain": "ได้รับของขวัญต้องขอบคุณ Thank you so much! ส่วน Same to you ใช้ไม่ได้ เพราะเป็นวันเกิดของแพทคนเดียว",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Kate: When is your birthday?",
+     "Nick: ________"
+    ],
+    "options": [
+     "At my house.",
+     "It's on 3 June.",
+     "Yes, it's my birthday.",
+     "I'm eleven years old."
+    ],
+    "answer": 1,
+    "explain": "When ถามเวลา จึงตอบวันที่ It's on 3 June. ส่วน I'm eleven years old ตอบเรื่องอายุ",
+    "level": 1
+   },
+   {
+    "context": "Read about birthday wishes.",
+    "lines": [
+     "\"Before blowing out the candles, the birthday child closes their eyes and makes a wish.\"",
+     "What does the child do before blowing out the candles?"
+    ],
+    "options": [
+     "Makes a wish",
+     "Eats the cake",
+     "Cuts the cake",
+     "Opens the presents"
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าก่อนเป่าเทียน เด็กหลับตาอธิษฐาน makes a wish",
+    "level": 2
+   },
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"Come to my birthday party! Saturday, 15 March, 2–5 p.m., 25 Rose Road. Please tell me by Thursday if you can come. Amy\"",
+     "What time does the party start?"
+    ],
+    "options": [
+     "On Thursday",
+     "At 5 p.m.",
+     "At 3 p.m.",
+     "At 2 p.m."
+    ],
+    "answer": 3,
+    "explain": "บัตรเชิญเขียน 2–5 p.m. งานจึงเริ่มเวลาบ่ายสองโมง ส่วน 5 p.m. คือเวลาเลิก",
+    "level": 2
+   },
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"Come to my birthday party! Saturday, 15 March, 2–5 p.m., 25 Rose Road. Please tell me by Thursday if you can come. Amy\"",
+     "What must friends do by Thursday?"
+    ],
+    "options": [
+     "Go to 25 Rose Road",
+     "Tell Amy if they can come",
+     "Make a birthday card for Amy",
+     "Buy a birthday cake for Amy"
+    ],
+    "answer": 1,
+    "explain": "บัตรเชิญบอกว่า Please tell me by Thursday if you can come. ให้บอกเอมี่ภายในวันพฤหัสบดีว่ามาได้หรือไม่",
+    "level": 2
+   },
+   {
+    "context": "Read about birthdays in Thailand.",
+    "lines": [
+     "\"In Thailand, some people go to the temple on their birthday. They give food to the monks.\"",
+     "What do some Thai people do on their birthday?"
+    ],
+    "options": [
+     "Float a krathong",
+     "Watch fireworks",
+     "Go to the beach",
+     "Go to the temple"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าคนไทยบางคนไปวัดและตักบาตรในวันเกิด",
+    "level": 2
+   },
+   {
+    "context": "Read the invitation.",
+    "lines": [
+     "\"Come to my birthday party! Saturday, 15 March, 2–5 p.m., 25 Rose Road. Please tell me by Thursday if you can come. Amy\"",
+     "Ben tells Amy on Friday that he can come. What is the problem?"
+    ],
+    "options": [
+     "He told her too late.",
+     "He went to the wrong road.",
+     "He arrived after 5 p.m.",
+     "The party is on Friday."
+    ],
+    "answer": 0,
+    "explain": "เอมี่ขอให้บอกภายในวันพฤหัสบดี (by Thursday) แต่เบ็นบอกวันศุกร์ จึงบอกช้าเกินไป งานจัดวันเสาร์ และเรื่องไม่ได้บอกว่าเบ็นไปผิดถนนหรือไปสาย",
+    "level": 3
+   },
+   {
+    "context": "Read about birthday candles.",
+    "lines": [
+     "\"Lucy is eleven today, so there are eleven candles on her cake. Her brother is three years older than her.\"",
+     "How many candles will be on her brother's cake next year?"
+    ],
+    "options": [
+     "Thirteen",
+     "Twelve",
+     "Fifteen",
+     "Fourteen"
+    ],
+    "answer": 2,
+    "explain": "จำนวนเทียนเท่ากับอายุ ลูซี่อายุ 11 ปี พี่ชายแก่กว่าสามปีจึงอายุ 14 ปี ปีหน้าพี่ชายจะอายุ 15 ปี เค้กจึงมีเทียน 15 เล่ม ต้องคิดสองขั้น",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C12",
+  "th": "การทักทาย ไหว้ จับมือ กอด",
+  "en": "Greeting customs",
+  "questions": [
+   {
+    "context": "Read about the wai.",
+    "lines": [
+     "\"In Thailand, people wai to say hello. They put their hands together and bow their heads a little.\"",
+     "How do Thai people say hello?"
+    ],
+    "options": [
+     "They wai.",
+     "They hug.",
+     "They shake hands.",
+     "They kiss on the cheek."
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าคนไทยทักทายด้วยการไหว้ wai",
+    "level": 1
+   },
+   {
+    "context": "Read about Japan.",
+    "lines": [
+     "\"In Japan, people bow to say hello and to say thank you.\"",
+     "What do Japanese people do to say thank you?"
+    ],
+    "options": [
+     "Wave",
+     "Bow",
+     "Wai",
+     "Hug"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่าคนญี่ปุ่นโค้งคำนับ bow เพื่อทักทายและขอบคุณ",
+    "level": 1
+   },
+   {
+    "context": "Tom from England meets Somchai for the first time.",
+    "lines": [
+     "Tom: Hello. I'm Tom. Nice to meet you.",
+     "Somchai: ________"
+    ],
+    "options": [
+     "You're welcome, Tom.",
+     "Goodbye, Tom. See you.",
+     "Nice to meet you too, Tom.",
+     "I'm fine, thank you, Tom."
+    ],
+    "answer": 2,
+    "explain": "ตอบ Nice to meet you ด้วย Nice to meet you too. ส่วน I'm fine ใช้ตอบ How are you?",
+    "level": 1
+   },
+   {
+    "context": "Read about hugs.",
+    "lines": [
+     "\"In many Western countries, family members and close friends hug each other when they meet.\"",
+     "Who do people usually hug?"
+    ],
+    "options": [
+     "Family and close friends",
+     "Shop assistants",
+     "People they don't know",
+     "New classmates"
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าคนกอดสมาชิกครอบครัวและเพื่อนสนิท family members and close friends",
+    "level": 1
+   },
+   {
+    "context": "Read about Thai greetings.",
+    "lines": [
+     "\"In Thailand, the younger person usually wais first.\"",
+     "Nok meets her teacher. Who should wai first?"
+    ],
+    "options": [
+     "The teacher",
+     "Nok",
+     "Nobody",
+     "Nok's mother"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่าผู้อายุน้อยกว่าไหว้ก่อน นกเป็นนักเรียนจึงต้องไหว้ครูก่อน",
+    "level": 2
+   },
+   {
+    "context": "Read about Thai culture.",
+    "lines": [
+     "\"Thai people do not touch other people's heads. The head is a special part of the body.\"",
+     "What should you NOT do in Thailand?"
+    ],
+    "options": [
+     "Touch someone's head",
+     "Smile at people",
+     "Wai your teacher",
+     "Say \"sawasdee\""
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าคนไทยไม่แตะศีรษะผู้อื่น เพราะศีรษะเป็นส่วนสำคัญของร่างกาย",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Emma: How do I greet a monk in Thailand?",
+     "Ploy: ________"
+    ],
+    "options": [
+     "You should shake his hand.",
+     "You should wai him.",
+     "You should hug him.",
+     "You should kiss his cheek."
+    ],
+    "answer": 1,
+    "explain": "คนไทยทักทายพระสงฆ์ด้วยการไหว้ ไม่จับมือหรือสัมผัสตัวพระ",
+    "level": 2
+   },
+   {
+    "context": "Read about three friends.",
+    "lines": [
+     "\"Kenji is from Japan. He bows. Anna is from the USA. She shakes hands. Mali is from Thailand. She wais.\"",
+     "Who shakes hands?"
+    ],
+    "options": [
+     "Kenji",
+     "All of them",
+     "Mali",
+     "Anna"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าแอนนาจากสหรัฐฯ จับมือ ส่วนเคนจิโค้งคำนับ และมะลิไหว้",
+    "level": 2
+   },
+   {
+    "context": "Read about Thai culture.",
+    "lines": [
+     "\"Thai people do not touch other people's heads. The head is a special part of the body.\"",
+     "Mark wants to tell a Thai boy \"Good job!\" What should he do?"
+    ],
+    "options": [
+     "Hold the boy's head.",
+     "Touch the boy's hair.",
+     "Smile and say, \"Well done!\"",
+     "Pat the boy on the head."
+    ],
+    "answer": 2,
+    "explain": "คนไทยไม่ชอบให้ใครแตะศีรษะ มาร์คจึงควรยิ้มและพูดชม ส่วนการตบหัว แตะผม หรือจับศีรษะ ล้วนเป็นการแตะศีรษะซึ่งไม่สุภาพในวัฒนธรรมไทย",
+    "level": 3
+   },
+   {
+    "context": "Kenji from Japan meets Mali from Thailand. Kenji bows, and Mali wais.",
+    "lines": [
+     "Which sentence is TRUE?"
+    ],
+    "options": [
+     "They both kiss each other on the cheeks.",
+     "They both shake hands with each other.",
+     "Kenji wais, and Mali bows to him.",
+     "They greet each other in different ways."
+    ],
+    "answer": 3,
+    "explain": "เคนจิโค้งคำนับ (bow) ส่วนมะลิไหว้ (wai) ทั้งสองจึงทักทายต่างวิธีกัน ระวังคำตอบที่สลับคนกัน",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C13",
+  "th": "มารยาทบนโต๊ะอาหาร",
+  "en": "Table manners",
+  "questions": [
+   {
+    "context": "Read about Thai meals.",
+    "lines": [
+     "\"Thai people eat with a spoon and a fork. They usually hold the spoon in the right hand and the fork in the left hand.\"",
+     "Which hand usually holds the spoon?"
+    ],
+    "options": [
+     "Both hands",
+     "Neither hand",
+     "The right hand",
+     "The left hand"
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าคนไทยถือช้อนด้วยมือขวา right hand และถือส้อมด้วยมือซ้าย",
+    "level": 1
+   },
+   {
+    "context": "At dinner, the salt is next to Dad.",
+    "lines": [
+     "Ann: ________",
+     "Dad: Here you are."
+    ],
+    "options": [
+     "Thank you for the salt, Dad.",
+     "Would you like some salt, Dad?",
+     "Do you like the salt, Dad?",
+     "Could you pass the salt, Dad?"
+    ],
+    "answer": 3,
+    "explain": "พ่อตอบ Here you are. (นี่จ้ะ) พร้อมส่งเกลือให้ แสดงว่าแอนขอให้ส่งเกลือ ส่วน Would you like ...? เป็นการเสนอให้ พ่อจะตอบ Yes, please.",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Mom: Don't talk with your mouth full, Ken.",
+     "Ken: ________"
+    ],
+    "options": [
+     "Me too, Mom.",
+     "Sorry, Mom.",
+     "Yes, it's full, Mom.",
+     "You're welcome, Mom."
+    ],
+    "answer": 1,
+    "explain": "แม่ตักเตือนเรื่องพูดขณะมีอาหารเต็มปาก เคนจึงขอโทษ Sorry, Mom.",
+    "level": 1
+   },
+   {
+    "context": "Pim is having dinner at her friend's house.",
+    "lines": [
+     "Mrs. Lee: Would you like some more rice?",
+     "Pim: ________ Just a little, please."
+    ],
+    "options": [
+     "No, thank you.",
+     "Help yourself.",
+     "Here you are.",
+     "Yes, please."
+    ],
+    "answer": 3,
+    "explain": "พิมบอกต่อว่า Just a little, please. (ขอนิดเดียว) แสดงว่าตอบรับ Yes, please. ส่วน Help yourself เป็นคำพูดของเจ้าบ้าน",
+    "level": 1
+   },
+   {
+    "context": "Read about Japan.",
+    "lines": [
+     "\"In Japan, people eat with chopsticks. You should not stand your chopsticks up in your rice.\"",
+     "What should you NOT do in Japan?"
+    ],
+    "options": [
+     "Eat rice with your meal",
+     "Use chopsticks to eat your food",
+     "Stand your chopsticks in your rice",
+     "Say thank you for the food"
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าไม่ควรปักตะเกียบตั้งไว้ในข้าว ส่วนการใช้ตะเกียบเป็นเรื่องปกติ",
+    "level": 2
+   },
+   {
+    "context": "Read about Western table manners.",
+    "lines": [
+     "\"In many Western countries, people wait until everyone has food before they start eating.\"",
+     "When should you start eating?"
+    ],
+    "options": [
+     "When everyone has food",
+     "When you sit down",
+     "Before the others come",
+     "When you feel hungry"
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าควรรอจนทุกคนได้อาหารก่อนจึงเริ่มกิน",
+    "level": 2
+   },
+   {
+    "context": "Read about Japan.",
+    "lines": [
+     "\"Before eating, Japanese people say 'itadakimasu'. It means 'Thank you for the food.'\"",
+     "What does \"itadakimasu\" mean?"
+    ],
+    "options": [
+     "Good night, everyone.",
+     "I'm very full now.",
+     "Please pass the salt.",
+     "Thank you for the food."
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่า itadakimasu แปลว่า Thank you for the food. (ขอบคุณสำหรับอาหาร)",
+    "level": 2
+   },
+   {
+    "context": "Jack has dinner at Mrs. Brown's house.",
+    "lines": [
+     "Jack: ________",
+     "Mrs. Brown: I'm glad you liked it."
+    ],
+    "options": [
+     "Could you cook dinner for me?",
+     "Thank you for the lovely dinner.",
+     "I don't like this food at all.",
+     "Let's have dinner tomorrow night."
+    ],
+    "answer": 1,
+    "explain": "คุณนายบราวน์ตอบว่าดีใจที่แจ็กชอบ แสดงว่าแจ็กขอบคุณและชมอาหาร Thank you for the lovely dinner.",
+    "level": 2
+   },
+   {
+    "context": "Pim is having dinner at her friend's house.",
+    "lines": [
+     "Mrs. Lee: Would you like some more soup?",
+     "Pim: ________ I've had enough."
+    ],
+    "options": [
+     "Yes, please. Just a little.",
+     "Help yourself, Mrs. Lee.",
+     "No, thank you. It was delicious.",
+     "Here you are, Mrs. Lee."
+    ],
+    "answer": 2,
+    "explain": "พิมบอกต่อว่า I've had enough (อิ่มแล้ว) จึงต้องปฏิเสธอย่างสุภาพและชมอาหาร Help yourself ใช้เชิญให้คนอื่นหยิบเอง และ Here you are ใช้ตอนยื่นของ",
+    "level": 3
+   },
+   {
+    "context": "Read about Japan.",
+    "lines": [
+     "\"In Japan, people eat with chopsticks. You should not stand your chopsticks up in your rice.\"",
+     "Ben is eating in Japan. He wants to stop eating for a moment. What should he do with his chopsticks?"
+    ],
+    "options": [
+     "Lay them on a chopstick rest or the table.",
+     "Stand them up in his bowl of rice.",
+     "Give them to the waiter.",
+     "Put them in his pocket."
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าไม่ควรปักตะเกียบตั้งในข้าว เบ็นจึงควรวางตะเกียบลงบนโต๊ะหรือที่วางตะเกียบ การปักไว้ในข้าวคือสิ่งที่ไม่ควรทำ",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C14",
+  "th": "อาหาร การแต่งกาย ชีวิตความเป็นอยู่",
+  "en": "Food, clothes & daily life",
+  "questions": [
+   {
+    "context": "Read about fish and chips.",
+    "lines": [
+     "\"Fish and chips is a popular food in England. It is fried fish with fried potatoes.\"",
+     "What are \"chips\" in fish and chips?"
+    ],
+    "options": [
+     "Small pieces of bread",
+     "Fried potatoes",
+     "Potato snacks in a bag",
+     "Fried fish"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่า fish and chips คือปลาทอดกับมันฝรั่งทอด chips ในอังกฤษจึงหมายถึงมันฝรั่งทอด ไม่ใช่มันฝรั่งแผ่นในถุง",
+    "level": 1
+   },
+   {
+    "context": "Read about winter in Canada.",
+    "lines": [
+     "\"In winter, it snows in Canada. People wear coats, scarves, hats and gloves.\"",
+     "Why do people wear coats in winter?"
+    ],
+    "options": [
+     "Because it is very cold.",
+     "Because it is very hot.",
+     "Because it is a festival.",
+     "Because they go swimming."
+    ],
+    "answer": 0,
+    "explain": "ฤดูหนาวในแคนาดามีหิมะตกและอากาศหนาวมาก คนจึงใส่เสื้อโค้ท",
+    "level": 1
+   },
+   {
+    "context": "Read about school lunch.",
+    "lines": [
+     "\"Many students in England bring a sandwich to school for lunch.\"",
+     "What do many English students bring for lunch?"
+    ],
+    "options": [
+     "Fried rice",
+     "Noodle soup",
+     "Sushi",
+     "A sandwich"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่านักเรียนอังกฤษหลายคนนำแซนด์วิชมากินเป็นอาหารกลางวัน",
+    "level": 1
+   },
+   {
+    "context": "Read about Japanese homes.",
+    "lines": [
+     "\"In Japan, people take off their shoes before they go into a house.\"",
+     "What do people do before going into a Japanese house?"
+    ],
+    "options": [
+     "Open an umbrella",
+     "Put on a coat",
+     "Take off their shoes",
+     "Wash their hair"
+    ],
+    "answer": 2,
+    "explain": "ข้อความบอกว่าคนญี่ปุ่นถอดรองเท้า take off their shoes ก่อนเข้าบ้าน",
+    "level": 1
+   },
+   {
+    "context": "Read about Scotland.",
+    "lines": [
+     "\"In Scotland, men sometimes wear a kilt at special events. A kilt looks like a skirt.\"",
+     "What does a kilt look like?"
+    ],
+    "options": [
+     "A hat",
+     "A skirt",
+     "A pair of trousers",
+     "A coat"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่า kilt มีลักษณะคล้ายกระโปรง skirt",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Tom: What do people in England eat for breakfast?",
+     "Nida: ________"
+    ],
+    "options": [
+     "They eat it at 7 o'clock.",
+     "They usually eat with a knife and fork.",
+     "Many people eat toast or eggs.",
+     "They eat it at home."
+    ],
+    "answer": 2,
+    "explain": "What ถามว่ากินอะไร จึงตอบชื่ออาหาร toast or eggs ส่วน at 7 o'clock ตอบเวลา at home ตอบสถานที่ และ with a knife and fork ตอบว่ากินด้วยอะไร",
+    "level": 2
+   },
+   {
+    "context": "Read about driving.",
+    "lines": [
+     "\"In the UK, people drive on the left side of the road, like in Thailand. In the USA, people drive on the right.\"",
+     "Where do people drive on the right?"
+    ],
+    "options": [
+     "In the UK",
+     "In the UK and Thailand",
+     "In Thailand",
+     "In the USA"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าในสหรัฐฯ ขับรถชิดขวา ส่วนอังกฤษและไทยขับรถชิดซ้าย",
+    "level": 2
+   },
+   {
+    "context": "Read about Sara.",
+    "lines": [
+     "\"Sara lives in London. In winter, the sun goes down at about 4 p.m., so it gets dark very early.\"",
+     "Which sentence is TRUE about winter in London?"
+    ],
+    "options": [
+     "It gets dark early.",
+     "The days are very long.",
+     "The sun goes down at 7 p.m.",
+     "It is very hot."
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าในฤดูหนาวพระอาทิตย์ตกประมาณ 4 โมงเย็น จึงมืดเร็ว",
+    "level": 2
+   },
+   {
+    "context": "Read about driving.",
+    "lines": [
+     "\"In the UK, people drive on the left side of the road, like in Thailand. In the USA, people drive on the right.\"",
+     "Which sentence is TRUE?"
+    ],
+    "options": [
+     "Thai and American drivers drive on the same side.",
+     "Thai and British drivers drive on the same side.",
+     "Everyone in the UK drives on the right.",
+     "Americans drive on the left side."
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่าในอังกฤษขับรถชิดซ้าย เหมือนประเทศไทย ส่วนสหรัฐอเมริกาขับชิดขวา คนไทยกับคนอังกฤษจึงขับรถด้านเดียวกัน",
+    "level": 3
+   },
+   {
+    "context": "Read about Sara.",
+    "lines": [
+     "\"Sara lives in London. In winter, the sun goes down at about 4 p.m.\"",
+     "On a winter day, Sara leaves school at 3:30 p.m. and walks home for an hour. What will it be like when she gets home?"
+    ],
+    "options": [
+     "It will be lunchtime.",
+     "The sun will be very hot.",
+     "It will be early morning.",
+     "It will be dark."
+    ],
+    "answer": 3,
+    "explain": "ซาร่าออกจากโรงเรียน 15:30 น. และเดินหนึ่งชั่วโมง จะถึงบ้านราว 16:30 น. ซึ่งพระอาทิตย์ตกไปแล้วตอน 16:00 น. ท้องฟ้าจึงมืดแล้ว",
+    "level": 3
+   }
+  ]
+ },
+ {
+  "id": "P1-C15",
+  "th": "ฤดูกาลไทยเทียบต่างประเทศ",
+  "en": "Seasons compared",
+  "questions": [
+   {
+    "context": "Read about Thailand.",
+    "lines": [
+     "\"Thailand has three seasons: the hot season, the rainy season and the cool season.\"",
+     "How many seasons does Thailand have?"
+    ],
+    "options": [
+     "Three",
+     "Two",
+     "Five",
+     "Four"
+    ],
+    "answer": 0,
+    "explain": "ข้อความบอกว่าประเทศไทยมี 3 ฤดู คือ ฤดูร้อน ฤดูฝน และฤดูหนาว",
+    "level": 1
+   },
+   {
+    "context": "Read about autumn.",
+    "lines": [
+     "\"In autumn, the leaves change colour and fall from the trees. Americans call autumn 'fall'.\"",
+     "What is another word for autumn?"
+    ],
+    "options": [
+     "Spring",
+     "Fall",
+     "Leaf",
+     "Winter"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่าชาวอเมริกันเรียกฤดูใบไม้ร่วงว่า fall",
+    "level": 1
+   },
+   {
+    "context": "Read about Thailand.",
+    "lines": [
+     "\"In Thailand, the rainy season is from about May to October.\"",
+     "When is the rainy season in Thailand?"
+    ],
+    "options": [
+     "From December to March",
+     "Only in January",
+     "From November to February",
+     "From May to October"
+    ],
+    "answer": 3,
+    "explain": "ข้อความบอกว่าฤดูฝนของไทยอยู่ระหว่างประมาณเดือนพฤษภาคมถึงตุลาคม",
+    "level": 1
+   },
+   {
+    "context": null,
+    "lines": [
+     "Ann: What's the weather like in Bangkok in April?",
+     "Nok: ________"
+    ],
+    "options": [
+     "It's very hot.",
+     "It's very cold.",
+     "I'm going there.",
+     "It's snowing."
+    ],
+    "answer": 0,
+    "explain": "เดือนเมษายนเป็นฤดูร้อนของไทย กรุงเทพฯ จึงร้อนมาก ส่วนหิมะไม่ตกในกรุงเทพฯ",
+    "level": 1
+   },
+   {
+    "context": "Read about Australia.",
+    "lines": [
+     "\"December is winter in England. In Australia, the seasons are opposite to England.\"",
+     "What season is it in Australia in December?"
+    ],
+    "options": [
+     "Autumn",
+     "Spring",
+     "Winter",
+     "Summer"
+    ],
+    "answer": 3,
+    "explain": "เดือนธันวาคมเป็นฤดูหนาวในอังกฤษ ออสเตรเลียมีฤดูตรงข้าม จึงเป็นฤดูร้อน summer",
+    "level": 2
+   },
+   {
+    "context": null,
+    "lines": [
+     "Tom: I'm going to Japan in spring.",
+     "Mai: Great! You can see the ________ there."
+    ],
+    "options": [
+     "snowmen",
+     "Christmas lights",
+     "cherry blossoms",
+     "autumn leaves"
+    ],
+    "answer": 2,
+    "explain": "ฤดูใบไม้ผลิในญี่ปุ่นมีดอกซากุระบาน cherry blossoms ส่วนใบไม้เปลี่ยนสีอยู่ในฤดูใบไม้ร่วง",
+    "level": 2
+   },
+   {
+    "context": "Read about the cool season.",
+    "lines": [
+     "\"In the cool season, people in the north of Thailand wear jackets in the morning because it is cold.\"",
+     "Where do people wear jackets in the cool season?"
+    ],
+    "options": [
+     "At the beach",
+     "In the north of Thailand",
+     "In the south of Thailand",
+     "In Bangkok"
+    ],
+    "answer": 1,
+    "explain": "ข้อความบอกว่าคนภาคเหนือ in the north ใส่เสื้อแจ็กเก็ตตอนเช้าเพราะอากาศหนาว",
+    "level": 2
+   },
+   {
+    "context": "Read about summer in England.",
+    "lines": [
+     "\"Summer in England is from June to August. The days are long and warm.\"",
+     "Which month is a summer month in England?"
+    ],
+    "options": [
+     "April",
+     "October",
+     "January",
+     "July"
+    ],
+    "answer": 3,
+    "explain": "ฤดูร้อนในอังกฤษคือเดือนมิถุนายนถึงสิงหาคม เดือนกรกฎาคม July จึงอยู่ในฤดูร้อน",
+    "level": 2
+   },
+   {
+    "context": "Read about the seasons.",
+    "lines": [
+     "\"In Australia, the seasons are opposite to England. In England, July is in summer.\"",
+     "What season is it in Australia in July?"
+    ],
+    "options": [
+     "Winter",
+     "Autumn",
+     "Spring",
+     "Summer"
+    ],
+    "answer": 0,
+    "explain": "ฤดูในออสเตรเลียตรงข้ามกับอังกฤษ เดือนกรกฎาคมในอังกฤษเป็นฤดูร้อน ในออสเตรเลียจึงเป็นฤดูหนาว (winter)",
+    "level": 3
+   },
+   {
+    "context": "Read about Thailand.",
+    "lines": [
+     "\"In Thailand, the rainy season is from about May to October.\"",
+     "Lek's friend wants to visit Thailand when it is NOT the rainy season. Which month is best?"
+    ],
+    "options": [
+     "June",
+     "September",
+     "December",
+     "August"
+    ],
+    "answer": 2,
+    "explain": "ฤดูฝนของไทยคือประมาณเดือนพฤษภาคมถึงตุลาคม เดือนมิถุนายน สิงหาคม และกันยายนอยู่ในฤดูฝน เดือนธันวาคมไม่ใช่ฤดูฝน จึงเหมาะที่สุด",
+    "level": 3
+   }
+  ]
+ }
+]
